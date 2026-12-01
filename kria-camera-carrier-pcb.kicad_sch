@@ -1,0 +1,106 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "db0da678-b249-490c-a2c4-3610700ad57e")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 72.39 107.95)
+		(size 43.18 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "01360f8a-d092-4728-9bf7-8c5d1deeca9c")
+		(property "Sheetname" "Mini Dev Board Connectors"
+			(at 72.39 107.2384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "mini-dev-board-connectors.kicad_sch"
+			(at 72.39 144.0946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "kria-camera-carrier-pcb"
+				(path "/db0da678-b249-490c-a2c4-3610700ad57e"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 180.34 82.55)
+		(size 58.42 45.72)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "0e243afa-b79d-4078-a0b6-34eb29010e55")
+		(property "Sheetname" "Camera connections"
+			(at 180.34 81.8384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "camera-connections.kicad_sch"
+			(at 180.34 128.8546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "kria-camera-carrier-pcb"
+				(path "/db0da678-b249-490c-a2c4-3610700ad57e"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
