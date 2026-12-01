@@ -1046,7 +1046,7 @@
 			)
 		)
 	)
-	(text "CAM1: MIPI CSI-2 x4, bank 65\nCLK HPB00_CC, D0-D3 HPB01..HPB04"
+	(text "CAM1: MIPI CSI-2 x4, bank 65\nCLK HPB00_CC, D0-D3 HPB01..HPB04\nEN/GPIO/SCL/SDA HDB00_CC..HDB03"
 		(exclude_from_sim no)
 		(at 17.78 50.8 0)
 		(effects
@@ -1055,7 +1055,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "c7903240-a251-4531-8603-53c78f926eb2")
+		(uuid "7f410c4d-c4c5-4f8e-8a07-9952e40f57c7")
 	)
 	(wire
 		(pts
@@ -1065,7 +1065,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "896cecbb-8fca-46c4-878e-041e8065d5f2")
+		(uuid "25e99735-017e-4c22-9803-2b49dbf4b819")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -1078,7 +1078,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "9c596354-252b-4566-818e-7aae415088cb")
+		(uuid "a8306141-a9b0-48fe-9e41-241bd4226ef8")
 		(property "Reference" "#PWR101"
 			(at 40.64 58.42 0)
 			(hide yes)
@@ -1139,7 +1139,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "598f4455-2f5b-4914-9272-86482516c0b5")
+			(uuid "bff9d478-46d1-4f1a-b553-ca1c1f016e1e")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -1159,7 +1159,7 @@
 			)
 			(justify left)
 		)
-		(uuid "81a2e02b-9e02-4eaa-a964-fce2ee9f2556")
+		(uuid "d42c225c-8d72-4df7-92ab-5ab4b073566a")
 	)
 	(wire
 		(pts
@@ -1169,7 +1169,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d23518a8-6ff0-4821-a013-5d7f222a08b6")
+		(uuid "e365874f-90e7-45ac-8d8b-647c1da2639d")
 	)
 	(global_label "HPB01_N"
 		(shape input)
@@ -1181,7 +1181,7 @@
 			)
 			(justify right)
 		)
-		(uuid "3df74323-7970-4206-88e4-709b223d70b4")
+		(uuid "bf053ae1-66f7-42e0-82c6-c8bc7d1ccd1c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 30.14 60.96 0)
 			(hide yes)
@@ -1204,7 +1204,7 @@
 			)
 			(justify left)
 		)
-		(uuid "5300f8c4-1f70-4f53-a888-08dd205331b2")
+		(uuid "e1c4caaa-2ed2-4dfd-baab-e8d65ca51147")
 	)
 	(wire
 		(pts
@@ -1214,7 +1214,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4dadf073-e5d8-4f58-b8d7-a834d2fdc80a")
+		(uuid "bb24c414-2219-4c62-86f1-228d510b1eb5")
 	)
 	(global_label "HPB01_P"
 		(shape input)
@@ -1226,7 +1226,7 @@
 			)
 			(justify right)
 		)
-		(uuid "58520c63-6ea1-4d93-97c0-a4ce95c7715f")
+		(uuid "8572bd52-12b1-43f2-a7af-a62a69653b06")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 30.14 63.5 0)
 			(hide yes)
@@ -1249,7 +1249,7 @@
 			)
 			(justify left)
 		)
-		(uuid "a0e4926b-2ba2-4e62-9fcd-81890def06ba")
+		(uuid "a5e8a2ac-d949-419d-9fa5-b6ecbe9cbdeb")
 	)
 	(wire
 		(pts
@@ -1259,7 +1259,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "1bd9d4f2-b421-40c3-84c9-07c5a9c86cf6")
+		(uuid "379e316c-fa76-4406-b1fc-00a5d0a0545f")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -1272,7 +1272,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "104f32ae-f952-4aa0-a1b1-0d4834515b03")
+		(uuid "2929ad23-45b2-4f45-9ed3-c61d6683c94e")
 		(property "Reference" "#PWR102"
 			(at 40.64 66.04 0)
 			(hide yes)
@@ -1333,7 +1333,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "36462f5d-8d71-43f2-8290-d29cb00f5e2a")
+			(uuid "44d7e49b-4564-4f01-9476-dd3cb0822a0c")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -1353,7 +1353,7 @@
 			)
 			(justify left)
 		)
-		(uuid "3a7df2dd-8e38-4ed0-b4d6-131f1a62425a")
+		(uuid "c511ceb6-c3ac-4e35-abda-2f242ea29201")
 	)
 	(wire
 		(pts
@@ -1363,7 +1363,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "830d3917-3b93-4f19-a940-bb2a0345153f")
+		(uuid "52d64824-1616-424e-9181-3a657032288e")
 	)
 	(global_label "HPB02_N"
 		(shape input)
@@ -1375,7 +1375,7 @@
 			)
 			(justify right)
 		)
-		(uuid "14c64e29-8149-4b90-958a-a797e07f8d2f")
+		(uuid "770138d9-3792-448c-9586-4301f4346a16")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 30.14 68.58 0)
 			(hide yes)
@@ -1398,7 +1398,7 @@
 			)
 			(justify left)
 		)
-		(uuid "319a28c6-17fc-453b-ae01-36286e84692c")
+		(uuid "baf3e69b-c515-4b2b-a40c-84ba08b04544")
 	)
 	(wire
 		(pts
@@ -1408,7 +1408,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "2ed49f4b-0a71-439c-9f0a-06dc30217b9c")
+		(uuid "12ccebbe-d22c-41f7-907d-d3137a11921c")
 	)
 	(global_label "HPB02_P"
 		(shape input)
@@ -1420,7 +1420,7 @@
 			)
 			(justify right)
 		)
-		(uuid "28296704-4d72-40de-863f-c79fae1b3938")
+		(uuid "2090fd5a-7318-4685-b097-48532b442e53")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 30.14 71.12 0)
 			(hide yes)
@@ -1443,7 +1443,7 @@
 			)
 			(justify left)
 		)
-		(uuid "1f4fb4c2-b13f-41a3-9880-a16902c67496")
+		(uuid "25a94605-9078-4c41-bcab-86ce80ad9e1c")
 	)
 	(wire
 		(pts
@@ -1453,7 +1453,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "95808572-26cf-41b6-85b0-eb23b62dad4e")
+		(uuid "e5ebdb1a-17f5-48df-8381-534ee316331d")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -1466,7 +1466,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "a5578535-28de-473a-8080-d46107d5cf8d")
+		(uuid "d8c4c199-86ad-42bd-a22c-b0a955cc2ec9")
 		(property "Reference" "#PWR103"
 			(at 40.64 73.66 0)
 			(hide yes)
@@ -1527,7 +1527,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "f9c5d959-10dc-47c0-be66-3409dc05a2a7")
+			(uuid "8a94afc4-0c51-4988-825d-e11f35e96036")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -1547,7 +1547,7 @@
 			)
 			(justify left)
 		)
-		(uuid "af1c7ec8-e3b0-4614-87ae-91be3d91a57a")
+		(uuid "59e8a069-581c-49a7-9789-b4a68d7dc481")
 	)
 	(wire
 		(pts
@@ -1557,7 +1557,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "aaaade4b-ec9e-4b40-9163-3490a402c3dc")
+		(uuid "ae3a2242-590a-458d-9b5a-587aca4edc5c")
 	)
 	(global_label "HPB00_CC_N"
 		(shape input)
@@ -1569,7 +1569,7 @@
 			)
 			(justify right)
 		)
-		(uuid "0935ae5e-91e9-44e2-81db-5c345aa85380")
+		(uuid "f228543d-d2a7-4b29-b36e-386ed58c3d76")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 27.14 76.2 0)
 			(hide yes)
@@ -1592,7 +1592,7 @@
 			)
 			(justify left)
 		)
-		(uuid "f983653a-db4c-47a0-8842-4b33ffd3603f")
+		(uuid "2a67ed3d-1263-4d78-b885-2dd0a1e874f3")
 	)
 	(wire
 		(pts
@@ -1602,7 +1602,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "7a884c16-eb8a-4108-af97-817aafe0df01")
+		(uuid "fb9db3fd-39fe-461b-9b3d-e8c5380d89b2")
 	)
 	(global_label "HPB00_CC_P"
 		(shape input)
@@ -1614,7 +1614,7 @@
 			)
 			(justify right)
 		)
-		(uuid "b09bfe6d-d576-412e-94cb-b431a18d7109")
+		(uuid "2e39b7d4-12e9-46df-850b-597b70d948b3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 27.14 78.74 0)
 			(hide yes)
@@ -1637,7 +1637,7 @@
 			)
 			(justify left)
 		)
-		(uuid "c0d991a1-451a-434a-bccc-3c263212a5e7")
+		(uuid "7971cf37-a76f-48ff-8bdc-b4dc4b5564f2")
 	)
 	(wire
 		(pts
@@ -1647,7 +1647,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c0609fd4-e4a2-4f89-8b5f-f7cec28b9617")
+		(uuid "4338eb60-bbf1-4387-b636-9e4e1f129492")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -1660,7 +1660,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "bbdfcd49-66d2-4dc4-b61c-110e711889bb")
+		(uuid "02cd228c-f8cc-4ca9-9ced-0350138adaa7")
 		(property "Reference" "#PWR104"
 			(at 40.64 81.28 0)
 			(hide yes)
@@ -1721,7 +1721,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "ce63cb72-22ab-4bf6-9fac-e03b0a4ff5da")
+			(uuid "ae34631c-de6e-459f-9059-f92abd32ed7d")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -1741,7 +1741,7 @@
 			)
 			(justify left)
 		)
-		(uuid "70e73dcc-d367-4500-a91c-28b0dafc921b")
+		(uuid "ba42dc16-8044-47e4-9ec0-add8d69359a3")
 	)
 	(wire
 		(pts
@@ -1751,7 +1751,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9c0ace22-c65a-44c3-b86c-33e3892f8186")
+		(uuid "751e1a70-dafa-407b-80ff-36ebf00cfefb")
 	)
 	(global_label "HPB03_N"
 		(shape input)
@@ -1763,7 +1763,7 @@
 			)
 			(justify right)
 		)
-		(uuid "0c4fe362-4862-4a78-b067-a29b2cb1e8af")
+		(uuid "40564b48-3563-4d2e-9038-f684de4c83d3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 30.14 83.82 0)
 			(hide yes)
@@ -1786,7 +1786,7 @@
 			)
 			(justify left)
 		)
-		(uuid "6d5aae16-731a-4a3a-ab28-7434dc396bb0")
+		(uuid "ff8409e1-43aa-4e3e-8fea-da07f32c6799")
 	)
 	(wire
 		(pts
@@ -1796,7 +1796,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "05a71680-400b-4b48-844c-c86e105922f1")
+		(uuid "3fe7ea30-fedc-48fa-8462-448b68a7b933")
 	)
 	(global_label "HPB03_P"
 		(shape input)
@@ -1808,7 +1808,7 @@
 			)
 			(justify right)
 		)
-		(uuid "4e6bbc3a-fdf0-459f-874e-5bc791c3de89")
+		(uuid "dfc7fa89-0b0a-41cf-9d7c-0992f76bfe6d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 30.14 86.36 0)
 			(hide yes)
@@ -1831,7 +1831,7 @@
 			)
 			(justify left)
 		)
-		(uuid "c57f7cb9-0236-41c6-927d-a6c039506a07")
+		(uuid "164bec57-bdb4-4c0b-a807-1c01d8fbebc3")
 	)
 	(wire
 		(pts
@@ -1841,7 +1841,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "cc56d75c-d48c-400e-b37b-2c330adddbeb")
+		(uuid "e2119815-a559-4075-97ee-9f7dd5e98e71")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -1854,7 +1854,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "5375627e-de7e-4cc5-9cd0-fd7e06216069")
+		(uuid "80a54190-7bc1-4cb1-b4fc-a7c17ffd1341")
 		(property "Reference" "#PWR105"
 			(at 40.64 88.9 0)
 			(hide yes)
@@ -1915,7 +1915,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "c5f535df-0a67-476a-b132-862321686bf7")
+			(uuid "9bf80366-b4ff-4634-bfb0-320a4dca3aa9")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -1935,7 +1935,7 @@
 			)
 			(justify left)
 		)
-		(uuid "7d948625-13ed-4489-927a-409e7fb3fd0b")
+		(uuid "0ff3e76c-3471-4a14-97c0-eef3d730ea69")
 	)
 	(wire
 		(pts
@@ -1945,7 +1945,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ce84e8a2-88eb-4840-a4e5-fb2d1d48f2dd")
+		(uuid "211b3e13-59db-4522-a272-d3460721faf0")
 	)
 	(global_label "HPB04_N"
 		(shape input)
@@ -1957,7 +1957,7 @@
 			)
 			(justify right)
 		)
-		(uuid "38c73adc-e525-4ba9-9c92-266cfadd8ea9")
+		(uuid "67b7a1e3-ccdc-4ec1-b716-8a128282ca06")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 30.14 91.44 0)
 			(hide yes)
@@ -1980,7 +1980,7 @@
 			)
 			(justify left)
 		)
-		(uuid "b94761c6-b73e-4eab-9b5a-de3fe53c8457")
+		(uuid "0af491b6-5787-4e00-8036-bc23bfd4c919")
 	)
 	(wire
 		(pts
@@ -1990,7 +1990,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4605719f-bd8c-41aa-936a-871e2ed3244c")
+		(uuid "3381dc9e-0452-44cf-a577-28d211af17a0")
 	)
 	(global_label "HPB04_P"
 		(shape input)
@@ -2002,7 +2002,7 @@
 			)
 			(justify right)
 		)
-		(uuid "100610da-9bac-4fe0-91ba-916755194107")
+		(uuid "44a0434a-cf68-40a2-8525-087ccee5acb1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 30.14 93.98 0)
 			(hide yes)
@@ -2025,7 +2025,7 @@
 			)
 			(justify left)
 		)
-		(uuid "9f151259-77e9-459d-bb73-33e643749791")
+		(uuid "57ba64b5-e1db-49ec-855b-25536150ae24")
 	)
 	(wire
 		(pts
@@ -2035,7 +2035,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "95bf5fa4-4d21-486b-9900-b62908f98579")
+		(uuid "ee6d81e2-f75e-428c-8cc0-5e379e99306a")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -2048,7 +2048,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "35f03978-80cd-4e74-9851-31706ee04533")
+		(uuid "d6ce2790-096c-4f2e-a39c-2763871fe41b")
 		(property "Reference" "#PWR106"
 			(at 40.64 96.52 0)
 			(hide yes)
@@ -2109,7 +2109,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "2f6e1d7a-3f00-4305-82f9-6afad65974ef")
+			(uuid "3640ed05-81a3-477d-b5fc-345028c0a86e")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -2129,7 +2129,7 @@
 			)
 			(justify left)
 		)
-		(uuid "24b1c109-f85a-46fd-a0fd-f70b6651f926")
+		(uuid "bf15250e-d83c-4a4e-83a9-0e0938ed164f")
 	)
 	(wire
 		(pts
@@ -2139,9 +2139,9 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a2b7b5d3-4094-4dd4-ab7f-0771146aef80")
+		(uuid "a1aed98c-af22-4045-bc02-0bacbc7f22be")
 	)
-	(global_label "CAM1_EN"
+	(global_label "HDB00_CC"
 		(shape input)
 		(at 40.64 99.06 180)
 		(fields_autoplaced yes)
@@ -2151,9 +2151,9 @@
 			)
 			(justify right)
 		)
-		(uuid "500a858a-fd48-4bb6-b053-2d4e55d9b65c")
+		(uuid "c214f4aa-2906-47a1-9248-37b1c6625391")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 30.14 99.06 0)
+			(at 29.14 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2174,7 +2174,7 @@
 			)
 			(justify left)
 		)
-		(uuid "353d73c5-d955-461a-a6e7-6bbf47491689")
+		(uuid "a8b94b98-dc04-433b-b2ba-8db243f6ddd7")
 	)
 	(wire
 		(pts
@@ -2184,9 +2184,9 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "6ef64f8c-3b94-45ae-a11e-4cf31f88b4d5")
+		(uuid "b6e1c5f0-ca18-43b9-a6f7-5c49d9defb4c")
 	)
-	(global_label "CAM1_GPIO"
+	(global_label "HDB01"
 		(shape input)
 		(at 40.64 101.6 180)
 		(fields_autoplaced yes)
@@ -2196,9 +2196,9 @@
 			)
 			(justify right)
 		)
-		(uuid "273ec0bf-d198-4eac-93ee-856820c4bb36")
+		(uuid "04df6fdb-ee0b-4e0f-93f8-9adfb44fa3b5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 28.14 101.6 0)
+			(at 32.14 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2219,7 +2219,7 @@
 			)
 			(justify left)
 		)
-		(uuid "b252999f-614f-4fa0-92d0-7142285cbeaa")
+		(uuid "38fc304f-304f-4b67-b7c5-c6c002c9303a")
 	)
 	(wire
 		(pts
@@ -2229,7 +2229,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "cfe9db0b-a1bd-4994-b7cc-4a0a8910ea31")
+		(uuid "8cb042a9-9a9b-4e8a-97c7-e329250f4be4")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -2242,7 +2242,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "a5f9154d-2ed2-4be8-9bb1-60c267eadada")
+		(uuid "320753ff-0122-4adf-9e8c-ff98a4caa32b")
 		(property "Reference" "#PWR107"
 			(at 40.64 104.14 0)
 			(hide yes)
@@ -2303,7 +2303,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "bb9aee80-d6c7-4749-9e4c-015236313ffd")
+			(uuid "04058702-da51-4d08-9f4b-97360a4dd9a1")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -2323,7 +2323,7 @@
 			)
 			(justify left)
 		)
-		(uuid "90c63a80-8e4f-43df-bd41-3038a7665dff")
+		(uuid "360df5e1-938e-4977-98c3-49d5da06c88c")
 	)
 	(wire
 		(pts
@@ -2333,9 +2333,9 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "0b5481d9-ff91-4dfe-b93e-641b23c5025b")
+		(uuid "a172a957-d4ee-4575-b885-1779df0a2e9e")
 	)
-	(global_label "CAM1_SCL"
+	(global_label "HDB02"
 		(shape input)
 		(at 40.64 106.68 180)
 		(fields_autoplaced yes)
@@ -2345,9 +2345,9 @@
 			)
 			(justify right)
 		)
-		(uuid "6c227ab4-b83c-4372-8736-e9ea424d8ae0")
+		(uuid "1e0f905a-f4a4-498b-8100-eda8f070606d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 29.14 106.68 0)
+			(at 32.14 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2368,7 +2368,7 @@
 			)
 			(justify left)
 		)
-		(uuid "6aabb46b-240c-4e7c-a522-ce9d1bf422f5")
+		(uuid "eaa6345d-5faf-46c6-a568-150f2a4c9a41")
 	)
 	(wire
 		(pts
@@ -2378,9 +2378,9 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "30473bc1-bd9b-40ad-b98d-37e7b74022ee")
+		(uuid "c1af9512-08be-41ca-95df-5c777e73d282")
 	)
-	(global_label "CAM1_SDA"
+	(global_label "HDB03"
 		(shape input)
 		(at 40.64 109.22 180)
 		(fields_autoplaced yes)
@@ -2390,9 +2390,9 @@
 			)
 			(justify right)
 		)
-		(uuid "c9bc254b-b2ec-4c4e-a54a-e13c17c18973")
+		(uuid "a3700b3b-4334-41e6-8ee1-d7075315604d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 29.14 109.22 0)
+			(at 32.14 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2413,7 +2413,7 @@
 			)
 			(justify left)
 		)
-		(uuid "698cc8e5-ed6b-4039-be55-d78759849ebc")
+		(uuid "81b77c52-bc5e-4432-81fe-d17e85c4c543")
 	)
 	(wire
 		(pts
@@ -2423,7 +2423,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "28ad1bcb-d0cf-469e-968a-5f05e0b3d0fc")
+		(uuid "c5cacbb9-afc0-4360-bcad-62ec99215eee")
 	)
 	(global_label "CAM_3V3"
 		(shape input)
@@ -2435,7 +2435,7 @@
 			)
 			(justify right)
 		)
-		(uuid "947af6a1-a9ad-403c-a88b-be304e321c0f")
+		(uuid "0e5b7e4a-115e-444c-91a3-14ccaf9a59e2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 30.14 111.76 0)
 			(hide yes)
@@ -2458,7 +2458,7 @@
 			)
 			(justify left)
 		)
-		(uuid "f093ddd1-67f3-4ee1-b1c6-c578052afec3")
+		(uuid "b798e4cd-33a4-44e0-a9be-5aa0b21c147d")
 	)
 	(wire
 		(pts
@@ -2468,7 +2468,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "aa8957d2-72a1-467c-a3a1-4f0aeecfcbc5")
+		(uuid "5de6b408-5068-41d3-bc9e-0ef4a329ee4f")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -2481,7 +2481,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "5afcc62e-15c1-45f5-9f39-8ec8aee8c649")
+		(uuid "ca7c8f96-0f64-43ad-a49f-de8281d2521f")
 		(property "Reference" "#PWR108"
 			(at 50.8 125.73 0)
 			(hide yes)
@@ -2542,7 +2542,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "5fd06d1b-55cf-445d-b2af-460f9e8085e4")
+			(uuid "4256c2f8-9811-4bea-ab68-cf3af2280431")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -2564,7 +2564,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "59363c12-0e4f-4d75-97ed-6fcaf1fdeaeb")
+		(uuid "fd38ec3a-925d-4a56-8d53-4dea0a93ae3a")
 		(property "Reference" "J_CAM2"
 			(at 152.4 54.61 0)
 			(show_name no)
@@ -2624,73 +2624,73 @@
 			)
 		)
 		(pin "1"
-			(uuid "bfb3e04c-3add-47a3-8ec2-51afafd7508e")
+			(uuid "164718ed-6458-4e9d-bf5c-5d66d89e57d4")
 		)
 		(pin "2"
-			(uuid "1bc20277-eac7-4d64-b4e5-6ecb3d68a78f")
+			(uuid "d2c8ebd0-6f5c-4959-a3ed-f6c21873e4ae")
 		)
 		(pin "3"
-			(uuid "08883d9d-0d55-43d3-ae62-6c39447521d1")
+			(uuid "3fd89728-8130-4d17-89ae-f9ec7bd7491c")
 		)
 		(pin "4"
-			(uuid "0f236488-2b99-4d2e-8379-25ef2af36eb0")
+			(uuid "e7fa86c6-9aaa-4700-b64e-8a538bd05a03")
 		)
 		(pin "5"
-			(uuid "d7d864f8-b0db-4d75-99cd-909194fe9d69")
+			(uuid "9154ea0c-233d-4390-882e-a055fd637095")
 		)
 		(pin "6"
-			(uuid "26bbbae6-687e-4c31-b0ef-aff04da93d69")
+			(uuid "293bbc31-67a3-44db-a382-4b38415bd854")
 		)
 		(pin "7"
-			(uuid "25288586-5148-4ef0-8eb7-9a682a844fe9")
+			(uuid "5556a287-5c78-414b-9268-12ee95ae4398")
 		)
 		(pin "8"
-			(uuid "604748b9-a81c-4f07-8c3e-b6b0458617c9")
+			(uuid "eea361b7-07fc-4ddf-9ba7-766993e36ff0")
 		)
 		(pin "9"
-			(uuid "4de2f102-778c-45b2-ada0-7dea4f62799b")
+			(uuid "078dfe5d-fa6e-4239-95bb-1732bc320220")
 		)
 		(pin "10"
-			(uuid "2b461a08-c24c-48bc-9c7f-b3c69de05039")
+			(uuid "a2510eff-ed00-4ee7-91cd-3dc89431531d")
 		)
 		(pin "11"
-			(uuid "19699b5d-dd82-45c8-bbd5-6d0830de81e7")
+			(uuid "49d357c2-e110-43ec-a2e7-2d991dff145a")
 		)
 		(pin "12"
-			(uuid "41535049-401f-43f7-b81b-45d9d349d5a0")
+			(uuid "bbcab622-dc06-477a-ac60-9e2f3666e2ae")
 		)
 		(pin "13"
-			(uuid "d7e605ca-8a4b-4919-82e1-c5587391467c")
+			(uuid "9a22a39f-0d20-4315-bf3c-8bebf69ae663")
 		)
 		(pin "14"
-			(uuid "2ef0421f-fd1b-4a54-9ab2-424a763054ec")
+			(uuid "4acea973-66e5-4788-8b5e-d7c9dcbc4905")
 		)
 		(pin "15"
-			(uuid "be276d3f-d401-41b0-8c50-716d2743f0b8")
+			(uuid "fe05adec-97b6-491f-a47a-3b018b1cfcaa")
 		)
 		(pin "16"
-			(uuid "84962931-fff8-462f-8202-f11b584088ec")
+			(uuid "e079973e-de95-484d-8464-169e18bc7539")
 		)
 		(pin "17"
-			(uuid "f23a6a55-16d6-45d2-a6ef-fa0fc210aaca")
+			(uuid "99dead12-d57f-41bf-bbfe-b55d1496dc01")
 		)
 		(pin "18"
-			(uuid "c9e94474-b876-4d32-9999-815adcff03c8")
+			(uuid "c191564d-1ab9-4e70-82d2-4f599cda9a44")
 		)
 		(pin "19"
-			(uuid "1445ee96-b821-46bf-8e38-cd0ded06f02f")
+			(uuid "f79c58fc-0e29-4ba7-88d3-e0f2be98b3ee")
 		)
 		(pin "20"
-			(uuid "fc47fdef-01bb-49ad-862b-3861159786f5")
+			(uuid "30cea70d-80e6-4fd3-8a48-8c9dde9df0cc")
 		)
 		(pin "21"
-			(uuid "dddaf795-6d82-468e-bad1-be2a0277ecfe")
+			(uuid "896443c6-7556-410e-b349-3c37ba7162d6")
 		)
 		(pin "22"
-			(uuid "b100e87a-cc5d-416e-99b2-d8a5be48dbe8")
+			(uuid "78b359a9-0a26-4448-9cfb-8ce389d45243")
 		)
 		(pin "MP"
-			(uuid "d9f00d9a-4155-4f34-af13-985e6846c3d7")
+			(uuid "3b5727fd-f50a-4447-b67b-832450417fe6")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -2701,7 +2701,7 @@
 			)
 		)
 	)
-	(text "CAM2: MIPI CSI-2 x4, bank 65\nCLK HPB05_CC, D0-D3 HPB06..HPB09"
+	(text "CAM2: MIPI CSI-2 x4, bank 65\nCLK HPB05_CC, D0-D3 HPB06..HPB09\nEN/GPIO/SCL/SDA HDB04..HDB07"
 		(exclude_from_sim no)
 		(at 119.38 50.8 0)
 		(effects
@@ -2710,7 +2710,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "5a4bed4b-c0f5-47d3-8a0e-b1e5d0d8ee94")
+		(uuid "c6e7f9a0-251b-4669-ad6e-9284c0529345")
 	)
 	(wire
 		(pts
@@ -2720,7 +2720,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "68249a80-561c-46b4-8248-53359f5c6162")
+		(uuid "4e582e83-6526-4268-bf20-54e72b25abcc")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -2733,7 +2733,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "5a26cc9b-fd03-479e-be41-fcadbf1fdb2e")
+		(uuid "c6014d88-d9c2-4b12-972f-f3c60faaab6a")
 		(property "Reference" "#PWR109"
 			(at 142.24 58.42 0)
 			(hide yes)
@@ -2794,7 +2794,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "6f14f85d-ec2e-4f90-98c7-07da5b6edfa1")
+			(uuid "72ae995a-8ad7-4715-b99e-c9c37077d4e4")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -2814,7 +2814,7 @@
 			)
 			(justify left)
 		)
-		(uuid "34be0d37-38cd-4982-9a8e-876ae4897ecc")
+		(uuid "5ecd69b5-fc50-4fb1-b67c-279fab31067d")
 	)
 	(wire
 		(pts
@@ -2824,7 +2824,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d073763e-da32-489d-84d2-9e4d5c12f888")
+		(uuid "9aef5bc1-efc3-4fec-9f6f-300aac0a383a")
 	)
 	(global_label "HPB06_N"
 		(shape input)
@@ -2836,7 +2836,7 @@
 			)
 			(justify right)
 		)
-		(uuid "ebaa41dd-871a-4ad8-9b5a-b725b40cb1ce")
+		(uuid "80e7f96f-5c54-4096-bbe4-dacc12ddc13a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 131.74 60.96 0)
 			(hide yes)
@@ -2859,7 +2859,7 @@
 			)
 			(justify left)
 		)
-		(uuid "3d6f40e6-b058-4b32-bb19-91e3c12cc21d")
+		(uuid "3b3aadaf-a883-46f0-80cc-2d02e4940709")
 	)
 	(wire
 		(pts
@@ -2869,7 +2869,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "51c4fb62-0ea7-4eab-901c-72a72dadb2a6")
+		(uuid "d20af77d-381b-4be8-ae23-ea0cee7c56a2")
 	)
 	(global_label "HPB06_P"
 		(shape input)
@@ -2881,7 +2881,7 @@
 			)
 			(justify right)
 		)
-		(uuid "8583e57b-700e-4487-b229-e4b2c9ab96e9")
+		(uuid "c1a74f75-9a3e-463a-9c3c-d3d81a1a1ff4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 131.74 63.5 0)
 			(hide yes)
@@ -2904,7 +2904,7 @@
 			)
 			(justify left)
 		)
-		(uuid "6f4bd9c1-2ee8-4a3e-ad57-ee94f6a13a22")
+		(uuid "68e4f5ea-5b82-48d5-8741-be53c4262568")
 	)
 	(wire
 		(pts
@@ -2914,7 +2914,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ad94fb54-04c5-4bc5-9ce8-4d4e5639b159")
+		(uuid "0f92a3ba-108c-4e11-be26-4f64844e8e38")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -2927,7 +2927,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "8322d501-0877-4424-baf4-7c66dceae5f6")
+		(uuid "53ada0a4-7e9e-47fd-90e9-db8c0a21444d")
 		(property "Reference" "#PWR110"
 			(at 142.24 66.04 0)
 			(hide yes)
@@ -2988,7 +2988,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "25f5002a-f65a-424a-b996-64c39100930a")
+			(uuid "5b5691c2-1f5b-4f85-9295-02737ba82b0d")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -3008,7 +3008,7 @@
 			)
 			(justify left)
 		)
-		(uuid "46f3f254-81a8-4309-aeed-f51431c28603")
+		(uuid "76acd045-aefc-4eaf-9120-32eaa362ee12")
 	)
 	(wire
 		(pts
@@ -3018,7 +3018,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ccc168b1-c22a-41da-87c8-eee7f47c5d51")
+		(uuid "49b9e205-fde5-4b31-b197-507153ef1938")
 	)
 	(global_label "HPB07_N"
 		(shape input)
@@ -3030,7 +3030,7 @@
 			)
 			(justify right)
 		)
-		(uuid "9a52e461-722e-484d-a46a-eb538bb8ef08")
+		(uuid "69546186-ae42-498d-8600-833d90b8ec58")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 131.74 68.58 0)
 			(hide yes)
@@ -3053,7 +3053,7 @@
 			)
 			(justify left)
 		)
-		(uuid "e6ccd4f7-98d7-4fe7-b33f-974fa75f6f4b")
+		(uuid "7d29ef46-7fff-4eb0-bd84-157c1d5665b7")
 	)
 	(wire
 		(pts
@@ -3063,7 +3063,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a3d5cb61-db62-45bb-b95b-a1c336062e39")
+		(uuid "e896362d-d1e8-4dbf-b1be-0cf4cee20709")
 	)
 	(global_label "HPB07_P"
 		(shape input)
@@ -3075,7 +3075,7 @@
 			)
 			(justify right)
 		)
-		(uuid "ee1314bb-edf0-4f9c-bd97-760d3f7e0744")
+		(uuid "86338cdb-d6e7-4046-a3e7-83d9ddd5ae46")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 131.74 71.12 0)
 			(hide yes)
@@ -3098,7 +3098,7 @@
 			)
 			(justify left)
 		)
-		(uuid "5e20905a-74dd-4e26-93ee-b8ba439d9fe2")
+		(uuid "ef75ce95-66d9-44ed-984b-f353abff1b1d")
 	)
 	(wire
 		(pts
@@ -3108,7 +3108,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "16d30040-be11-4aeb-8aeb-97de43b6f530")
+		(uuid "a997f1df-a9b9-42ce-8fee-fe4c422dea58")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -3121,7 +3121,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "9a6d190d-0ff2-4ee0-b13c-99bad0542df0")
+		(uuid "afd5a12b-e427-4751-abe9-37d2889a32c3")
 		(property "Reference" "#PWR111"
 			(at 142.24 73.66 0)
 			(hide yes)
@@ -3182,7 +3182,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "c2456fcf-e6a9-4211-9b58-267d3798a4b7")
+			(uuid "7ebf823c-b679-48f8-bc65-3f409f040695")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -3202,7 +3202,7 @@
 			)
 			(justify left)
 		)
-		(uuid "e75899aa-deec-42d9-a6c3-6f4842653713")
+		(uuid "e66d0ade-e1ee-4633-93f1-0b7362ec2bb9")
 	)
 	(wire
 		(pts
@@ -3212,7 +3212,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d6415f4b-3239-4759-9659-7ddc9ae2bea7")
+		(uuid "09a55fba-9be1-45ed-ab27-c3e6d5acd171")
 	)
 	(global_label "HPB05_CC_N"
 		(shape input)
@@ -3224,7 +3224,7 @@
 			)
 			(justify right)
 		)
-		(uuid "fe79349d-2811-4b8e-b388-11cd4f1f274e")
+		(uuid "e7c5b319-9cfd-4352-b646-7ebe1ee175d0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 128.74 76.2 0)
 			(hide yes)
@@ -3247,7 +3247,7 @@
 			)
 			(justify left)
 		)
-		(uuid "82849eb4-345b-459d-8725-6cc751291b61")
+		(uuid "a986bd0f-2e97-4e74-bfa8-c0d0ac677727")
 	)
 	(wire
 		(pts
@@ -3257,7 +3257,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b70acbd8-f7cb-4c89-a360-d9c66d8c2877")
+		(uuid "4040deae-8f06-4e29-8045-313981306dbb")
 	)
 	(global_label "HPB05_CC_P"
 		(shape input)
@@ -3269,7 +3269,7 @@
 			)
 			(justify right)
 		)
-		(uuid "28d9bea7-77ee-42a6-8d23-267a4183ffca")
+		(uuid "be8c2830-589b-4433-8f4b-1d42e84a2112")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 128.74 78.74 0)
 			(hide yes)
@@ -3292,7 +3292,7 @@
 			)
 			(justify left)
 		)
-		(uuid "c878ae4d-5711-43cd-8dd1-b089d01798e6")
+		(uuid "a67fcb9e-62e9-44f4-a274-f6f7d3572949")
 	)
 	(wire
 		(pts
@@ -3302,7 +3302,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "5c43577a-6edc-403a-9450-caa5a87a004d")
+		(uuid "a400a66d-375b-4776-aee5-090a20161321")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -3315,7 +3315,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "76d60d03-a3ca-43a1-9368-142524c76c0f")
+		(uuid "7080b33e-003f-46cf-aa7f-46d951565c47")
 		(property "Reference" "#PWR112"
 			(at 142.24 81.28 0)
 			(hide yes)
@@ -3376,7 +3376,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "b6f8e828-75aa-4c17-9b00-0ad0b85efdbf")
+			(uuid "000e35c9-905c-4149-a596-7c12d2ce09da")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -3396,7 +3396,7 @@
 			)
 			(justify left)
 		)
-		(uuid "5f1a9c9c-13a1-4ba8-a7d6-322585d2e178")
+		(uuid "c9c5b122-c2c1-49d5-9f56-74b4bcb33a45")
 	)
 	(wire
 		(pts
@@ -3406,7 +3406,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "2a106fb4-e2eb-4967-8df3-e12eefeda923")
+		(uuid "01132556-3339-4cec-b6be-7a70fa21720a")
 	)
 	(global_label "HPB08_N"
 		(shape input)
@@ -3418,7 +3418,7 @@
 			)
 			(justify right)
 		)
-		(uuid "be3aa7e9-79fd-45ab-ba50-6ae3289758a0")
+		(uuid "3c5540ed-3d80-42f1-b79a-336f7cbe4351")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 131.74 83.82 0)
 			(hide yes)
@@ -3441,7 +3441,7 @@
 			)
 			(justify left)
 		)
-		(uuid "04eb19b3-8d51-4e85-9c75-9fa115ed9bb5")
+		(uuid "20433e8e-bb9c-4c2b-a4b0-1188766b8747")
 	)
 	(wire
 		(pts
@@ -3451,7 +3451,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "134f304f-d610-49a5-bec4-bc0ce68ae594")
+		(uuid "8038e5f3-1217-4823-ad77-d624cbd95a1b")
 	)
 	(global_label "HPB08_P"
 		(shape input)
@@ -3463,7 +3463,7 @@
 			)
 			(justify right)
 		)
-		(uuid "21923eaa-f89e-412b-8d4a-918b27dba6ff")
+		(uuid "73c15db1-837f-4e42-aa8f-238227791c5d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 131.74 86.36 0)
 			(hide yes)
@@ -3486,7 +3486,7 @@
 			)
 			(justify left)
 		)
-		(uuid "1c0ae926-a0af-465f-b4d6-4cabc2921dc5")
+		(uuid "f4036a97-57ba-426c-b50b-7ba3e3c9d423")
 	)
 	(wire
 		(pts
@@ -3496,7 +3496,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "35627eaa-f436-4d05-b57d-76ce4cea2b83")
+		(uuid "9c9754a0-e7cf-4774-be8d-d087d353d0c7")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -3509,7 +3509,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "40709222-c2b4-4934-81c5-88473e11a650")
+		(uuid "1aa400f7-c4e2-44dc-8255-b1e221642bcb")
 		(property "Reference" "#PWR113"
 			(at 142.24 88.9 0)
 			(hide yes)
@@ -3570,7 +3570,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "493151f3-f271-4689-afac-e0d98dcee2cb")
+			(uuid "bab2cecc-2834-4105-8a9f-15941d22dcc6")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -3590,7 +3590,7 @@
 			)
 			(justify left)
 		)
-		(uuid "cbc86ade-390b-410f-a3f7-0d29330f8c9e")
+		(uuid "c5ca41c6-aa8a-4d90-b6a3-7992e0264fa8")
 	)
 	(wire
 		(pts
@@ -3600,7 +3600,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "6a420272-f4b4-4800-8a4d-7a37f01382b2")
+		(uuid "ba68060e-12cc-41db-9cfd-1ea4b1939a9e")
 	)
 	(global_label "HPB09_N"
 		(shape input)
@@ -3612,7 +3612,7 @@
 			)
 			(justify right)
 		)
-		(uuid "8ccab3c2-b1b9-431f-bb45-3fe8ade2177b")
+		(uuid "3789e004-30c9-4bc2-93ff-fabc62f81d4b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 131.74 91.44 0)
 			(hide yes)
@@ -3635,7 +3635,7 @@
 			)
 			(justify left)
 		)
-		(uuid "3f883a7f-fc51-46e1-b78d-516f7a5915a6")
+		(uuid "5e3e20b8-55ee-47d6-a20d-7a30f2e88488")
 	)
 	(wire
 		(pts
@@ -3645,7 +3645,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e43273fc-7fb0-4225-bcab-5d36ba52ae49")
+		(uuid "8a05d4c4-eb6c-4c45-8dd4-a3ba55718bbd")
 	)
 	(global_label "HPB09_P"
 		(shape input)
@@ -3657,7 +3657,7 @@
 			)
 			(justify right)
 		)
-		(uuid "06d200d8-ade2-4ed9-b841-55c1fb418da0")
+		(uuid "88879846-76d4-4365-bd2b-c10fd13eeec3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 131.74 93.98 0)
 			(hide yes)
@@ -3680,7 +3680,7 @@
 			)
 			(justify left)
 		)
-		(uuid "8ea758f0-a32b-4edc-b3ea-d87b4ff16574")
+		(uuid "c7582e29-10a2-4bb9-ac24-d64f175e1bfd")
 	)
 	(wire
 		(pts
@@ -3690,7 +3690,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "0f33f9cc-e7f8-4cbc-a1ba-5f160b9c86ea")
+		(uuid "ae11a617-ff64-4d89-968a-a6dee830102c")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -3703,7 +3703,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "46b66397-2066-4b56-a716-99c0c13c012b")
+		(uuid "dc094ae9-b8be-4510-aba1-c31c2b7db1be")
 		(property "Reference" "#PWR114"
 			(at 142.24 96.52 0)
 			(hide yes)
@@ -3764,7 +3764,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "fd06a305-431c-4e54-82a8-5ff3680fcede")
+			(uuid "58e8d8a9-aaf9-4041-b8fd-e0fd9b077840")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -3784,7 +3784,7 @@
 			)
 			(justify left)
 		)
-		(uuid "bb608060-d0c5-4fc0-93bb-b71977c0a92f")
+		(uuid "51952f32-f5ae-4354-b47f-0d498d643721")
 	)
 	(wire
 		(pts
@@ -3794,9 +3794,9 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ac6ed1a5-1fd9-4006-bd52-86b65ac304ce")
+		(uuid "8e62129c-800e-4650-b583-f26696614d0f")
 	)
-	(global_label "CAM2_EN"
+	(global_label "HDB04"
 		(shape input)
 		(at 142.24 99.06 180)
 		(fields_autoplaced yes)
@@ -3806,9 +3806,9 @@
 			)
 			(justify right)
 		)
-		(uuid "91045c58-6178-4a73-b885-a0707ceafdbc")
+		(uuid "3076ee08-34b0-4940-bb1b-03412e32d296")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 131.74 99.06 0)
+			(at 133.74 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3829,7 +3829,7 @@
 			)
 			(justify left)
 		)
-		(uuid "39249bb5-1a64-4f9b-b170-209e25b5a150")
+		(uuid "35a223d3-08bd-4e0d-a4d6-83d4d26e990e")
 	)
 	(wire
 		(pts
@@ -3839,9 +3839,9 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "6086ab48-af46-47ad-bbd0-de96a3234d04")
+		(uuid "493ea3b2-505c-4593-9c8f-c803b46e4d58")
 	)
-	(global_label "CAM2_GPIO"
+	(global_label "HDB05"
 		(shape input)
 		(at 142.24 101.6 180)
 		(fields_autoplaced yes)
@@ -3851,9 +3851,9 @@
 			)
 			(justify right)
 		)
-		(uuid "b7a1d776-12a5-4425-857a-eb3dcbdfff85")
+		(uuid "d1ece5fa-e346-4c74-8890-64f7ab358e33")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 129.74 101.6 0)
+			(at 133.74 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3874,7 +3874,7 @@
 			)
 			(justify left)
 		)
-		(uuid "c72a96ed-091c-4fec-b9ec-70af80e40c27")
+		(uuid "dc35049f-8cb2-4f82-a862-412a7c402003")
 	)
 	(wire
 		(pts
@@ -3884,7 +3884,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ce2637d9-b35d-4831-b0b7-c1882b00d2aa")
+		(uuid "95555557-d330-4dea-ac33-953193b68291")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -3897,7 +3897,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "9c75444a-5b9e-4c38-a66a-a1f2820e82c1")
+		(uuid "9716f9c6-72a5-480c-bdb0-574bca1fdbcb")
 		(property "Reference" "#PWR115"
 			(at 142.24 104.14 0)
 			(hide yes)
@@ -3958,7 +3958,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "65b71a0c-36a5-4f7f-804f-c07dcbbb9aed")
+			(uuid "23f989ca-5a06-420a-86dc-1246e5bb3dc4")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -3978,7 +3978,7 @@
 			)
 			(justify left)
 		)
-		(uuid "cb340a20-91d6-4ef0-b1de-29b3c0a3c1dd")
+		(uuid "4e38ae95-9f3d-452e-8065-2bf9d67c008a")
 	)
 	(wire
 		(pts
@@ -3988,9 +3988,9 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "04c688a4-b2c6-4929-a5f0-80d825cca9cf")
+		(uuid "5f9e7e48-198a-467c-b27e-6065d4dfdec9")
 	)
-	(global_label "CAM2_SCL"
+	(global_label "HDB06"
 		(shape input)
 		(at 142.24 106.68 180)
 		(fields_autoplaced yes)
@@ -4000,9 +4000,9 @@
 			)
 			(justify right)
 		)
-		(uuid "bd51fd1f-6f19-4004-9721-fde5fbe4acb6")
+		(uuid "ae108c6d-f818-4b11-9ef4-8626270955fc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 130.74 106.68 0)
+			(at 133.74 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4023,7 +4023,7 @@
 			)
 			(justify left)
 		)
-		(uuid "f0bad24a-8842-4fbe-b5d8-1683f71d46bd")
+		(uuid "36bef407-724a-4aca-a3f8-73ceeca724d4")
 	)
 	(wire
 		(pts
@@ -4033,9 +4033,9 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "3c0f6436-44ed-4d85-a1b7-ba5fede58262")
+		(uuid "36ab6ea2-970a-4dbd-93fe-669fa40c9a00")
 	)
-	(global_label "CAM2_SDA"
+	(global_label "HDB07"
 		(shape input)
 		(at 142.24 109.22 180)
 		(fields_autoplaced yes)
@@ -4045,9 +4045,9 @@
 			)
 			(justify right)
 		)
-		(uuid "e661751a-5445-4ea1-8a58-3e8dc635d9e5")
+		(uuid "dfbaffb4-7c6b-4809-80bd-6c00b41fa5f6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 130.74 109.22 0)
+			(at 133.74 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4068,7 +4068,7 @@
 			)
 			(justify left)
 		)
-		(uuid "0c6fc017-a939-468e-9641-6d9e67c5aa72")
+		(uuid "2d2e7865-15fe-4370-8ef2-ec360e3b1590")
 	)
 	(wire
 		(pts
@@ -4078,7 +4078,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ab823f9c-b73a-464a-a63d-cf37f3f5dd41")
+		(uuid "9eb17d71-e018-491e-a136-1f34cc6b8caa")
 	)
 	(global_label "CAM_3V3"
 		(shape input)
@@ -4090,7 +4090,7 @@
 			)
 			(justify right)
 		)
-		(uuid "e47a73cf-6593-49c4-802a-1b4039fdc782")
+		(uuid "8956d1e7-7e3f-4b93-a94c-286cb44a6249")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 131.74 111.76 0)
 			(hide yes)
@@ -4113,7 +4113,7 @@
 			)
 			(justify left)
 		)
-		(uuid "fffb16d2-6f48-45f7-8ac1-19566b8ff817")
+		(uuid "7c0d2dcc-a33e-4d82-8967-1ceaf5efcce4")
 	)
 	(wire
 		(pts
@@ -4123,7 +4123,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "bed5d11f-5dac-46ee-bfd6-e15f6651e1f1")
+		(uuid "a9559220-af08-4e78-ad5c-b5da24463bc4")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -4136,7 +4136,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "8581861d-8049-4aac-8823-46b3510ab471")
+		(uuid "5fb89e03-c43c-498a-8ede-fd7b433e4753")
 		(property "Reference" "#PWR116"
 			(at 152.4 125.73 0)
 			(hide yes)
@@ -4197,7 +4197,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "0c1d4cd9-86ff-46fd-b543-c567e9bf8082")
+			(uuid "3d6b1f63-9b1f-4335-a367-4537f0c3ccbf")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -4219,7 +4219,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "6e7ce8b8-a698-40cc-8c61-2f71d2be04bd")
+		(uuid "6dcc83a4-6455-4bef-8323-7f7ca91850dc")
 		(property "Reference" "J_CAM3"
 			(at 254 54.61 0)
 			(show_name no)
@@ -4279,73 +4279,73 @@
 			)
 		)
 		(pin "1"
-			(uuid "16840ef8-6b55-42fd-ae1e-232f24fc9932")
+			(uuid "9ababbe9-540f-4ea3-bf95-606baa3ccad0")
 		)
 		(pin "2"
-			(uuid "18985d14-4801-4561-befd-76ae37110557")
+			(uuid "5bfda162-9c79-4549-9863-e9b5cfd970c1")
 		)
 		(pin "3"
-			(uuid "dee05d5f-4ad6-4067-b2cc-593badc13cf1")
+			(uuid "8fc4f587-57a4-4fdf-87ce-39c7b2b19a9d")
 		)
 		(pin "4"
-			(uuid "881cdfd5-6a8a-4df4-8640-0ae592c39e38")
+			(uuid "c27c02ae-1b25-4eb1-a00b-76d7fe106061")
 		)
 		(pin "5"
-			(uuid "25de4059-111a-4bce-a5d4-d5137b6966d6")
+			(uuid "46d7eea9-a2ba-4e6e-9a0f-4d333c25a6ed")
 		)
 		(pin "6"
-			(uuid "3eeb3c28-f413-4406-9d9e-114069262f34")
+			(uuid "426402c9-4ca2-4bff-916e-ee95a98723fc")
 		)
 		(pin "7"
-			(uuid "b46ca4ec-445c-4be8-9ea5-319bee3f99f2")
+			(uuid "ac9c7360-15bc-4712-9f91-6a2e51d0da05")
 		)
 		(pin "8"
-			(uuid "1e4dc6f7-d1ac-4fe7-bdbd-8be93430eb55")
+			(uuid "505dac52-027e-487b-980b-619ad7734a60")
 		)
 		(pin "9"
-			(uuid "e6d210f4-a020-4271-a2a1-81c57e5938da")
+			(uuid "e59079a8-8386-4646-a9fc-3d27ba3dceb8")
 		)
 		(pin "10"
-			(uuid "917bfd88-fb14-4491-b443-8f6b38f96059")
+			(uuid "4bc72159-82fd-49de-add0-80d27b9bb584")
 		)
 		(pin "11"
-			(uuid "76b7316b-84c2-4b12-8aa2-37528e93eb5f")
+			(uuid "1383b72b-b56c-4835-beec-f48057e468ef")
 		)
 		(pin "12"
-			(uuid "638160fd-9bcb-4783-a9b6-f6e6ad182b56")
+			(uuid "142121c2-e102-403a-befe-f79da494e60a")
 		)
 		(pin "13"
-			(uuid "c4550800-50e7-415d-865c-b80f3990b039")
+			(uuid "89381fc2-1e50-4a0c-9573-42a1e4c6cac3")
 		)
 		(pin "14"
-			(uuid "afcd0484-f30e-4170-9691-d14cc0154387")
+			(uuid "6e8583de-0c2b-4096-8108-c655d4c680a2")
 		)
 		(pin "15"
-			(uuid "18174db6-0538-4566-9871-1ae050244762")
+			(uuid "81704c92-8eb6-4911-aa9c-588b2029eb88")
 		)
 		(pin "16"
-			(uuid "fe3dd90b-885e-445e-a45a-d6b83c4d36f8")
+			(uuid "c515f996-8d31-41f4-b7b6-188b162f5efa")
 		)
 		(pin "17"
-			(uuid "5366297d-5c77-4c9d-bf89-d5f2451c5bee")
+			(uuid "039f881f-36f4-4a6a-9600-cecd57a76832")
 		)
 		(pin "18"
-			(uuid "786cd264-1677-4d95-8803-a2c7a3e51790")
+			(uuid "42c2ac2e-ac33-48f5-9b52-49c77e56f13f")
 		)
 		(pin "19"
-			(uuid "80ae55ea-507f-41a0-bb69-5c3277cbf730")
+			(uuid "c5d6ae50-f474-4461-bb18-2a6be51fbdb3")
 		)
 		(pin "20"
-			(uuid "dab09d06-676e-49c6-a8cf-ebdd600e50bc")
+			(uuid "4cad3f01-c093-46b5-aa15-1b007367a383")
 		)
 		(pin "21"
-			(uuid "49bb1c23-5a79-4a80-9e87-8cc458edb942")
+			(uuid "ed7b3354-98f6-4271-bd3f-80f09b0a8e8c")
 		)
 		(pin "22"
-			(uuid "84b213f5-7586-41b7-ad5d-3b885c8f6d24")
+			(uuid "cafc1a5d-b853-4549-b7d1-a8e8d3b73424")
 		)
 		(pin "MP"
-			(uuid "69247deb-6a3d-4dac-88f1-d55e8aea9096")
+			(uuid "c0310323-6d96-413c-b703-73c1e86c7775")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -4356,7 +4356,7 @@
 			)
 		)
 	)
-	(text "CAM3: MIPI CSI-2 x4, bank 65\nCLK HPB10_CC, D0-D3 HPB11..HPB14"
+	(text "CAM3: MIPI CSI-2 x4, bank 65\nCLK HPB10_CC, D0-D3 HPB11..HPB14\nEN/GPIO/SCL/SDA HDB08_CC..HDB11"
 		(exclude_from_sim no)
 		(at 220.98 50.8 0)
 		(effects
@@ -4365,7 +4365,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "73a59069-5801-4a96-b4f1-f1f125dab99d")
+		(uuid "4e7a146f-50ce-4c5a-8148-437077cdd8f1")
 	)
 	(wire
 		(pts
@@ -4375,7 +4375,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "73b296d1-56a8-4448-8d8d-ac89195a0c25")
+		(uuid "ba4817bf-c647-4ace-a152-1315fc4cd5ff")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -4388,7 +4388,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "d44bcee3-c913-4124-a5e5-f8f93316fc19")
+		(uuid "3f9ea2ee-6868-4815-95bf-813aa4a3755b")
 		(property "Reference" "#PWR117"
 			(at 243.84 58.42 0)
 			(hide yes)
@@ -4449,7 +4449,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "aabc651b-51b4-4668-8bd7-ff41bf50ee07")
+			(uuid "d7d498a5-27ad-48c5-ab87-8ad07fcdcd0a")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -4469,7 +4469,7 @@
 			)
 			(justify left)
 		)
-		(uuid "9c9ae3e2-2ccb-4c7c-8867-9fa0db5c8de4")
+		(uuid "eb238ab6-e272-4f5c-8c60-955c3e888eeb")
 	)
 	(wire
 		(pts
@@ -4479,7 +4479,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "fbeb3321-0cdd-425e-9a55-b26d0fb5f97d")
+		(uuid "2f6f84c6-221b-4a69-846c-8c59af604857")
 	)
 	(global_label "HPB11_N"
 		(shape input)
@@ -4491,7 +4491,7 @@
 			)
 			(justify right)
 		)
-		(uuid "b318d960-1d03-4c5a-8e6a-2e0d8c58db21")
+		(uuid "8cd219d0-f4ec-4f44-a352-dd9dbe4f8a41")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 233.34 60.96 0)
 			(hide yes)
@@ -4514,7 +4514,7 @@
 			)
 			(justify left)
 		)
-		(uuid "0122465b-77c8-4984-afd3-297184a2adf3")
+		(uuid "cc95ba96-17d3-479e-86c7-0e8d85c725dd")
 	)
 	(wire
 		(pts
@@ -4524,7 +4524,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "daa3e8aa-be43-49cc-b7fb-8299dc756b92")
+		(uuid "7455d270-57b9-4509-9ad6-94b878182978")
 	)
 	(global_label "HPB11_P"
 		(shape input)
@@ -4536,7 +4536,7 @@
 			)
 			(justify right)
 		)
-		(uuid "2a40af97-bf7d-499a-bec4-9d9c34e4a6d7")
+		(uuid "01ddc4c8-6da2-4636-a0fd-4c3a02bbd2b2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 233.34 63.5 0)
 			(hide yes)
@@ -4559,7 +4559,7 @@
 			)
 			(justify left)
 		)
-		(uuid "91749d8a-09a3-41c5-934d-7d72cb122e44")
+		(uuid "7213c2c0-b212-444c-937a-bfbbe59a114e")
 	)
 	(wire
 		(pts
@@ -4569,7 +4569,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "bba3c6f5-20c6-4ae3-866e-8804333d4a58")
+		(uuid "997d5933-8fde-4f0b-a944-c3c9b605d4b3")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -4582,7 +4582,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "d3ee6fad-377e-436d-b194-b27d1e3e279e")
+		(uuid "1ea83666-e0de-4fac-8cc5-58e926ca134d")
 		(property "Reference" "#PWR118"
 			(at 243.84 66.04 0)
 			(hide yes)
@@ -4643,7 +4643,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "071755ad-ccc9-4270-af85-b23a26690957")
+			(uuid "263e95ca-4b75-463c-bee6-a66171686761")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -4663,7 +4663,7 @@
 			)
 			(justify left)
 		)
-		(uuid "d6d17e14-0557-438b-9494-1cf259585e73")
+		(uuid "13d41674-2a77-454f-9a47-3be3bee74a15")
 	)
 	(wire
 		(pts
@@ -4673,7 +4673,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "6d35fd30-6240-4c6e-a04b-dc957c955a60")
+		(uuid "69a8d9cc-dc18-4329-aa43-078e46050c24")
 	)
 	(global_label "HPB12_N"
 		(shape input)
@@ -4685,7 +4685,7 @@
 			)
 			(justify right)
 		)
-		(uuid "a2a63937-5cda-4645-acc0-5a0866509fc0")
+		(uuid "fb661519-2c5e-4417-a2c1-a572c6358a5a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 233.34 68.58 0)
 			(hide yes)
@@ -4708,7 +4708,7 @@
 			)
 			(justify left)
 		)
-		(uuid "8449f0b8-c94d-4f6d-ab8f-dea41b754197")
+		(uuid "e2eb0369-bf3d-4e05-91f7-d19185b7e1f0")
 	)
 	(wire
 		(pts
@@ -4718,7 +4718,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a42d14d4-00cf-4ab4-b518-f548fa6fac67")
+		(uuid "f837a2b7-9483-4f92-a904-55b1c9724dd7")
 	)
 	(global_label "HPB12_P"
 		(shape input)
@@ -4730,7 +4730,7 @@
 			)
 			(justify right)
 		)
-		(uuid "f9e55ae6-5d5e-4fdc-8b0e-0c7aa0bed63a")
+		(uuid "a1a9a054-1787-4b7b-bdee-d2cb666f41c4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 233.34 71.12 0)
 			(hide yes)
@@ -4753,7 +4753,7 @@
 			)
 			(justify left)
 		)
-		(uuid "dac2000f-72a3-4563-879b-b23ca6ecf837")
+		(uuid "345dff17-b43b-404c-9afd-cfeb5e58df6b")
 	)
 	(wire
 		(pts
@@ -4763,7 +4763,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "cf29b050-e06a-4a3a-a4e3-4ecaddab57b6")
+		(uuid "ab4b27ae-d496-4364-9ec5-7de5f6691e10")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -4776,7 +4776,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "7cb45496-8623-4b38-8bc6-cd7fa769fa9f")
+		(uuid "f2e557e3-3945-4dcd-91cb-042847340166")
 		(property "Reference" "#PWR119"
 			(at 243.84 73.66 0)
 			(hide yes)
@@ -4837,7 +4837,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "bf84fe30-6285-4626-99f8-2f47f4651d57")
+			(uuid "8fe3cda6-d8a3-4b66-804f-4d0e93c81c0e")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -4857,7 +4857,7 @@
 			)
 			(justify left)
 		)
-		(uuid "1897965f-086b-4a24-b098-415876518591")
+		(uuid "038d474e-3c29-420a-955b-a6a6648a5c78")
 	)
 	(wire
 		(pts
@@ -4867,7 +4867,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "5de782f2-bdad-4997-afa6-e797c197ee5b")
+		(uuid "e1efc717-efb7-4178-b3d1-30e9f7841738")
 	)
 	(global_label "HPB10_CC_N"
 		(shape input)
@@ -4879,7 +4879,7 @@
 			)
 			(justify right)
 		)
-		(uuid "a758e2cf-0bd9-4d2b-bed3-fb08162d4958")
+		(uuid "f03c04ef-06d8-4a46-9968-93395509f2c7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 230.34 76.2 0)
 			(hide yes)
@@ -4902,7 +4902,7 @@
 			)
 			(justify left)
 		)
-		(uuid "d74f38c7-3cec-41d6-9462-d53f7de94f26")
+		(uuid "a324c6b1-322d-4496-bbd8-b895e12b5fab")
 	)
 	(wire
 		(pts
@@ -4912,7 +4912,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d8ae378f-da4e-439b-bd0d-fe6a1f59d77b")
+		(uuid "182be597-4ea7-40c6-aad6-29bf0cd56c68")
 	)
 	(global_label "HPB10_CC_P"
 		(shape input)
@@ -4924,7 +4924,7 @@
 			)
 			(justify right)
 		)
-		(uuid "a0c0c050-d4f4-46c3-b7f0-8d5a7e9da12b")
+		(uuid "0804e43b-1173-4fda-a7cc-bf1f9175750a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 230.34 78.74 0)
 			(hide yes)
@@ -4947,7 +4947,7 @@
 			)
 			(justify left)
 		)
-		(uuid "d4ffd177-a909-4c91-bb1f-ffe07ea75afc")
+		(uuid "51d5bc56-ab38-4e5e-8422-e3deb33b86c0")
 	)
 	(wire
 		(pts
@@ -4957,7 +4957,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d397471d-435f-4a11-b29b-542d50e8fc43")
+		(uuid "6a6e94e1-0a57-4019-916a-e22750d0b12f")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -4970,7 +4970,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "0130d80e-cb46-48e0-8263-5083a79cd4bc")
+		(uuid "4c963dcc-3c04-46f2-8bea-fedf6ab9b4e3")
 		(property "Reference" "#PWR120"
 			(at 243.84 81.28 0)
 			(hide yes)
@@ -5031,7 +5031,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "afa96d9c-6442-404d-941e-ba26ba4f3583")
+			(uuid "ccf09992-1748-4767-a3d6-c66e9d166e0f")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -5051,7 +5051,7 @@
 			)
 			(justify left)
 		)
-		(uuid "168adeaa-232a-446b-a831-4d355958737d")
+		(uuid "c1b26db2-8caa-4702-a00c-e58f4101f098")
 	)
 	(wire
 		(pts
@@ -5061,7 +5061,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "da9318fc-e4d2-40e5-8ca7-d9db82c98349")
+		(uuid "ea5baec6-5568-424a-ae74-cbde9581d5f4")
 	)
 	(global_label "HPB13_N"
 		(shape input)
@@ -5073,7 +5073,7 @@
 			)
 			(justify right)
 		)
-		(uuid "47fbb793-011e-48ea-a496-421c281c0d0b")
+		(uuid "5f8e5ca2-dacc-44f5-9bb0-34afdd9f0422")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 233.34 83.82 0)
 			(hide yes)
@@ -5096,7 +5096,7 @@
 			)
 			(justify left)
 		)
-		(uuid "8031a1ec-7d88-4305-86f7-e0a3ff95fe89")
+		(uuid "2e49cab2-083f-4925-a79e-5456631e2d3c")
 	)
 	(wire
 		(pts
@@ -5106,7 +5106,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d75b370a-34c9-484e-9766-43509806b473")
+		(uuid "7abc6c98-1d7d-4102-ab0d-6674f5c0c16d")
 	)
 	(global_label "HPB13_P"
 		(shape input)
@@ -5118,7 +5118,7 @@
 			)
 			(justify right)
 		)
-		(uuid "3026d98e-8ab5-4a54-83dc-a0af6fdc7f7b")
+		(uuid "76d03be1-251b-42da-8262-ba52fd7f4977")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 233.34 86.36 0)
 			(hide yes)
@@ -5141,7 +5141,7 @@
 			)
 			(justify left)
 		)
-		(uuid "c5f82e31-1766-4830-b408-462989b3d339")
+		(uuid "37c0666e-99c9-42a7-bd0a-e15a299d847a")
 	)
 	(wire
 		(pts
@@ -5151,7 +5151,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "5e7b9b1a-f0b9-4882-bda3-cfa846ebccfb")
+		(uuid "11a9b269-73dc-41b3-b55f-caec69b8b3c1")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -5164,7 +5164,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "c94bfa70-1858-4a4d-be91-2857e146a52b")
+		(uuid "c76955b8-9a49-45f6-b8b4-5c6dc643d253")
 		(property "Reference" "#PWR121"
 			(at 243.84 88.9 0)
 			(hide yes)
@@ -5225,7 +5225,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "29ea2b68-2014-44bb-b713-73a41bfae0c1")
+			(uuid "bf4afba9-8df5-4768-a70f-89fc92c056e2")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -5245,7 +5245,7 @@
 			)
 			(justify left)
 		)
-		(uuid "70ee5fbb-1be3-4f89-88f2-06886da2c5b6")
+		(uuid "ed1402b1-2789-4add-bc28-292c4e535837")
 	)
 	(wire
 		(pts
@@ -5255,7 +5255,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ed88949d-b36e-4e1c-8431-ec1de8fa0d9d")
+		(uuid "78e59352-0d42-4593-b6a0-50206225257c")
 	)
 	(global_label "HPB14_N"
 		(shape input)
@@ -5267,7 +5267,7 @@
 			)
 			(justify right)
 		)
-		(uuid "5f2219e1-a7ee-490a-ae11-7c9cfcfceaf4")
+		(uuid "c89bc83d-9249-46ec-b926-208d835e9f21")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 233.34 91.44 0)
 			(hide yes)
@@ -5290,7 +5290,7 @@
 			)
 			(justify left)
 		)
-		(uuid "c08f69c1-3f2c-4fea-ac8b-cb962a1bf76b")
+		(uuid "e65c199a-63dc-49f3-adf6-3ed0b248659a")
 	)
 	(wire
 		(pts
@@ -5300,7 +5300,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "aac13f00-8ff2-4873-8472-c308d1bbe75b")
+		(uuid "a06eed13-6475-4b10-a7bb-1afecb30adfd")
 	)
 	(global_label "HPB14_P"
 		(shape input)
@@ -5312,7 +5312,7 @@
 			)
 			(justify right)
 		)
-		(uuid "f454de6f-83bc-4977-a2ba-f92fa1dd30e4")
+		(uuid "84973e9d-02a4-46a7-bb07-799eddfbbeab")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 233.34 93.98 0)
 			(hide yes)
@@ -5335,7 +5335,7 @@
 			)
 			(justify left)
 		)
-		(uuid "905e2821-5d51-44c1-9549-3cadee951e3a")
+		(uuid "edf7a445-d2cf-4d44-aefe-cd182a8ddb52")
 	)
 	(wire
 		(pts
@@ -5345,7 +5345,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "695f3da7-8ec0-4359-8c7c-0380f6fb58c0")
+		(uuid "7f212431-973f-48ef-b1cf-f04edc6241ba")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -5358,7 +5358,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "02174863-baa1-4748-8983-23e9dd91ebd2")
+		(uuid "dcae3ff2-df54-4d0e-a155-129f2850b269")
 		(property "Reference" "#PWR122"
 			(at 243.84 96.52 0)
 			(hide yes)
@@ -5419,7 +5419,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "de128123-8a60-4305-8c8d-05adcc8a006d")
+			(uuid "446389b1-c67f-4eb2-a0f6-b5c3370d0e03")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -5439,7 +5439,7 @@
 			)
 			(justify left)
 		)
-		(uuid "13cf1917-f0db-4ff7-8727-47f7dc4a2ad3")
+		(uuid "e25a88e8-c271-4c12-8033-0c2e25e661b8")
 	)
 	(wire
 		(pts
@@ -5449,9 +5449,9 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b6417603-25b1-46bb-8a88-916557ef2df7")
+		(uuid "d4f17dbb-0332-4457-833e-bc576406453c")
 	)
-	(global_label "CAM3_EN"
+	(global_label "HDB08_CC"
 		(shape input)
 		(at 243.84 99.06 180)
 		(fields_autoplaced yes)
@@ -5461,9 +5461,9 @@
 			)
 			(justify right)
 		)
-		(uuid "260dd261-2180-49a1-a737-2346a00028dd")
+		(uuid "7bca6a2a-a9ee-48a8-a4ba-ce95db6ff292")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 233.34 99.06 0)
+			(at 232.34 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5484,7 +5484,7 @@
 			)
 			(justify left)
 		)
-		(uuid "f7daaa38-0103-489d-acdb-06285ad26fda")
+		(uuid "80a2557e-658b-4e6a-9cbe-921f26a5927a")
 	)
 	(wire
 		(pts
@@ -5494,9 +5494,9 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f6af0cd7-a200-491e-9890-ba8228fdad4e")
+		(uuid "2c1f9f16-d682-4800-ba5c-6d397da851f8")
 	)
-	(global_label "CAM3_GPIO"
+	(global_label "HDB09"
 		(shape input)
 		(at 243.84 101.6 180)
 		(fields_autoplaced yes)
@@ -5506,9 +5506,9 @@
 			)
 			(justify right)
 		)
-		(uuid "e1e3cb8f-6a91-4698-85b3-fcd019c5f108")
+		(uuid "621c09a1-aaa4-427d-b543-a647df2b5cd9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 231.34 101.6 0)
+			(at 235.34 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5529,7 +5529,7 @@
 			)
 			(justify left)
 		)
-		(uuid "195fa898-28fc-42cb-a359-3d26f7ad55f9")
+		(uuid "b01b45cf-5892-477a-b1ab-c529dc8f17cc")
 	)
 	(wire
 		(pts
@@ -5539,7 +5539,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4c1053f3-bbd7-46e6-9c45-a4b73d9ecc55")
+		(uuid "a9e8db19-d82b-4e65-9ffe-5fd08118dd24")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -5552,7 +5552,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "d62424fd-9540-4077-a83e-bc433b0199cf")
+		(uuid "1bd5d635-1d26-4041-a01c-0c4edaf2d956")
 		(property "Reference" "#PWR123"
 			(at 243.84 104.14 0)
 			(hide yes)
@@ -5613,7 +5613,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "d86d0c0d-20a3-45ad-bbda-d5575c57cd6b")
+			(uuid "b4164650-6132-48b1-9707-c579797f0001")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -5633,7 +5633,7 @@
 			)
 			(justify left)
 		)
-		(uuid "bf569deb-babb-4ed6-b080-c563c25104b1")
+		(uuid "1a26abeb-cb12-493c-bfc0-b9a5ba527963")
 	)
 	(wire
 		(pts
@@ -5643,9 +5643,9 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "dac9c02a-eeae-40bf-98b9-6bfeb9b7ed4a")
+		(uuid "9eb77cc0-0cad-407c-add0-af263fc24875")
 	)
-	(global_label "CAM3_SCL"
+	(global_label "HDB10"
 		(shape input)
 		(at 243.84 106.68 180)
 		(fields_autoplaced yes)
@@ -5655,9 +5655,9 @@
 			)
 			(justify right)
 		)
-		(uuid "c9d2a328-4ada-4f0e-bff1-a23d12dd8ab6")
+		(uuid "b9fcb2df-bacc-4658-a01c-d0352426107c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 232.34 106.68 0)
+			(at 235.34 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5678,7 +5678,7 @@
 			)
 			(justify left)
 		)
-		(uuid "c2987ece-0cd1-45c7-b23e-4c971facf01f")
+		(uuid "4a9e86fc-0aa5-4ec8-bd7f-e9dc84fc9e18")
 	)
 	(wire
 		(pts
@@ -5688,9 +5688,9 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "6eb7fc37-9709-417e-8530-aa6324826d24")
+		(uuid "9ef179eb-6c0d-429b-824d-cbfa99cb8815")
 	)
-	(global_label "CAM3_SDA"
+	(global_label "HDB11"
 		(shape input)
 		(at 243.84 109.22 180)
 		(fields_autoplaced yes)
@@ -5700,9 +5700,9 @@
 			)
 			(justify right)
 		)
-		(uuid "c21234c0-b40e-4e4c-bf31-1edbc95708dd")
+		(uuid "ca009c30-1a81-43f2-8c57-c1201ff3c14d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 232.34 109.22 0)
+			(at 235.34 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5723,7 +5723,7 @@
 			)
 			(justify left)
 		)
-		(uuid "367c7170-6ebe-4474-9b8b-5d5b08096e9f")
+		(uuid "f8c7c08a-3d45-4f63-9353-9715161a86fd")
 	)
 	(wire
 		(pts
@@ -5733,7 +5733,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4f7f6969-d84a-4abd-98f7-5c4d1cb1aaa2")
+		(uuid "ab40c3c0-9c52-47df-a657-b6d314f5a654")
 	)
 	(global_label "CAM_3V3"
 		(shape input)
@@ -5745,7 +5745,7 @@
 			)
 			(justify right)
 		)
-		(uuid "1471f7e1-a304-4e34-a183-57d59908dfd7")
+		(uuid "6eed6c02-340f-4676-a995-1773ec19764e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 233.34 111.76 0)
 			(hide yes)
@@ -5768,7 +5768,7 @@
 			)
 			(justify left)
 		)
-		(uuid "a8820f02-7fe2-487f-bbc7-9bc2fe8541d8")
+		(uuid "4e5423db-591a-4636-8e3b-9622b9a26902")
 	)
 	(wire
 		(pts
@@ -5778,7 +5778,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "6f650d57-2512-4895-81fe-781d8423d4e3")
+		(uuid "4cc85c0c-f2b7-472b-9b94-33bd8ddf12f5")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -5791,7 +5791,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "40eadc45-d1f8-4751-bd31-b32c34563965")
+		(uuid "defe5cf9-e118-4808-9a26-275201aa5c61")
 		(property "Reference" "#PWR124"
 			(at 254 125.73 0)
 			(hide yes)
@@ -5852,7 +5852,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "8eed33bb-6ae0-4b0d-8c1b-6e1b0c0e5969")
+			(uuid "9a801d5b-8729-4c63-a081-a61d85fc40d1")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -5874,7 +5874,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "8860b158-90a4-49f1-b379-224d43256dae")
+		(uuid "e1c22c1a-c85c-42d1-89f5-ac31841be9ed")
 		(property "Reference" "J_CAM4"
 			(at 355.6 54.61 0)
 			(show_name no)
@@ -5934,73 +5934,73 @@
 			)
 		)
 		(pin "1"
-			(uuid "a5b56235-4b03-44d2-bf8d-10e7dc3cacd1")
+			(uuid "f42eb60b-1517-416a-8c9e-c69394b2100a")
 		)
 		(pin "2"
-			(uuid "074fbdf0-0528-4adc-8000-6733f221df62")
+			(uuid "4f5a84e8-75c9-492f-8ae6-76eaf8d46f04")
 		)
 		(pin "3"
-			(uuid "46ab9a89-fe70-417d-ae10-8ad1ca05cb90")
+			(uuid "e2747ebd-436a-477f-b7b7-d0215f1a1332")
 		)
 		(pin "4"
-			(uuid "066ad11c-772c-4613-8d7f-c0b0bbe8a8e8")
+			(uuid "7fb26403-4540-44c6-a068-dd773b5b5a36")
 		)
 		(pin "5"
-			(uuid "e1083fc9-de08-44fe-ad94-b94cd1eb156e")
+			(uuid "4b8dd071-656d-4bd0-9d0d-aead00fe57b4")
 		)
 		(pin "6"
-			(uuid "abc58aba-c1f7-47f5-9d92-6a10df03a9f4")
+			(uuid "0b51761c-c0fe-4d04-b5c0-05ab69fc2e98")
 		)
 		(pin "7"
-			(uuid "13b80f64-fac7-4646-a2a3-1f2acc304d59")
+			(uuid "40a74bd4-2d9d-4765-aca9-a0b4e09c46ea")
 		)
 		(pin "8"
-			(uuid "f85a5bb8-bf28-4b50-9519-ed1db38a5d4f")
+			(uuid "b4aa72e2-b5be-44d3-beb6-bc64ecc5a41b")
 		)
 		(pin "9"
-			(uuid "89fe253c-3292-4ed7-a36e-dd7fe31b09b2")
+			(uuid "82c55cee-b20a-4d24-b8ba-abf1b3432376")
 		)
 		(pin "10"
-			(uuid "a9331a9e-1054-4c25-abf1-eb82949e5245")
+			(uuid "044bab37-8a66-4938-bc4c-d69f90e77e9f")
 		)
 		(pin "11"
-			(uuid "8cf46315-0bdd-4982-96af-f7270fe20405")
+			(uuid "fb5a1ab4-c26e-4a73-9a5a-82cd69efd690")
 		)
 		(pin "12"
-			(uuid "05640f74-1304-455b-ac66-bbfa1b362c98")
+			(uuid "bfcd3777-6054-428f-94e6-04c6e2d1991d")
 		)
 		(pin "13"
-			(uuid "ad1041b5-6cbb-4f50-8941-d603a65b4497")
+			(uuid "f706c24a-1864-493a-b429-72e454f0c900")
 		)
 		(pin "14"
-			(uuid "322480cc-140f-4a94-a4df-4874dc7d591d")
+			(uuid "eb920713-e1a7-4f30-8224-390eb7d43d1c")
 		)
 		(pin "15"
-			(uuid "cc6adadd-5c2e-4830-9297-7a7b437ccaf2")
+			(uuid "4a5c9ed9-ee0b-4b7c-8251-169ddaa58536")
 		)
 		(pin "16"
-			(uuid "a1f4a28a-29fa-43a8-a146-424b9a6c5ff5")
+			(uuid "0105a28f-cd3c-4d7b-ae07-37aa9b1471b2")
 		)
 		(pin "17"
-			(uuid "1d2ba3d6-eac5-4615-8dc5-b686bf872a65")
+			(uuid "4952ca05-18d5-48e5-b479-50034a30ca87")
 		)
 		(pin "18"
-			(uuid "89591aa9-6cef-40e4-ab3f-1a4a25079b8f")
+			(uuid "3de87567-de0d-4946-8684-307ea89c093c")
 		)
 		(pin "19"
-			(uuid "2bfd2475-8612-4384-a003-4b5f20b106ec")
+			(uuid "985eda8e-88c6-4228-8bcc-8ed75398475b")
 		)
 		(pin "20"
-			(uuid "11fe6aba-5815-40e8-af6c-b9eea1f8035f")
+			(uuid "e545a272-4ac7-4fc7-b72c-e5a2c222fef6")
 		)
 		(pin "21"
-			(uuid "bff724f2-bfc5-431e-a9a5-be1cde7f7f4e")
+			(uuid "9a6ec741-5e35-4a76-b54c-1d78d95fe1d2")
 		)
 		(pin "22"
-			(uuid "832e8954-4782-4cf2-95e5-ff0596411df1")
+			(uuid "3160c1a1-5e38-4ec1-848f-aec2a317da62")
 		)
 		(pin "MP"
-			(uuid "ce6424df-387b-4c09-955b-24d86e2331e8")
+			(uuid "26c388ee-c13b-428f-9d85-6aa91f3c6574")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -6011,7 +6011,7 @@
 			)
 		)
 	)
-	(text "CAM4: MIPI CSI-2 x4, bank 65\nCLK HPB15_CC, D0-D3 HPB16..HPB19"
+	(text "CAM4: MIPI CSI-2 x4, bank 65\nCLK HPB15_CC, D0-D3 HPB16..HPB19\nEN/GPIO/SCL/SDA HDB12..HDB15"
 		(exclude_from_sim no)
 		(at 322.58 50.8 0)
 		(effects
@@ -6020,7 +6020,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "21e4b492-87ed-4e3a-bf09-f971db7f61a7")
+		(uuid "74e8d749-5c4d-4ed9-ab5f-9cd2a0c52e4d")
 	)
 	(wire
 		(pts
@@ -6030,7 +6030,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "24646b7d-00ac-451d-9aa3-05c21f377e8d")
+		(uuid "760c842a-10c1-4179-a3ef-287c9aeeb2a9")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -6043,7 +6043,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "761941de-da48-47d0-adb9-4f290115602c")
+		(uuid "cd1430da-7d23-4dff-82bc-d0889de40ffe")
 		(property "Reference" "#PWR125"
 			(at 345.44 58.42 0)
 			(hide yes)
@@ -6104,7 +6104,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "08e03c1a-efde-4f87-9273-5c2c63290dd6")
+			(uuid "860bb16f-3db4-4ad1-a28e-5e7c0e432908")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -6124,7 +6124,7 @@
 			)
 			(justify left)
 		)
-		(uuid "cd5f36ee-89b8-4547-9f4d-faa02d8f9b9f")
+		(uuid "5553c66a-5396-43e3-bbde-4fc04efef201")
 	)
 	(wire
 		(pts
@@ -6134,7 +6134,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d9df7f52-b18d-43a3-96f1-e5a44fd1ebf4")
+		(uuid "ac71e7e3-ec8b-48c9-9365-c715969274f9")
 	)
 	(global_label "HPB16_N"
 		(shape input)
@@ -6146,7 +6146,7 @@
 			)
 			(justify right)
 		)
-		(uuid "210d9766-0a8b-4877-a7b0-75df18f1c326")
+		(uuid "54dda96a-90f9-4d2c-9676-a0636c58bb0d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 334.94 60.96 0)
 			(hide yes)
@@ -6169,7 +6169,7 @@
 			)
 			(justify left)
 		)
-		(uuid "945f8e34-401e-43d6-8d39-12d44d7f48f0")
+		(uuid "ccb94969-03e2-494e-be31-b4247611467c")
 	)
 	(wire
 		(pts
@@ -6179,7 +6179,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ae486d03-bf26-4782-b0d6-cb600a4fd6ce")
+		(uuid "915630bd-d682-4185-b296-167a133ead18")
 	)
 	(global_label "HPB16_P"
 		(shape input)
@@ -6191,7 +6191,7 @@
 			)
 			(justify right)
 		)
-		(uuid "8cf225db-85b7-4002-a046-5c70737c3159")
+		(uuid "a284a180-3076-4fc3-b63c-819d81826e50")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 334.94 63.5 0)
 			(hide yes)
@@ -6214,7 +6214,7 @@
 			)
 			(justify left)
 		)
-		(uuid "c8fb81b6-12db-46b3-89c3-a4146ada47d9")
+		(uuid "7cbf6932-e73e-494e-8849-6f6eebb3900a")
 	)
 	(wire
 		(pts
@@ -6224,7 +6224,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "5f59dd30-745a-4ca9-a0dc-80deb1dcfdf4")
+		(uuid "d928da08-6deb-4f0a-a2d7-bcb9c21604d1")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -6237,7 +6237,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "b4bd9536-0c22-4d7b-b505-e8d8823b7166")
+		(uuid "6778ed99-bb6c-48b8-a18b-4aeab41044dd")
 		(property "Reference" "#PWR126"
 			(at 345.44 66.04 0)
 			(hide yes)
@@ -6298,7 +6298,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "14f8a7c9-22ea-4027-95f5-cd494f8795f2")
+			(uuid "6ec40e79-2083-47ac-bcdb-848603024414")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -6318,7 +6318,7 @@
 			)
 			(justify left)
 		)
-		(uuid "ad198ac9-acee-4955-b4cf-48c2601d90af")
+		(uuid "dba6c433-24d2-41af-a50b-67dab6c5beb9")
 	)
 	(wire
 		(pts
@@ -6328,7 +6328,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a416c913-bd4d-49f0-9dac-f8f1cb5e7131")
+		(uuid "530b15df-5a44-41b8-a448-76d3241ce182")
 	)
 	(global_label "HPB17_N"
 		(shape input)
@@ -6340,7 +6340,7 @@
 			)
 			(justify right)
 		)
-		(uuid "c9153898-0869-4031-8c97-5678a4aef2ad")
+		(uuid "b0b71dfe-b926-4682-ad70-bbee8bc0f33c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 334.94 68.58 0)
 			(hide yes)
@@ -6363,7 +6363,7 @@
 			)
 			(justify left)
 		)
-		(uuid "9ab4537a-4d4c-461e-83f1-532cbb7187f0")
+		(uuid "12192863-d1fe-4ddc-baa1-bd8bb5e2be15")
 	)
 	(wire
 		(pts
@@ -6373,7 +6373,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "271ab53a-dbfc-4f7b-be19-f5067f22ae34")
+		(uuid "9e6bb3a9-debe-4fbc-b929-30c8cfbe7e53")
 	)
 	(global_label "HPB17_P"
 		(shape input)
@@ -6385,7 +6385,7 @@
 			)
 			(justify right)
 		)
-		(uuid "ba653f0c-f054-457a-9a75-f97d620c0ad9")
+		(uuid "d4b43c8a-1c20-4fd4-96e9-c61bec4ad6d0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 334.94 71.12 0)
 			(hide yes)
@@ -6408,7 +6408,7 @@
 			)
 			(justify left)
 		)
-		(uuid "efaedca7-8c43-46e8-bbc0-f6e96ed40db5")
+		(uuid "f654dab0-c4d4-4532-8233-1f393fb9245d")
 	)
 	(wire
 		(pts
@@ -6418,7 +6418,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "8f8420c7-b12f-4f2a-969f-1457e6f11d76")
+		(uuid "2985153d-96ea-4a12-8547-4d9a7f021dcc")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -6431,7 +6431,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "f020888b-3f4e-41fc-8b69-7ecb1a099783")
+		(uuid "43b9426f-099f-49a8-b2fd-d6c90994a6a8")
 		(property "Reference" "#PWR127"
 			(at 345.44 73.66 0)
 			(hide yes)
@@ -6492,7 +6492,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "25ff54e7-40f2-4203-a45d-6067100820b7")
+			(uuid "6f5f0f7b-8f3f-4ea8-82fc-d4d34d48b454")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -6512,7 +6512,7 @@
 			)
 			(justify left)
 		)
-		(uuid "3f312e2e-b0bc-49b6-8149-e73025aa4dd3")
+		(uuid "43dc3a52-aee2-422a-bd75-442cde21ef12")
 	)
 	(wire
 		(pts
@@ -6522,7 +6522,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "1f5fa893-e7c8-4897-8204-9c5b67d22c63")
+		(uuid "293b7c63-7a2c-4dd9-867d-15b2ec0d5fcc")
 	)
 	(global_label "HPB15_CC_N"
 		(shape input)
@@ -6534,7 +6534,7 @@
 			)
 			(justify right)
 		)
-		(uuid "5ba2b085-1b16-4cad-ad5a-7b2ab0200db5")
+		(uuid "c6d6315f-d400-4aa2-9e43-a2ee12b6a6d9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 331.94 76.2 0)
 			(hide yes)
@@ -6557,7 +6557,7 @@
 			)
 			(justify left)
 		)
-		(uuid "f8254024-2a21-4be0-83f4-ee881d0d8071")
+		(uuid "0e269291-2855-4e2e-a253-90a6f9664a1f")
 	)
 	(wire
 		(pts
@@ -6567,7 +6567,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e84a7eb9-037c-49da-bf25-fd8ba14c8df6")
+		(uuid "f0b8afb9-17fe-4ee6-a6f5-42d81ffd27c9")
 	)
 	(global_label "HPB15_CC_P"
 		(shape input)
@@ -6579,7 +6579,7 @@
 			)
 			(justify right)
 		)
-		(uuid "ae86ba8d-deea-4557-aa47-c6748198dd08")
+		(uuid "55a6f700-6494-4304-9380-c88bf5d2f10a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 331.94 78.74 0)
 			(hide yes)
@@ -6602,7 +6602,7 @@
 			)
 			(justify left)
 		)
-		(uuid "7ba289a5-e430-4cd2-902a-fa9d1af111a1")
+		(uuid "02d789ea-917c-4178-9a28-b0a4f6823f61")
 	)
 	(wire
 		(pts
@@ -6612,7 +6612,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "68f6c2fb-8584-46a1-9ae2-d2657a997a9d")
+		(uuid "8b3f102b-e390-485d-b672-08f7e07c587b")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -6625,7 +6625,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "288b7d3c-052e-45c1-b02a-976aef09dc37")
+		(uuid "fcb8dea9-2f01-46b9-bce8-1503beba9251")
 		(property "Reference" "#PWR128"
 			(at 345.44 81.28 0)
 			(hide yes)
@@ -6686,7 +6686,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "fe9bce63-c439-443b-b637-c5fb22f67a6b")
+			(uuid "3421adb9-2f6d-48c1-9021-6238d68d772f")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -6706,7 +6706,7 @@
 			)
 			(justify left)
 		)
-		(uuid "ac514275-2970-4051-9448-3453cb61e0a9")
+		(uuid "472d4e19-65bc-4449-ae07-52b984fb5097")
 	)
 	(wire
 		(pts
@@ -6716,7 +6716,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "6a5c6850-346e-4f0d-90ea-4e351d1f0389")
+		(uuid "14e3e8d0-0b2d-4bc4-95ed-165b5d4fb5ad")
 	)
 	(global_label "HPB18_N"
 		(shape input)
@@ -6728,7 +6728,7 @@
 			)
 			(justify right)
 		)
-		(uuid "f5281852-e99c-4f14-a744-2b619648e2de")
+		(uuid "210a367c-e8f8-4a24-a12c-9ca24182ebbb")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 334.94 83.82 0)
 			(hide yes)
@@ -6751,7 +6751,7 @@
 			)
 			(justify left)
 		)
-		(uuid "8796047e-dcd0-44ff-9c01-26474d0217ad")
+		(uuid "ae6174dc-12e4-4e26-b05f-b39e6a2feffc")
 	)
 	(wire
 		(pts
@@ -6761,7 +6761,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "3c2dcaa2-c5cd-4473-a1b1-c7da471c71ed")
+		(uuid "c1ea5e7b-323b-46e6-8858-45aa08dff2b5")
 	)
 	(global_label "HPB18_P"
 		(shape input)
@@ -6773,7 +6773,7 @@
 			)
 			(justify right)
 		)
-		(uuid "6c21e8a3-c40c-4e95-9a82-3275b395b00e")
+		(uuid "cb0446fb-2bbf-4758-aa03-7c410226456e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 334.94 86.36 0)
 			(hide yes)
@@ -6796,7 +6796,7 @@
 			)
 			(justify left)
 		)
-		(uuid "d9a17284-785f-4fa8-a149-9a252c729d73")
+		(uuid "f31feb38-6834-4de3-8f99-155ae244826c")
 	)
 	(wire
 		(pts
@@ -6806,7 +6806,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "7393d4a5-8da5-49c6-baad-2d0bc967dfff")
+		(uuid "63ca1f8f-4cb8-4db2-8845-e5cc91c7b3c9")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -6819,7 +6819,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "d3a5d940-056c-44bf-bdc4-c74cc4cb3677")
+		(uuid "182ef773-7dea-4e54-9fe6-196d08ade15f")
 		(property "Reference" "#PWR129"
 			(at 345.44 88.9 0)
 			(hide yes)
@@ -6880,7 +6880,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "5cf4c262-39c9-43ff-9791-74633ca25924")
+			(uuid "dae58063-843b-45d8-bfa2-ea83da625445")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -6900,7 +6900,7 @@
 			)
 			(justify left)
 		)
-		(uuid "edc72631-93f3-44ca-a477-2b5356fbc56b")
+		(uuid "cc8ba924-f96c-42d3-ae60-108a24118410")
 	)
 	(wire
 		(pts
@@ -6910,7 +6910,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "59b85256-7ae0-4d0c-820e-def5337f4a6b")
+		(uuid "f2c0ed14-1359-459e-afd6-89dc0d631eff")
 	)
 	(global_label "HPB19_N"
 		(shape input)
@@ -6922,7 +6922,7 @@
 			)
 			(justify right)
 		)
-		(uuid "ef4c7aeb-1792-4b1e-8aec-6191d2fcbd79")
+		(uuid "8664e153-4b24-4ae4-9398-a12c37aa4cab")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 334.94 91.44 0)
 			(hide yes)
@@ -6945,7 +6945,7 @@
 			)
 			(justify left)
 		)
-		(uuid "aa1ec9a6-4582-4f12-8edf-1ea08a70d2f9")
+		(uuid "cd2dc68a-0610-4a3c-a340-fd2de721d33c")
 	)
 	(wire
 		(pts
@@ -6955,7 +6955,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "2297b86d-e8f1-4c22-9822-c5e1594a2642")
+		(uuid "d78953c2-51e1-44cf-a7a6-632cd3e89afb")
 	)
 	(global_label "HPB19_P"
 		(shape input)
@@ -6967,7 +6967,7 @@
 			)
 			(justify right)
 		)
-		(uuid "97d0368c-40e3-4094-8103-3a4e6b2804df")
+		(uuid "3588370b-fd6e-4499-bd87-25ca0683a5a6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 334.94 93.98 0)
 			(hide yes)
@@ -6990,7 +6990,7 @@
 			)
 			(justify left)
 		)
-		(uuid "3c361b6b-58bc-40c4-9d13-84e844b7c984")
+		(uuid "6bee61b1-0dda-428b-8dad-532e4c966a6e")
 	)
 	(wire
 		(pts
@@ -7000,7 +7000,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "61df2cb8-5451-4482-be43-f7ff84385f2d")
+		(uuid "57736c1d-4eaf-4d8a-abf0-8e603678961e")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -7013,7 +7013,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "880ee6d5-fb4a-4fef-9262-90ad72d2ef49")
+		(uuid "fd0793d5-3ec6-4691-8058-3128f870a723")
 		(property "Reference" "#PWR130"
 			(at 345.44 96.52 0)
 			(hide yes)
@@ -7074,7 +7074,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "d3b415eb-640c-48da-a500-0dcb137e94c9")
+			(uuid "44466bce-15e5-4618-b34d-4ad8a6904c11")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -7094,7 +7094,7 @@
 			)
 			(justify left)
 		)
-		(uuid "ed299568-a957-4e0b-b748-091b420c167c")
+		(uuid "bb3b2256-dca1-4532-9b49-1159069ac439")
 	)
 	(wire
 		(pts
@@ -7104,9 +7104,9 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "8f9d4b1a-2620-4b81-9210-b1fc4d6b7675")
+		(uuid "eb76b107-81ca-46e8-b2fa-e997a8b94a72")
 	)
-	(global_label "CAM4_EN"
+	(global_label "HDB12"
 		(shape input)
 		(at 345.44 99.06 180)
 		(fields_autoplaced yes)
@@ -7116,9 +7116,9 @@
 			)
 			(justify right)
 		)
-		(uuid "b27a2b7a-34a9-4959-8337-8092daa9475e")
+		(uuid "ca0748dc-1e4e-4706-a0ad-b3c4ae5e443e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 334.94 99.06 0)
+			(at 336.94 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7139,7 +7139,7 @@
 			)
 			(justify left)
 		)
-		(uuid "77a75ee0-ed89-4865-a79d-204d5cd95a92")
+		(uuid "e177f93d-d84c-4d67-ab6f-487e9d28a2d1")
 	)
 	(wire
 		(pts
@@ -7149,9 +7149,9 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "abbf10c2-879f-4fcb-abd9-2f806295cc86")
+		(uuid "efbfc85d-4740-4ff8-a63a-84071dd3c5eb")
 	)
-	(global_label "CAM4_GPIO"
+	(global_label "HDB13"
 		(shape input)
 		(at 345.44 101.6 180)
 		(fields_autoplaced yes)
@@ -7161,9 +7161,9 @@
 			)
 			(justify right)
 		)
-		(uuid "2c165dc6-12e0-4b91-b1ad-3afa1388c9ad")
+		(uuid "a035546e-3076-4537-9525-8ceb1f80adf6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 332.94 101.6 0)
+			(at 336.94 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7184,7 +7184,7 @@
 			)
 			(justify left)
 		)
-		(uuid "8611c501-b27b-422b-898b-635ec5b35d3c")
+		(uuid "094c2e64-ceb2-4535-ad25-e58e31ff09f7")
 	)
 	(wire
 		(pts
@@ -7194,7 +7194,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "bd4264e8-0403-4871-8234-39603209f0a1")
+		(uuid "baf9a6eb-df76-4178-9ac7-6d28923cc356")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -7207,7 +7207,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "29784a94-ce6a-430f-969b-ba169f1785f0")
+		(uuid "75c667b2-92fb-418a-bc42-49cca09640e8")
 		(property "Reference" "#PWR131"
 			(at 345.44 104.14 0)
 			(hide yes)
@@ -7268,7 +7268,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "6f7a5685-f73f-45fd-b0a2-2adca8893a98")
+			(uuid "f2ad3e91-6ba5-4449-9734-31c9aba26128")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -7288,7 +7288,7 @@
 			)
 			(justify left)
 		)
-		(uuid "4c4cb066-de1e-43ae-95eb-6472a4ab0a42")
+		(uuid "a9240361-5713-4cde-b0fd-00e288ef2031")
 	)
 	(wire
 		(pts
@@ -7298,9 +7298,9 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "893e728a-23cb-44aa-87c5-1d71d69bd540")
+		(uuid "c245d770-cdc4-4e98-af1e-6b2089a48f05")
 	)
-	(global_label "CAM4_SCL"
+	(global_label "HDB14"
 		(shape input)
 		(at 345.44 106.68 180)
 		(fields_autoplaced yes)
@@ -7310,9 +7310,9 @@
 			)
 			(justify right)
 		)
-		(uuid "c9f01c58-dea8-4a44-a737-f3c6e9425045")
+		(uuid "6d5c6efc-ab43-4a81-8029-9282efb9f850")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 333.94 106.68 0)
+			(at 336.94 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7333,7 +7333,7 @@
 			)
 			(justify left)
 		)
-		(uuid "dbd8d9a5-c253-44d6-bfb1-e6b51c4fa520")
+		(uuid "0a72eb7b-41ba-4561-b7e7-456624a021e7")
 	)
 	(wire
 		(pts
@@ -7343,9 +7343,9 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "0f7121ba-8826-4995-b57d-5a14f7193342")
+		(uuid "56896261-79ad-4134-8803-d774d0759ffa")
 	)
-	(global_label "CAM4_SDA"
+	(global_label "HDB15"
 		(shape input)
 		(at 345.44 109.22 180)
 		(fields_autoplaced yes)
@@ -7355,9 +7355,9 @@
 			)
 			(justify right)
 		)
-		(uuid "1db3f557-22a6-4674-8acd-a1c8dc2f8878")
+		(uuid "99cfd324-2b9e-4adc-9664-9082b71c5888")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 333.94 109.22 0)
+			(at 336.94 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7378,7 +7378,7 @@
 			)
 			(justify left)
 		)
-		(uuid "d79de4e7-a76b-497f-a017-6dabd2a66954")
+		(uuid "999e5397-9076-4376-b799-137ec2dde185")
 	)
 	(wire
 		(pts
@@ -7388,7 +7388,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9bdda344-4876-4195-98a3-8472051ed110")
+		(uuid "e15e95b5-3ded-4d6b-a8aa-7baaf6c2ae0c")
 	)
 	(global_label "CAM_3V3"
 		(shape input)
@@ -7400,7 +7400,7 @@
 			)
 			(justify right)
 		)
-		(uuid "141e615a-8e45-46ac-aa46-a7eb4f96f1c5")
+		(uuid "83732f94-2632-471a-a14a-1ec828b84b6e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 334.94 111.76 0)
 			(hide yes)
@@ -7423,7 +7423,7 @@
 			)
 			(justify left)
 		)
-		(uuid "17c652bc-1e82-49b4-980d-2a1b5942f6cc")
+		(uuid "8155f6a8-3657-46dc-8e46-6859792ca5fb")
 	)
 	(wire
 		(pts
@@ -7433,7 +7433,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b27b536d-0c2d-4dbf-ae3d-ee9fdcceb72f")
+		(uuid "059abeb1-32c8-468c-8b4d-43cc4951e874")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -7446,7 +7446,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "54842a86-4570-4d65-8c84-5669ff830ca9")
+		(uuid "a1676fdc-9d93-4ea6-8740-c27bf936e32a")
 		(property "Reference" "#PWR132"
 			(at 355.6 125.73 0)
 			(hide yes)
@@ -7507,7 +7507,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "9dbc57d2-3d14-44d7-b69a-195da2c2937e")
+			(uuid "61200b07-ccf0-41ef-9fbc-133202e4e567")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -7529,7 +7529,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "a4282da2-5242-4085-afba-7588c03cb98d")
+		(uuid "b8bccbc0-fae1-4231-a0bc-0b286911b323")
 		(property "Reference" "J_CAM5"
 			(at 50.8 157.48 0)
 			(show_name no)
@@ -7589,73 +7589,73 @@
 			)
 		)
 		(pin "1"
-			(uuid "de5f4343-aed9-4225-8503-2295427cd4ac")
+			(uuid "ee2059f2-7785-41be-823b-34a49ba72c8e")
 		)
 		(pin "2"
-			(uuid "eaee884b-b274-4d45-93a8-c2a7a2c78c05")
+			(uuid "0d7a866a-ef57-47da-b6a4-c180db4004fb")
 		)
 		(pin "3"
-			(uuid "9cca8b97-1e7f-4f8b-a755-79ed911b8514")
+			(uuid "79b4ae5e-a6c2-401a-81bd-37140c3e1610")
 		)
 		(pin "4"
-			(uuid "e966b001-204f-4fe6-822b-3eab5d80d31f")
+			(uuid "dff14ca8-b9d1-4da8-ae96-65cc76981d94")
 		)
 		(pin "5"
-			(uuid "4bb9da45-6ea3-4f97-b2c5-ab1a311e8075")
+			(uuid "70481db2-5be3-40d0-8dac-10a325379306")
 		)
 		(pin "6"
-			(uuid "839de500-3e94-4055-8533-558bf961d68b")
+			(uuid "fca4c853-eddc-4bf0-afaa-7bfc9019e584")
 		)
 		(pin "7"
-			(uuid "7969eedf-2a61-48e8-88bf-f4e354af3009")
+			(uuid "498b9122-92ea-4a34-ba30-c92832284b88")
 		)
 		(pin "8"
-			(uuid "f53576ed-4d21-4f72-9ae4-8c7870e4de1d")
+			(uuid "01c21c52-35b6-4fcf-a8e9-704a599bd01e")
 		)
 		(pin "9"
-			(uuid "2600ff07-e837-4308-a412-1395a6e3175b")
+			(uuid "dc65cba7-c8c5-4236-b5f2-5a73db4f787e")
 		)
 		(pin "10"
-			(uuid "2246a447-c639-46ba-9f31-0d2d839acc21")
+			(uuid "a1bf8d8f-df7b-449b-b72b-ec0922ae0714")
 		)
 		(pin "11"
-			(uuid "981ec484-95d8-4b60-bd9c-f58ebde3012b")
+			(uuid "eec63d14-e2ab-4668-b508-9fbf986c6c8c")
 		)
 		(pin "12"
-			(uuid "98aa4f9b-da2b-4910-b849-3a9bd77a346c")
+			(uuid "11c5e966-302d-4cec-89d9-158a78215a53")
 		)
 		(pin "13"
-			(uuid "27f505dc-4152-4ce4-9321-8ba98fed3581")
+			(uuid "7c9eb9ef-80f3-40ed-ae24-0c6b162d8127")
 		)
 		(pin "14"
-			(uuid "30ba9f3b-7d3d-4392-8997-fe8fd5e04099")
+			(uuid "6c6c0593-20b1-45ce-bdce-6880d051186a")
 		)
 		(pin "15"
-			(uuid "734c1990-2c8e-4899-9607-bbe4f4ff0272")
+			(uuid "9578b25a-7aa4-44ad-8e04-a16bf63b2cde")
 		)
 		(pin "16"
-			(uuid "8ff65636-6158-4c0b-8769-e2c13c1a4aac")
+			(uuid "abbf4a95-6f16-4e96-9c3e-0242026da934")
 		)
 		(pin "17"
-			(uuid "0e6df791-ed19-4e09-a06c-49524b2a4ca3")
+			(uuid "9e0cb3f8-cbba-42d5-a83a-79a41903a8d5")
 		)
 		(pin "18"
-			(uuid "ccb17778-6e9c-4ce3-85d5-6db339ec7357")
+			(uuid "e928453c-ff9c-45a5-b0f8-939adc80bcb6")
 		)
 		(pin "19"
-			(uuid "61a6533e-ec6e-48eb-9734-2a58a247c895")
+			(uuid "6a702fc2-9642-4ee0-93dd-58429d01f46c")
 		)
 		(pin "20"
-			(uuid "a5c21935-c5df-41e8-a723-aa3964403435")
+			(uuid "d1c233f7-80ee-4794-b035-9e17acc43ea3")
 		)
 		(pin "21"
-			(uuid "4a4c12c7-940b-4075-b9d5-96b86f43ad69")
+			(uuid "64bd0a5d-48dd-4a55-9331-6951eb19dd2b")
 		)
 		(pin "22"
-			(uuid "f1755b77-24cd-466a-abbd-88bb643e539e")
+			(uuid "d06f4eef-0b89-4680-97a6-e9fc78947994")
 		)
 		(pin "MP"
-			(uuid "1c85f726-3640-4bb3-9feb-0a9952f6bb96")
+			(uuid "4a2323b2-7ad0-4d18-8817-bb2ca2171e69")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -7666,7 +7666,7 @@
 			)
 		)
 	)
-	(text "CAM5: MIPI CSI-2 x4, bank 64\nCLK HPC00_CC, D0-D3 HPC01..HPC04"
+	(text "CAM5: MIPI CSI-2 x4, bank 64\nCLK HPC00_CC, D0-D3 HPC01..HPC04\nEN/GPIO/SCL/SDA HDC00_CC..HDC03"
 		(exclude_from_sim no)
 		(at 17.78 153.67 0)
 		(effects
@@ -7675,7 +7675,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "a7181289-0a8c-45c2-a3c1-17201c4cad55")
+		(uuid "e8c87ed8-87bd-4c61-aeb2-1dd827c1cce5")
 	)
 	(wire
 		(pts
@@ -7685,7 +7685,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "8f91f5ea-aa67-4dc9-8d49-cce4f02c8ca4")
+		(uuid "f0b8d8e6-e427-4f91-8edd-9abd2260a1e0")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -7698,7 +7698,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "c2c9d08b-ebd2-4c3c-b123-82a9a8583a8f")
+		(uuid "01742656-5bb9-44a1-8c12-b07b761a9cbd")
 		(property "Reference" "#PWR133"
 			(at 40.64 161.29 0)
 			(hide yes)
@@ -7759,7 +7759,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "64b60944-c3ea-492a-bb5c-9999a5daa242")
+			(uuid "3487a693-ae5c-485e-a618-13b9b4a3c008")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -7779,7 +7779,7 @@
 			)
 			(justify left)
 		)
-		(uuid "34d226f5-77d5-4b95-a2c8-c08a5d647219")
+		(uuid "7538211d-6222-418c-8525-d430059b5a77")
 	)
 	(wire
 		(pts
@@ -7789,7 +7789,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d66d0da4-fc6d-4347-a7af-ab003a667f60")
+		(uuid "6d337f6c-6f45-44e4-9452-736f18f965c8")
 	)
 	(global_label "HPC01_N"
 		(shape input)
@@ -7801,7 +7801,7 @@
 			)
 			(justify right)
 		)
-		(uuid "d576acaf-f958-4371-926b-c1e91f8f9f02")
+		(uuid "f5534571-3343-4180-bed6-aafdb78537c2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 30.14 163.83 0)
 			(hide yes)
@@ -7824,7 +7824,7 @@
 			)
 			(justify left)
 		)
-		(uuid "106d0c12-ee42-474c-a04a-faef70ca4d01")
+		(uuid "fbf98e0d-834c-48bd-a392-42ef15ff7269")
 	)
 	(wire
 		(pts
@@ -7834,7 +7834,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e2ad21c8-2037-4bc5-8f5d-435b652c89c2")
+		(uuid "d7391313-2145-4d15-8244-6a6c9742e8fd")
 	)
 	(global_label "HPC01_P"
 		(shape input)
@@ -7846,7 +7846,7 @@
 			)
 			(justify right)
 		)
-		(uuid "5431531e-5d47-4ce3-844a-1b6a796d71d7")
+		(uuid "ba85647d-32d6-41ec-bad4-1271c39f8d29")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 30.14 166.37 0)
 			(hide yes)
@@ -7869,7 +7869,7 @@
 			)
 			(justify left)
 		)
-		(uuid "a6f438f6-266d-4ec5-9612-19e30482b73c")
+		(uuid "25c7f8cb-e541-417a-8aa2-7354189df4c7")
 	)
 	(wire
 		(pts
@@ -7879,7 +7879,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "11d4fc22-f249-4231-b7e1-5fadd342e702")
+		(uuid "a1b5dde6-ea21-40b2-82a4-11152e65d582")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -7892,7 +7892,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "23bdd8c0-b1cf-472b-89ed-d62867e2df94")
+		(uuid "3d9924ea-dfc3-420f-9b7e-86109c568b68")
 		(property "Reference" "#PWR134"
 			(at 40.64 168.91 0)
 			(hide yes)
@@ -7953,7 +7953,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "ee668437-654e-4347-af20-0f133886e432")
+			(uuid "70b160a7-3607-46d7-97e6-3ed7554862b0")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -7973,7 +7973,7 @@
 			)
 			(justify left)
 		)
-		(uuid "91df3aea-220a-49d6-88ea-772349e3ee8a")
+		(uuid "af413bd3-c6fb-4ad8-8dab-33e4e7be0a38")
 	)
 	(wire
 		(pts
@@ -7983,7 +7983,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "830c38c7-b514-4e32-a8f8-5027faa00b18")
+		(uuid "3dda1f45-5895-4d6c-a01d-5ead0ce27984")
 	)
 	(global_label "HPC02_N"
 		(shape input)
@@ -7995,7 +7995,7 @@
 			)
 			(justify right)
 		)
-		(uuid "5d107d44-2968-4707-bea7-93973d63b9c0")
+		(uuid "0f86673e-fd77-44a3-84f3-c88ea80b9874")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 30.14 171.45 0)
 			(hide yes)
@@ -8018,7 +8018,7 @@
 			)
 			(justify left)
 		)
-		(uuid "82769d90-09a7-4aa2-a314-ee181111a4d5")
+		(uuid "d0444318-e489-4da8-a751-c7d532cb2bd5")
 	)
 	(wire
 		(pts
@@ -8028,7 +8028,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ecb19360-b59f-418f-9349-b67f9dc400e1")
+		(uuid "c2f28cd3-554c-4bc3-b3e8-58f5e4dc13f4")
 	)
 	(global_label "HPC02_P"
 		(shape input)
@@ -8040,7 +8040,7 @@
 			)
 			(justify right)
 		)
-		(uuid "b779a9f6-b12f-4282-80d1-6963ad8e6514")
+		(uuid "8e5d4c1f-082b-434b-89d1-30ce17750381")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 30.14 173.99 0)
 			(hide yes)
@@ -8063,7 +8063,7 @@
 			)
 			(justify left)
 		)
-		(uuid "869f8054-8de7-453f-9fdd-0ebd1509399e")
+		(uuid "181cc027-3a31-43b6-b1f7-72931770f1a2")
 	)
 	(wire
 		(pts
@@ -8073,7 +8073,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "bf56efd6-7133-44c5-a2b6-69a7ae0eb10a")
+		(uuid "5f3f3d59-a402-4cc7-a8b2-5546645a7ea2")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -8086,7 +8086,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "494711f7-6e2b-4e1b-b46b-ef80e5e556c1")
+		(uuid "eed51e73-203b-4a0f-b75a-60415d8c6b45")
 		(property "Reference" "#PWR135"
 			(at 40.64 176.53 0)
 			(hide yes)
@@ -8147,7 +8147,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "0951ab10-21bb-44e1-8d08-58f8eb431832")
+			(uuid "4cc5bd56-0c7f-4736-8083-d901cf1fd729")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -8167,7 +8167,7 @@
 			)
 			(justify left)
 		)
-		(uuid "d7650747-e4ba-4936-90c4-d18f0ab17fd8")
+		(uuid "64f56380-6400-4503-a2c7-eb6112a7343b")
 	)
 	(wire
 		(pts
@@ -8177,7 +8177,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "823db910-82a7-44d3-aef1-0976f0581744")
+		(uuid "b60dd629-d377-419c-8ee4-75055b6de640")
 	)
 	(global_label "HPC00_CC_N"
 		(shape input)
@@ -8189,7 +8189,7 @@
 			)
 			(justify right)
 		)
-		(uuid "96d79e4a-3420-4b0e-b377-3a8a7972a464")
+		(uuid "06a9a5d8-72b4-432f-a0de-36f87de1b684")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 27.14 179.07 0)
 			(hide yes)
@@ -8212,7 +8212,7 @@
 			)
 			(justify left)
 		)
-		(uuid "5f2b2e45-2ea1-4457-a224-593b1f2e7e51")
+		(uuid "9ecdcee2-bc45-4044-a698-09286b2297c2")
 	)
 	(wire
 		(pts
@@ -8222,7 +8222,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "eec04b93-d5c0-4e83-ab81-b05e9fb062a1")
+		(uuid "07e9388e-1649-4007-9d05-03f05dc919f5")
 	)
 	(global_label "HPC00_CC_P"
 		(shape input)
@@ -8234,7 +8234,7 @@
 			)
 			(justify right)
 		)
-		(uuid "d518da10-9555-4f40-a698-448829ff9bc2")
+		(uuid "d6011f69-3e55-493b-b2c6-c6c13753827d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 27.14 181.61 0)
 			(hide yes)
@@ -8257,7 +8257,7 @@
 			)
 			(justify left)
 		)
-		(uuid "66cc55e8-05ff-423a-9541-0eeb77f821f9")
+		(uuid "91784af1-f2cd-4909-97d5-1eb0c273283f")
 	)
 	(wire
 		(pts
@@ -8267,7 +8267,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a2756b9d-4b4f-4a18-b5b8-83f8c3f8852d")
+		(uuid "cb32baac-a1e6-4bec-922b-5d04d7a00c1f")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -8280,7 +8280,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "693a76fa-ec77-409c-a26c-b5b3a72d4294")
+		(uuid "5cca164f-17d0-4c60-a7c6-f9bde6ed25bf")
 		(property "Reference" "#PWR136"
 			(at 40.64 184.15 0)
 			(hide yes)
@@ -8341,7 +8341,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "f9a28458-359c-4d18-94b6-46d9a0ab97aa")
+			(uuid "f317d716-a81d-4876-8a25-1050a1b88c8c")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -8361,7 +8361,7 @@
 			)
 			(justify left)
 		)
-		(uuid "e664020c-bdf9-4ebb-983b-0aee3105a6c2")
+		(uuid "0ba20608-8439-43b0-8719-0d704afa5082")
 	)
 	(wire
 		(pts
@@ -8371,7 +8371,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "467b54e1-91b7-4cdb-90c2-e868b3ae92c9")
+		(uuid "05377cf0-a5fd-452e-bd1e-0d77d9de7adc")
 	)
 	(global_label "HPC03_N"
 		(shape input)
@@ -8383,7 +8383,7 @@
 			)
 			(justify right)
 		)
-		(uuid "6b446e1f-41da-4778-a250-c05f788a4a45")
+		(uuid "64a5f5b5-185f-463e-8a54-75500c0906e8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 30.14 186.69 0)
 			(hide yes)
@@ -8406,7 +8406,7 @@
 			)
 			(justify left)
 		)
-		(uuid "012fb8cc-92f5-4331-85db-d885f949fa1e")
+		(uuid "5f4bb762-edb2-450b-9968-55017ef6c10f")
 	)
 	(wire
 		(pts
@@ -8416,7 +8416,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "2d2db1a4-5ee1-466f-be77-0ad9b4b3c6c7")
+		(uuid "6bf17ecf-16f2-422e-9aa5-478db281cd57")
 	)
 	(global_label "HPC03_P"
 		(shape input)
@@ -8428,7 +8428,7 @@
 			)
 			(justify right)
 		)
-		(uuid "90e310b0-9af6-4834-8fb1-8fc3a9bbb9cb")
+		(uuid "015ba078-121e-4b26-af12-fa71af8e693c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 30.14 189.23 0)
 			(hide yes)
@@ -8451,7 +8451,7 @@
 			)
 			(justify left)
 		)
-		(uuid "ffe15ba5-e209-484f-aa6c-f4bea49efb8b")
+		(uuid "a4b59c8b-56ad-4682-8b09-a06c2b4c6aa0")
 	)
 	(wire
 		(pts
@@ -8461,7 +8461,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "de22481f-52f8-42c4-a361-c28695395222")
+		(uuid "7482266f-2a86-45dd-860d-c97fa6b3669a")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -8474,7 +8474,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "21dc36f2-d86c-4808-950c-bccfb49b17af")
+		(uuid "2db8c94b-131d-493d-a322-786f91926038")
 		(property "Reference" "#PWR137"
 			(at 40.64 191.77 0)
 			(hide yes)
@@ -8535,7 +8535,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "ccb94198-b455-4b6f-a87e-8abb9514df3d")
+			(uuid "d8f38594-f8b1-42ae-aa21-71bdbfd20ab4")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -8555,7 +8555,7 @@
 			)
 			(justify left)
 		)
-		(uuid "dbe29d28-2314-4df5-a4fe-1da92f3b7f6e")
+		(uuid "282a401b-d871-4fe3-b1ba-fe2cee9d8306")
 	)
 	(wire
 		(pts
@@ -8565,7 +8565,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d6dd4171-d292-44be-9f8d-b13d22552289")
+		(uuid "fd50d6c0-b674-45a6-b8b2-f7bcc64b4dda")
 	)
 	(global_label "HPC04_N"
 		(shape input)
@@ -8577,7 +8577,7 @@
 			)
 			(justify right)
 		)
-		(uuid "15d8bd09-9dfa-4d47-89ef-9becb9c213a1")
+		(uuid "e6eb3dbd-5cee-48f0-9c7c-464e3fda9368")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 30.14 194.31 0)
 			(hide yes)
@@ -8600,7 +8600,7 @@
 			)
 			(justify left)
 		)
-		(uuid "4937a1fe-fadb-4cc8-98eb-40c70e9959d6")
+		(uuid "495c1290-37e5-4f4e-8e55-b16f74cf21bf")
 	)
 	(wire
 		(pts
@@ -8610,7 +8610,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "652ec568-98b8-43c6-bfcd-16bf6e523918")
+		(uuid "7424a929-5358-4951-819e-be82a20d2ae3")
 	)
 	(global_label "HPC04_P"
 		(shape input)
@@ -8622,7 +8622,7 @@
 			)
 			(justify right)
 		)
-		(uuid "96cde6b0-7927-48f5-bdd1-544b77658c8b")
+		(uuid "6307eb42-a383-4202-900f-3a35997eabaa")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 30.14 196.85 0)
 			(hide yes)
@@ -8645,7 +8645,7 @@
 			)
 			(justify left)
 		)
-		(uuid "96567ac0-27a5-4925-b71e-b0686a8027a1")
+		(uuid "7f3366b3-004d-4fda-b8c3-db3be2ea0a67")
 	)
 	(wire
 		(pts
@@ -8655,7 +8655,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ccb28ff6-e3d6-42a7-bf87-af265df2c6f8")
+		(uuid "90771f2f-310d-4cb6-b6f5-25e4ad1bea38")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -8668,7 +8668,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "0b247f48-9bf6-4493-bd57-9ea229660030")
+		(uuid "f6f9a886-e070-4cae-8eff-3cf1ae0e417a")
 		(property "Reference" "#PWR138"
 			(at 40.64 199.39 0)
 			(hide yes)
@@ -8729,7 +8729,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "e4b278a8-6949-4275-9aa7-546623b9f9f1")
+			(uuid "3e063e90-d42f-4e36-ad63-53b4858ed4c0")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -8749,7 +8749,7 @@
 			)
 			(justify left)
 		)
-		(uuid "6005da17-9938-45bf-8c0c-b08a882df995")
+		(uuid "e6d619ca-10e6-4a03-b2c0-fa75ad736792")
 	)
 	(wire
 		(pts
@@ -8759,9 +8759,9 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c34c5e10-55b5-42e6-9bfd-e1bbcf1b925a")
+		(uuid "d15fd98b-6ac0-4ec6-aebc-b5267e761b33")
 	)
-	(global_label "CAM5_EN"
+	(global_label "HDC00_CC"
 		(shape input)
 		(at 40.64 201.93 180)
 		(fields_autoplaced yes)
@@ -8771,9 +8771,9 @@
 			)
 			(justify right)
 		)
-		(uuid "ea8c6920-1fa8-4c24-9739-3ca727eac0fa")
+		(uuid "7bdc1be2-2f68-477b-b516-6be349c61d10")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 30.14 201.93 0)
+			(at 29.14 201.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8794,7 +8794,7 @@
 			)
 			(justify left)
 		)
-		(uuid "a82067c5-7723-4413-988a-2c799e68daf9")
+		(uuid "1ff3632b-1977-4dd7-8fbb-f3d6b95e0a09")
 	)
 	(wire
 		(pts
@@ -8804,9 +8804,9 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f6016c4c-5c9e-41de-a3e4-87726a61ce20")
+		(uuid "0c109d68-523d-4659-b76c-0898e60c0086")
 	)
-	(global_label "CAM5_GPIO"
+	(global_label "HDC01"
 		(shape input)
 		(at 40.64 204.47 180)
 		(fields_autoplaced yes)
@@ -8816,9 +8816,9 @@
 			)
 			(justify right)
 		)
-		(uuid "a79649df-df88-4bf5-a36f-3cba20ca94a0")
+		(uuid "d3d08738-22d1-42b3-aa93-7861f4b48ac3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 28.14 204.47 0)
+			(at 32.14 204.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8839,7 +8839,7 @@
 			)
 			(justify left)
 		)
-		(uuid "e5de9fcb-d342-44de-be29-159c5b162438")
+		(uuid "adb45ac2-336e-43ab-9b81-edc88737415d")
 	)
 	(wire
 		(pts
@@ -8849,7 +8849,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "0062baa3-36b3-4d45-9a9d-a0fb989044e3")
+		(uuid "e9bc6d1d-c0f4-4945-b574-f7fd7347a665")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -8862,7 +8862,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "34cdc7d2-088a-4b4a-aaa1-ce41aaad71cd")
+		(uuid "68de6e41-d58f-4cd6-9c12-8856724b9b2b")
 		(property "Reference" "#PWR139"
 			(at 40.64 207.01 0)
 			(hide yes)
@@ -8923,7 +8923,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "1ba3b8f5-8c87-426a-98d9-8cf30e0db315")
+			(uuid "a2a09983-68a8-48de-97c1-2d88a6d468aa")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -8943,7 +8943,7 @@
 			)
 			(justify left)
 		)
-		(uuid "44a0b982-2643-4315-a0b0-de64d07aeb40")
+		(uuid "5602b568-8d5c-4d3a-a6fd-2a44bd2758e8")
 	)
 	(wire
 		(pts
@@ -8953,9 +8953,9 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d3a94dd5-8781-45a4-9244-287b87c74435")
+		(uuid "0c8d4218-3187-41f2-bc6f-d6ad405e1d19")
 	)
-	(global_label "CAM5_SCL"
+	(global_label "HDC02"
 		(shape input)
 		(at 40.64 209.55 180)
 		(fields_autoplaced yes)
@@ -8965,9 +8965,9 @@
 			)
 			(justify right)
 		)
-		(uuid "f252954f-d64b-4042-9496-f90cc2c2ab2d")
+		(uuid "3ac838c6-64d6-4513-a659-56f3c9711698")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 29.14 209.55 0)
+			(at 32.14 209.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8988,7 +8988,7 @@
 			)
 			(justify left)
 		)
-		(uuid "48cae818-efa5-4acc-bb7f-498592c138bf")
+		(uuid "c355e3b8-8097-4ace-8d8a-09a9baec1a48")
 	)
 	(wire
 		(pts
@@ -8998,9 +8998,9 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "13b57284-c6c1-4b8b-8db1-7aafb92c8548")
+		(uuid "abdaa526-ac6b-4b4a-b267-7d2397143c5a")
 	)
-	(global_label "CAM5_SDA"
+	(global_label "HDC03"
 		(shape input)
 		(at 40.64 212.09 180)
 		(fields_autoplaced yes)
@@ -9010,9 +9010,9 @@
 			)
 			(justify right)
 		)
-		(uuid "2b50e52e-4f5e-4ce8-a674-8958b9d04212")
+		(uuid "874e5596-669e-4a34-93d7-beec674a3f1b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 29.14 212.09 0)
+			(at 32.14 212.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9033,7 +9033,7 @@
 			)
 			(justify left)
 		)
-		(uuid "b0c189d8-87ef-4812-90c9-d3f252fad443")
+		(uuid "37e9f09e-7129-441c-935d-f78668f4bad8")
 	)
 	(wire
 		(pts
@@ -9043,7 +9043,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "3952a8c8-9425-49f7-9335-d81690e4d024")
+		(uuid "1c67ef10-1c67-49ef-91a6-adba340ae6bd")
 	)
 	(global_label "CAM_3V3"
 		(shape input)
@@ -9055,7 +9055,7 @@
 			)
 			(justify right)
 		)
-		(uuid "9b65deb8-6936-4f53-96d6-79470d491be6")
+		(uuid "18c3bbfa-f7bc-4d26-919c-8a935a82d415")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 30.14 214.63 0)
 			(hide yes)
@@ -9078,7 +9078,7 @@
 			)
 			(justify left)
 		)
-		(uuid "8374e481-74bb-4fe6-b22b-13f4c6b73908")
+		(uuid "13fbb35f-e7f4-4261-8285-ebc4a3e14ae7")
 	)
 	(wire
 		(pts
@@ -9088,7 +9088,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9517d531-62b0-4b9a-a2ea-7febdefbb977")
+		(uuid "ef2b747b-2e5a-4962-985c-e4c872768b79")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -9101,7 +9101,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "ec67a24d-57d3-44cc-bc8f-a85780cec30e")
+		(uuid "391cf204-39a8-45ca-8ada-a1a0fcbcaa41")
 		(property "Reference" "#PWR140"
 			(at 50.8 228.6 0)
 			(hide yes)
@@ -9162,7 +9162,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "aeab0f91-7e9d-4450-beed-828c625863e4")
+			(uuid "8d86a217-c939-4bcc-b193-9c35c07078f4")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -9184,7 +9184,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "08ec8a2f-9c18-445e-b28b-4c28a7de663b")
+		(uuid "8b802abb-3eb5-4110-a4ef-276ab6ab3e14")
 		(property "Reference" "J_CAM6"
 			(at 152.4 157.48 0)
 			(show_name no)
@@ -9244,73 +9244,73 @@
 			)
 		)
 		(pin "1"
-			(uuid "86b7a192-5ca4-4c40-a356-40ceb10b994d")
+			(uuid "3bb82d22-ef1b-442f-81c6-d9b4d18aaba7")
 		)
 		(pin "2"
-			(uuid "ab5e17fc-bde3-48e0-a0b7-a7f36127d30c")
+			(uuid "05262fc4-a1bc-41fb-a059-8c93f1ecf303")
 		)
 		(pin "3"
-			(uuid "d769708b-1c06-4a46-b784-3005f9c90564")
+			(uuid "13d8a74a-a3f8-4586-b2df-115c03aa358a")
 		)
 		(pin "4"
-			(uuid "23f69a1b-acad-46ac-955b-5fe197e0384a")
+			(uuid "299528c3-ed4c-411d-8dcd-5c00416eed9d")
 		)
 		(pin "5"
-			(uuid "b83e391a-a93d-4c3d-b6d2-50e9525bcc7b")
+			(uuid "35b889a4-7e67-446a-867b-7d87652f8667")
 		)
 		(pin "6"
-			(uuid "6798570e-e661-49e6-a52d-b5c506744803")
+			(uuid "c8d152a7-49fe-4578-ab02-55091e59a350")
 		)
 		(pin "7"
-			(uuid "2087a99f-9755-4c4c-86ca-e74cdca57957")
+			(uuid "2394450b-6e96-465d-9e0e-9159408216e0")
 		)
 		(pin "8"
-			(uuid "e36865ba-5305-4606-af4d-11931e0edd2f")
+			(uuid "09dbc31d-47a7-48a0-b46f-ae15f004aa17")
 		)
 		(pin "9"
-			(uuid "37731e9e-62b2-4c1d-9472-d387363adee1")
+			(uuid "e2cb8ffe-4da7-4aab-b1af-456ffdb07ab1")
 		)
 		(pin "10"
-			(uuid "c91e1988-bc76-4401-83df-302ca8ee6132")
+			(uuid "39831b81-5669-456a-b287-426ba57c49c9")
 		)
 		(pin "11"
-			(uuid "f09ad055-ad16-419f-8d3b-05fc7391783d")
+			(uuid "5dbc03d9-2fee-4196-8bb7-90e58991f905")
 		)
 		(pin "12"
-			(uuid "d323a23d-0083-4da7-90f6-be12bbdceeb6")
+			(uuid "4549a83f-ffa8-4a16-8b22-cdf58de570d5")
 		)
 		(pin "13"
-			(uuid "6249c59a-4ada-4ed9-aa3d-0f2ed1cd3dd0")
+			(uuid "8088c16d-ac81-43f0-83c6-30ab92272995")
 		)
 		(pin "14"
-			(uuid "12d5d377-3b27-4afc-9162-702b26deeadd")
+			(uuid "42f0095b-6762-4ab8-ab76-5d40b0149f25")
 		)
 		(pin "15"
-			(uuid "cbb206d7-bc12-4da3-a82e-bcb5bc99600c")
+			(uuid "44ff5c98-b57c-4513-808e-a22372eeb892")
 		)
 		(pin "16"
-			(uuid "033203fe-dfdc-4ba9-9b93-21cdad113308")
+			(uuid "aff0574a-5638-4f20-9631-b4947b77b22a")
 		)
 		(pin "17"
-			(uuid "c3653c1c-115b-44cd-aa73-2597d4b32e0e")
+			(uuid "fe527bd2-c060-4924-8454-bca0d1701c86")
 		)
 		(pin "18"
-			(uuid "1e067324-88ce-4fac-beb3-76ac0207e697")
+			(uuid "df9559ae-3d9c-4e7a-863b-28ac0074f67c")
 		)
 		(pin "19"
-			(uuid "aa01065f-8f62-4f46-8d2c-2b80eff47cfc")
+			(uuid "68be8d23-0cb0-4798-8df1-28d8fd742d54")
 		)
 		(pin "20"
-			(uuid "089d710d-8274-42ca-b112-85a14f1e238c")
+			(uuid "b31a5c3b-6588-4ae1-beea-b0a3ab0c0ffe")
 		)
 		(pin "21"
-			(uuid "710ff36b-b356-408a-9d90-9b8b7b882cd5")
+			(uuid "7bee9427-0c16-4ab0-b480-5a092c53866c")
 		)
 		(pin "22"
-			(uuid "fdf445de-4751-43ee-b497-5770fe6b737a")
+			(uuid "7c63c0ad-044e-43dd-9d20-50cbae2f7153")
 		)
 		(pin "MP"
-			(uuid "32b845e5-e5de-47c9-8163-0f093982da40")
+			(uuid "03f8a25d-700e-4c25-abaf-ea343b84c24b")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -9321,7 +9321,7 @@
 			)
 		)
 	)
-	(text "CAM6: MIPI CSI-2 x4, bank 64\nCLK HPC05_CC, D0-D3 HPC06..HPC09"
+	(text "CAM6: MIPI CSI-2 x4, bank 64\nCLK HPC05_CC, D0-D3 HPC06..HPC09\nEN/GPIO/SCL/SDA HDC04..HDC07"
 		(exclude_from_sim no)
 		(at 119.38 153.67 0)
 		(effects
@@ -9330,7 +9330,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "0c042820-3f73-431b-9767-c2e473155d99")
+		(uuid "2793ac38-c090-4683-bb8f-7cb15df8889f")
 	)
 	(wire
 		(pts
@@ -9340,7 +9340,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4a40edde-fc1f-488c-b3af-c08de12c1261")
+		(uuid "d5b793dc-65ef-4e8a-90f1-41f1db692631")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -9353,7 +9353,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "7c62c769-841f-455e-b86a-3a6ac7b05114")
+		(uuid "c92d97ef-f124-4f3b-b76d-bec0bcf08884")
 		(property "Reference" "#PWR141"
 			(at 142.24 161.29 0)
 			(hide yes)
@@ -9414,7 +9414,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "c601dcf6-9c0a-4a11-9a6c-454eed74032e")
+			(uuid "07b92512-edce-441d-9dd0-a7f23779cdd5")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -9434,7 +9434,7 @@
 			)
 			(justify left)
 		)
-		(uuid "58bb917b-0720-42bd-8ead-dae62b3220a5")
+		(uuid "34dc6bfa-1ff3-495e-bf39-06d6e190c34e")
 	)
 	(wire
 		(pts
@@ -9444,7 +9444,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c45c8313-ad63-4666-838b-fc77c4ec8d41")
+		(uuid "85e55c3b-848f-4a43-88e0-d6e7d87b354e")
 	)
 	(global_label "HPC06_N"
 		(shape input)
@@ -9456,7 +9456,7 @@
 			)
 			(justify right)
 		)
-		(uuid "dcf62653-be97-4bf7-874e-fdb677ecee3b")
+		(uuid "7e172f47-03ea-43e4-9216-a6257efb8a42")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 131.74 163.83 0)
 			(hide yes)
@@ -9479,7 +9479,7 @@
 			)
 			(justify left)
 		)
-		(uuid "9cd83d77-c49d-41df-8a55-b0d9392590a7")
+		(uuid "5eb6a7da-8c5c-49b5-ba17-dddb235e7d0b")
 	)
 	(wire
 		(pts
@@ -9489,7 +9489,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "df1345d1-4ad8-4489-9ff8-5b1825c62e18")
+		(uuid "c4e3f883-2c2a-4f6f-a85c-8700d273c3c7")
 	)
 	(global_label "HPC06_P"
 		(shape input)
@@ -9501,7 +9501,7 @@
 			)
 			(justify right)
 		)
-		(uuid "857ff0a4-1c4e-4943-9719-0dd264f0a70b")
+		(uuid "ff170984-c8ae-4f05-aba2-3e71ceda2ffb")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 131.74 166.37 0)
 			(hide yes)
@@ -9524,7 +9524,7 @@
 			)
 			(justify left)
 		)
-		(uuid "7780db30-ead8-44c1-9c3f-dcd41fc98a82")
+		(uuid "5ebb8e11-056e-48b3-87df-66a60f7d9643")
 	)
 	(wire
 		(pts
@@ -9534,7 +9534,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ce8e63b6-3cf6-4f5e-90de-6f48a4a7894d")
+		(uuid "dc0f1a6c-53de-428a-9b50-0b43e549ac9f")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -9547,7 +9547,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "9eb9c98a-e61a-4094-a626-c1248e1aedeb")
+		(uuid "573a3b25-7950-48ee-8082-a0781801b7f8")
 		(property "Reference" "#PWR142"
 			(at 142.24 168.91 0)
 			(hide yes)
@@ -9608,7 +9608,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "9b8a6889-52e2-4f57-ae2a-99bb2ed224ae")
+			(uuid "54484d89-81de-4c85-a1df-454c7358e5ac")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -9628,7 +9628,7 @@
 			)
 			(justify left)
 		)
-		(uuid "c646b5fe-8380-49e1-a0dc-e1726b2a6ebe")
+		(uuid "d7f93a68-73ea-4e11-8bc5-b81e248f4e07")
 	)
 	(wire
 		(pts
@@ -9638,7 +9638,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "26da3c91-daf2-457f-a07d-0672165d4826")
+		(uuid "64beceaf-0225-42d4-81a9-55d72d5a3d86")
 	)
 	(global_label "HPC07_N"
 		(shape input)
@@ -9650,7 +9650,7 @@
 			)
 			(justify right)
 		)
-		(uuid "62fd3fb7-e0a4-4026-a8f7-c09fc943540f")
+		(uuid "083d465b-270c-4a28-bff8-2d7850149fdb")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 131.74 171.45 0)
 			(hide yes)
@@ -9673,7 +9673,7 @@
 			)
 			(justify left)
 		)
-		(uuid "80d4449c-33d9-4e22-ac4e-3cfa903258f8")
+		(uuid "8385e983-f936-45f9-83ee-53a9a6801a60")
 	)
 	(wire
 		(pts
@@ -9683,7 +9683,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "33dba5e5-d6e4-419a-b270-3189e6f332b7")
+		(uuid "369ec446-9061-45e3-be26-7964689421a0")
 	)
 	(global_label "HPC07_P"
 		(shape input)
@@ -9695,7 +9695,7 @@
 			)
 			(justify right)
 		)
-		(uuid "6518e583-85d0-4d88-8f14-6c304c1d4731")
+		(uuid "514ca9e9-202f-4e70-8ad7-0f2696c13180")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 131.74 173.99 0)
 			(hide yes)
@@ -9718,7 +9718,7 @@
 			)
 			(justify left)
 		)
-		(uuid "e017610e-f232-4d79-8a9f-6b20da45db63")
+		(uuid "7275665a-b9d2-44ad-8ded-96a9b6998908")
 	)
 	(wire
 		(pts
@@ -9728,7 +9728,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "8af347dc-d1f0-4cb0-93ad-4f71f0647cae")
+		(uuid "940d3b72-8861-403b-8823-03f9323449f0")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -9741,7 +9741,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "7b9e3150-d019-4fe3-945c-fc2cfeb91891")
+		(uuid "2bf7c950-7ddb-43dd-906d-cce65f4bbcb5")
 		(property "Reference" "#PWR143"
 			(at 142.24 176.53 0)
 			(hide yes)
@@ -9802,7 +9802,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "449d65ad-bc8c-49ac-94a2-a9181e87baf0")
+			(uuid "438e68e5-96c6-46ef-9a00-8c2116a6bfb4")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -9822,7 +9822,7 @@
 			)
 			(justify left)
 		)
-		(uuid "bceafe84-37da-420d-a0fd-c836a8441a55")
+		(uuid "8bc33b4a-7fca-4745-a008-7a13d14b9bc5")
 	)
 	(wire
 		(pts
@@ -9832,7 +9832,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f4ef485a-861c-44e8-87ac-45dcaf67b42a")
+		(uuid "638f0645-d77a-4a61-8213-e8a1f2d7b6ca")
 	)
 	(global_label "HPC05_CC_N"
 		(shape input)
@@ -9844,7 +9844,7 @@
 			)
 			(justify right)
 		)
-		(uuid "449bf7e7-bbd8-4984-bbf7-8056cc74b68a")
+		(uuid "0a7df794-c81b-4431-bdbd-de0c3e0cc9d6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 128.74 179.07 0)
 			(hide yes)
@@ -9867,7 +9867,7 @@
 			)
 			(justify left)
 		)
-		(uuid "d5ce7658-6d0e-4112-aaa0-93c861b39968")
+		(uuid "7e6502da-0276-4fca-abd7-ec86f43882d5")
 	)
 	(wire
 		(pts
@@ -9877,7 +9877,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "90e5588f-e17e-4a45-8f32-aa179937657b")
+		(uuid "ae3fe2f2-a778-48a3-9ece-44a3a4f10205")
 	)
 	(global_label "HPC05_CC_P"
 		(shape input)
@@ -9889,7 +9889,7 @@
 			)
 			(justify right)
 		)
-		(uuid "845be192-65cf-4d0f-ab76-db43f5cdb5cd")
+		(uuid "f3eacf2c-cd38-411a-a023-4dc99af0e527")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 128.74 181.61 0)
 			(hide yes)
@@ -9912,7 +9912,7 @@
 			)
 			(justify left)
 		)
-		(uuid "2acf5e16-4da4-4781-81a3-6ae8dcc09551")
+		(uuid "3bad4a1f-a230-45bd-bbac-931ef4306615")
 	)
 	(wire
 		(pts
@@ -9922,7 +9922,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "79859799-0f24-45bb-8a44-c77f5d033660")
+		(uuid "1c149b1a-b40b-432b-a6ad-be7fb50341c1")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -9935,7 +9935,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "c2920604-9067-4320-aec6-4ebeb5e8fbfb")
+		(uuid "99243ee4-5ef5-429c-883f-2f3bc8e453eb")
 		(property "Reference" "#PWR144"
 			(at 142.24 184.15 0)
 			(hide yes)
@@ -9996,7 +9996,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "0d60e43b-df4d-4238-ac41-f583d51bee22")
+			(uuid "5006d9f7-d26c-474c-a67c-cda62976114d")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -10016,7 +10016,7 @@
 			)
 			(justify left)
 		)
-		(uuid "c071ff91-6c20-437c-ab85-7869c856feea")
+		(uuid "4bce3857-c263-4090-8df4-04ace188e5b7")
 	)
 	(wire
 		(pts
@@ -10026,7 +10026,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "8588a6d0-5451-46e3-916d-69ae34f4a4d3")
+		(uuid "32db1162-decd-4090-8ef6-6f17991e8327")
 	)
 	(global_label "HPC08_N"
 		(shape input)
@@ -10038,7 +10038,7 @@
 			)
 			(justify right)
 		)
-		(uuid "4d74e9ff-ff9c-4dc6-86eb-50f0f99a0c19")
+		(uuid "1cb179e5-200b-4e28-bc30-1e9c3fd11513")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 131.74 186.69 0)
 			(hide yes)
@@ -10061,7 +10061,7 @@
 			)
 			(justify left)
 		)
-		(uuid "fff8ad60-12df-4d27-a54d-7ad7d622a72c")
+		(uuid "50d5d7a2-3d60-478c-bb0c-3197760b14cc")
 	)
 	(wire
 		(pts
@@ -10071,7 +10071,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "5914f0c3-78e0-4a7d-bab1-3e5a1d75a884")
+		(uuid "54e26d8e-9e35-436d-b405-761d716df97f")
 	)
 	(global_label "HPC08_P"
 		(shape input)
@@ -10083,7 +10083,7 @@
 			)
 			(justify right)
 		)
-		(uuid "b6e023fd-7397-427a-a55e-1e6ad43641f5")
+		(uuid "cd1da9cd-0448-4b50-8565-0c4e2d4270ce")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 131.74 189.23 0)
 			(hide yes)
@@ -10106,7 +10106,7 @@
 			)
 			(justify left)
 		)
-		(uuid "15640fa2-f57a-428d-a903-7450e529db30")
+		(uuid "3602f685-dd5a-44f8-8d72-c6cee074039b")
 	)
 	(wire
 		(pts
@@ -10116,7 +10116,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "812fcffa-5df3-4b05-8fc2-5b9d3e306bbb")
+		(uuid "f04fa2a6-cec1-42de-b0da-37ceae42668b")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -10129,7 +10129,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "16ecb0a3-47cb-41e1-a065-178e34b9d68f")
+		(uuid "e9d01222-557d-46f2-8319-7ce36f025c6a")
 		(property "Reference" "#PWR145"
 			(at 142.24 191.77 0)
 			(hide yes)
@@ -10190,7 +10190,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "b8a8f5fb-3d62-4bdd-82ef-da2852039642")
+			(uuid "b5bc6954-d283-49bb-bb90-be0be020eb61")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -10210,7 +10210,7 @@
 			)
 			(justify left)
 		)
-		(uuid "acf3c62b-51a1-4e35-a7d9-1ae911f05fe1")
+		(uuid "c51df56f-d7d0-4145-ba30-c6e37a712f5e")
 	)
 	(wire
 		(pts
@@ -10220,7 +10220,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "6f4301ce-d112-4415-b86a-7d4a1e57d818")
+		(uuid "dfc6d06b-7a86-46c3-bab6-23b33086d0ca")
 	)
 	(global_label "HPC09_N"
 		(shape input)
@@ -10232,7 +10232,7 @@
 			)
 			(justify right)
 		)
-		(uuid "b663139e-96dd-4994-8d56-723a13df3e1c")
+		(uuid "5fdf0839-8922-432a-ab32-25e6c8d130dd")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 131.74 194.31 0)
 			(hide yes)
@@ -10255,7 +10255,7 @@
 			)
 			(justify left)
 		)
-		(uuid "519865ce-c9e2-425d-9509-dd5ccfb2c4e3")
+		(uuid "75621bca-8c4c-4e13-899b-0c523c2db848")
 	)
 	(wire
 		(pts
@@ -10265,7 +10265,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "7a33d58b-6f72-448e-a615-712daedaf264")
+		(uuid "cce1ba16-0cff-4e72-be5e-aab1e429d750")
 	)
 	(global_label "HPC09_P"
 		(shape input)
@@ -10277,7 +10277,7 @@
 			)
 			(justify right)
 		)
-		(uuid "f5457c57-a7d1-4367-b575-996a8252fe70")
+		(uuid "b029d9b3-ffd0-4fde-8752-d758c86a7430")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 131.74 196.85 0)
 			(hide yes)
@@ -10300,7 +10300,7 @@
 			)
 			(justify left)
 		)
-		(uuid "8d57f0d9-9429-4b80-8178-523c7a5b6246")
+		(uuid "60b92133-1dac-4dac-aa61-476d827228e8")
 	)
 	(wire
 		(pts
@@ -10310,7 +10310,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "718e024e-119e-4f40-9585-659c5c160c39")
+		(uuid "b29432ba-19d3-4dc8-bd72-4ab5dde7ad55")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -10323,7 +10323,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "e724acf6-eab9-475e-9f68-e6b7aff36203")
+		(uuid "588f632c-d8f6-4e9e-b0e0-72eb2de45eb1")
 		(property "Reference" "#PWR146"
 			(at 142.24 199.39 0)
 			(hide yes)
@@ -10384,7 +10384,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "128a383c-d4f6-45dc-a64e-b7029de172f1")
+			(uuid "8bf5dce2-d05d-481f-ae56-5b901ba31665")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -10404,7 +10404,7 @@
 			)
 			(justify left)
 		)
-		(uuid "a8e5c313-af5d-429c-a54b-d6d62b3b55a5")
+		(uuid "827db58e-3255-4f4e-8197-b921f8efc799")
 	)
 	(wire
 		(pts
@@ -10414,9 +10414,9 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d2c5825c-168b-43db-8650-d1f84781facc")
+		(uuid "7aabc6d1-8134-4174-a628-425ba774ed41")
 	)
-	(global_label "CAM6_EN"
+	(global_label "HDC04"
 		(shape input)
 		(at 142.24 201.93 180)
 		(fields_autoplaced yes)
@@ -10426,9 +10426,9 @@
 			)
 			(justify right)
 		)
-		(uuid "46472011-4cca-4f93-9bb7-cb0d086a3b47")
+		(uuid "0408929f-46da-4057-bf69-3978122443ca")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 131.74 201.93 0)
+			(at 133.74 201.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10449,7 +10449,7 @@
 			)
 			(justify left)
 		)
-		(uuid "68f23475-02c8-4f73-8952-8ec8ec208ab6")
+		(uuid "44b01a4f-e318-4b5f-852c-27270ef8c892")
 	)
 	(wire
 		(pts
@@ -10459,9 +10459,9 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "47866e84-028b-456f-a868-a9586dfe1cc1")
+		(uuid "ec8d183c-7007-47b4-b578-6b9b6b2ad301")
 	)
-	(global_label "CAM6_GPIO"
+	(global_label "HDC05"
 		(shape input)
 		(at 142.24 204.47 180)
 		(fields_autoplaced yes)
@@ -10471,9 +10471,9 @@
 			)
 			(justify right)
 		)
-		(uuid "91d4bec2-c7de-41be-97b0-ccb3e5a3386e")
+		(uuid "83dc92f1-c324-445b-ad63-92545b2a3bf8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 129.74 204.47 0)
+			(at 133.74 204.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10494,7 +10494,7 @@
 			)
 			(justify left)
 		)
-		(uuid "222efe5b-360f-455f-ad01-2eaa8ae1747c")
+		(uuid "206747fa-615d-4c2a-8e15-9aa6e6b43644")
 	)
 	(wire
 		(pts
@@ -10504,7 +10504,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c781098a-4e7f-4e91-9124-b35e29490252")
+		(uuid "b48558e0-0172-4999-9bf1-0ec0f38bbb84")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -10517,7 +10517,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "1647146d-e4f8-4229-8fae-56b090b789dc")
+		(uuid "4d55f6bb-8cfa-4ff6-add0-ce14a37cbe82")
 		(property "Reference" "#PWR147"
 			(at 142.24 207.01 0)
 			(hide yes)
@@ -10578,7 +10578,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "98bc6e2c-6be8-462e-bdae-1ed51da60595")
+			(uuid "9d5bdc39-40cf-4fa3-8a53-7de3b4d8a4e5")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -10598,7 +10598,7 @@
 			)
 			(justify left)
 		)
-		(uuid "07320d3a-e595-42b5-b328-788974cd8c52")
+		(uuid "f755a305-caa0-484f-aba2-4e9bf7e60dd2")
 	)
 	(wire
 		(pts
@@ -10608,9 +10608,9 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "57d3235b-7767-4689-ac3d-03490b9a2aaf")
+		(uuid "126cec47-a6c8-44f9-95af-fc6acc0c568c")
 	)
-	(global_label "CAM6_SCL"
+	(global_label "HDC06"
 		(shape input)
 		(at 142.24 209.55 180)
 		(fields_autoplaced yes)
@@ -10620,9 +10620,9 @@
 			)
 			(justify right)
 		)
-		(uuid "79fc3207-c1fe-485e-8eac-f77bcfe1d771")
+		(uuid "cbd4a59c-bd23-4928-91a8-4eba8bb3f7e2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 130.74 209.55 0)
+			(at 133.74 209.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10643,7 +10643,7 @@
 			)
 			(justify left)
 		)
-		(uuid "47f4d3a3-8a00-48bc-a222-b974580d27f3")
+		(uuid "ab32f7f8-6c39-49ec-a0d2-70eeba70ee82")
 	)
 	(wire
 		(pts
@@ -10653,9 +10653,9 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e3c8dad7-fd6e-4f85-947a-81a72d932bee")
+		(uuid "6e1f03e4-50c8-4abb-8713-69d58cd3b596")
 	)
-	(global_label "CAM6_SDA"
+	(global_label "HDC07"
 		(shape input)
 		(at 142.24 212.09 180)
 		(fields_autoplaced yes)
@@ -10665,9 +10665,9 @@
 			)
 			(justify right)
 		)
-		(uuid "b7c3f650-190e-43bf-956f-be4c9dec8b52")
+		(uuid "c9c9d0b3-f05c-4f29-8eee-a475a4ce1f9c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 130.74 212.09 0)
+			(at 133.74 212.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10688,7 +10688,7 @@
 			)
 			(justify left)
 		)
-		(uuid "acc940b3-5ad2-4579-b598-1ba884ebeb4d")
+		(uuid "65ed8da1-3a3e-43ca-b52b-b08c84a31c17")
 	)
 	(wire
 		(pts
@@ -10698,7 +10698,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "75b28b2b-45f5-4380-a6ba-5409a615df39")
+		(uuid "cfdd6cc8-1ed9-4042-a3c3-957afb0a3761")
 	)
 	(global_label "CAM_3V3"
 		(shape input)
@@ -10710,7 +10710,7 @@
 			)
 			(justify right)
 		)
-		(uuid "f7247559-2c6a-4a95-8d56-754aaa4f9e89")
+		(uuid "90ad5ce4-5a09-4241-aa9a-c69e41b0f8bd")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 131.74 214.63 0)
 			(hide yes)
@@ -10733,7 +10733,7 @@
 			)
 			(justify left)
 		)
-		(uuid "560b7c8c-2683-47d9-9bae-20bd05cc5ebe")
+		(uuid "e21a28f2-4ce3-4df2-b6e4-73cc07774067")
 	)
 	(wire
 		(pts
@@ -10743,7 +10743,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "2c090a78-c90a-441d-a3c1-1b69098c70e4")
+		(uuid "3d28b9fe-2a90-4c40-a4e5-82f3f3633294")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -10756,7 +10756,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "d7618b6e-7ae1-466d-8067-427d911f4b98")
+		(uuid "9b849587-e62b-443c-aa25-5ac79ab569eb")
 		(property "Reference" "#PWR148"
 			(at 152.4 228.6 0)
 			(hide yes)
@@ -10817,7 +10817,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "c29daa32-c8a0-4cab-bf39-e95d59fb54d9")
+			(uuid "9d5676b8-24c9-4610-a10d-13808edc76a4")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -10839,7 +10839,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "0c6e60dd-2045-48a1-a5ab-1d7656c993ba")
+		(uuid "a7544861-520e-4030-9ee1-165c94e89c36")
 		(property "Reference" "J_CAM7"
 			(at 254 157.48 0)
 			(show_name no)
@@ -10899,73 +10899,73 @@
 			)
 		)
 		(pin "1"
-			(uuid "675a7ead-edca-4392-8d88-63eaba5d5ee4")
+			(uuid "59e4b3f0-2b2d-4651-853f-f6fe6a83b381")
 		)
 		(pin "2"
-			(uuid "be179388-46b5-4f38-858f-33295f07b36f")
+			(uuid "baae8073-bc0e-458d-9950-6a8e1dd71ffa")
 		)
 		(pin "3"
-			(uuid "22754d6a-a1a5-4d0e-808f-0851adb3672a")
+			(uuid "a78ac212-5a01-4c0c-9278-bed3663ad0bd")
 		)
 		(pin "4"
-			(uuid "20d2e3b5-15bc-423d-af7c-dee93e7c416c")
+			(uuid "b1686721-528b-4ca1-b3b0-4107a0fa6169")
 		)
 		(pin "5"
-			(uuid "d053c354-ad14-48ff-b4be-e71019a13815")
+			(uuid "867baf74-9334-4e45-a260-9963eca46ad5")
 		)
 		(pin "6"
-			(uuid "99180fa0-0cbc-4090-933c-f500c536f094")
+			(uuid "1bef39a0-1897-4a8a-af22-96820fd8614e")
 		)
 		(pin "7"
-			(uuid "273207e6-049d-4a06-aec6-ad3d860a652a")
+			(uuid "817728c8-bb47-4e15-872a-90ca7de6442e")
 		)
 		(pin "8"
-			(uuid "e8cb7262-56c3-4098-973c-f4328e703a97")
+			(uuid "c0cf5909-c89d-4333-bad6-1b0e29a175f0")
 		)
 		(pin "9"
-			(uuid "e816e3b7-89f0-488c-b318-e1da9f07fdb0")
+			(uuid "c65d8c2b-b155-4dcc-a76a-777d8ffa11c1")
 		)
 		(pin "10"
-			(uuid "acf391ff-4ea4-4c7c-9b17-660339de76ac")
+			(uuid "55b76cf8-4895-4b9e-aeb7-cd9ff229db61")
 		)
 		(pin "11"
-			(uuid "322976fb-8560-45b9-9378-5b34f5ab92f9")
+			(uuid "d6416afb-6501-4840-8e18-20061961e2b1")
 		)
 		(pin "12"
-			(uuid "0c006189-cdb4-4924-ad12-e80c6319ca80")
+			(uuid "d8270b11-5778-4439-8384-08c3a5b544dd")
 		)
 		(pin "13"
-			(uuid "3593f8f8-725c-4030-b55e-1a2ba43e27a6")
+			(uuid "886f57cf-a4ac-43bc-a313-ebdc7e720559")
 		)
 		(pin "14"
-			(uuid "ff41dd5e-2df0-4060-87bc-7f1903e5f3c9")
+			(uuid "baf825ba-ec55-4fb1-b7dc-760e6fab2963")
 		)
 		(pin "15"
-			(uuid "38e179f5-7979-4287-9bfd-8ae6439daa39")
+			(uuid "5a494672-d68c-4f63-b7e6-aba53cd0b258")
 		)
 		(pin "16"
-			(uuid "594afa6a-4585-4e4a-842d-f12fbaad26e8")
+			(uuid "593a44ff-c12d-4b25-8fae-370a52df8711")
 		)
 		(pin "17"
-			(uuid "9a688326-5e1c-444e-a55d-7ddd0fb8b331")
+			(uuid "6b77f71f-5eec-4d3c-a0e5-5fc52939c7d1")
 		)
 		(pin "18"
-			(uuid "4766de7d-bdff-483f-96d0-8e0b3d019fa7")
+			(uuid "26cf84a3-3531-46df-96e7-df575374ece1")
 		)
 		(pin "19"
-			(uuid "63e65667-9363-4d94-8a39-86ff113c3431")
+			(uuid "96000629-dc53-4ad7-90cb-c8a766dc92fd")
 		)
 		(pin "20"
-			(uuid "3cbac06d-4d75-4791-9df9-b234d165c23f")
+			(uuid "34ebe1ae-951f-4f2a-ad45-10f6d68e9b17")
 		)
 		(pin "21"
-			(uuid "1cc4a2d3-e065-4f52-846e-a09c0549dcbf")
+			(uuid "409a59c3-dc5b-4a9a-8ebf-77f2e63838ca")
 		)
 		(pin "22"
-			(uuid "aa644ae6-599e-4894-90f8-fbbc7e60b274")
+			(uuid "e6bfe760-766e-4775-83c9-29b36ded6c33")
 		)
 		(pin "MP"
-			(uuid "ac604663-6f3f-471c-9760-bb658c26c2f7")
+			(uuid "ed554188-a557-4719-bff5-cb17f85aaaa6")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -10976,7 +10976,7 @@
 			)
 		)
 	)
-	(text "CAM7: MIPI CSI-2 x4, bank 64\nCLK HPC10_CC, D0-D3 HPC11..HPC14"
+	(text "CAM7: MIPI CSI-2 x4, bank 64\nCLK HPC10_CC, D0-D3 HPC11..HPC14\nEN/GPIO/SCL/SDA HDC08_CC..HDC11"
 		(exclude_from_sim no)
 		(at 220.98 153.67 0)
 		(effects
@@ -10985,7 +10985,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "453bdaa5-a7da-43cc-9bb0-eb0eacc829b2")
+		(uuid "64d96493-a648-48fc-a972-44f4a66b7e2e")
 	)
 	(wire
 		(pts
@@ -10995,7 +10995,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "70ee9fad-a6f4-48af-8340-a01e9798f8b4")
+		(uuid "968d9b9b-2e72-47ee-bf18-e885ca5e97da")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -11008,7 +11008,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "69875ad3-491e-44e6-9177-e02b1b96fd35")
+		(uuid "106a9df1-4a48-4eea-a8a1-4826be63d8cc")
 		(property "Reference" "#PWR149"
 			(at 243.84 161.29 0)
 			(hide yes)
@@ -11069,7 +11069,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "f175e97c-d8bc-41ff-966e-1d4d855a7a5e")
+			(uuid "6c94437d-3914-477d-8193-b38794b7170d")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -11089,7 +11089,7 @@
 			)
 			(justify left)
 		)
-		(uuid "61bd4c67-6d52-4c1a-9578-ea1f5d639568")
+		(uuid "73c20164-91d4-4356-9efe-b0b4a4f337c3")
 	)
 	(wire
 		(pts
@@ -11099,7 +11099,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d14ea49c-c96d-416d-93e3-d8ea6ee90b37")
+		(uuid "5eb32736-f11a-407c-add5-9877e10fe695")
 	)
 	(global_label "HPC11_N"
 		(shape input)
@@ -11111,7 +11111,7 @@
 			)
 			(justify right)
 		)
-		(uuid "bbb108a0-2003-47a2-8f83-fdef29d995ac")
+		(uuid "31b7b387-63ac-410a-9bfb-49d826d75013")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 233.34 163.83 0)
 			(hide yes)
@@ -11134,7 +11134,7 @@
 			)
 			(justify left)
 		)
-		(uuid "ba73d09a-549e-4908-aca2-16556cda5294")
+		(uuid "1a7c2902-2a26-4f58-9495-9ea67ccc70d5")
 	)
 	(wire
 		(pts
@@ -11144,7 +11144,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a4d2849b-1472-49af-9ace-6e8479bf075d")
+		(uuid "da93c3f3-1b26-4469-992a-29b451dafd6b")
 	)
 	(global_label "HPC11_P"
 		(shape input)
@@ -11156,7 +11156,7 @@
 			)
 			(justify right)
 		)
-		(uuid "da0f0791-b2f1-47ce-8847-7c3750400b10")
+		(uuid "9e45007b-5299-496c-801a-6c0952721358")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 233.34 166.37 0)
 			(hide yes)
@@ -11179,7 +11179,7 @@
 			)
 			(justify left)
 		)
-		(uuid "f30476b6-578c-49f3-97fb-1c6ab4b919aa")
+		(uuid "d7c3dfb3-d347-456c-8452-02f91cd24727")
 	)
 	(wire
 		(pts
@@ -11189,7 +11189,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d6577262-4db1-4eeb-a587-93b58ca61331")
+		(uuid "e7f77651-c21b-4c64-a24a-bebcb464c34a")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -11202,7 +11202,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "7909a157-4b5b-4f8b-a78b-33219e36d7fe")
+		(uuid "ae063498-58df-432f-a45a-9d74c0798993")
 		(property "Reference" "#PWR150"
 			(at 243.84 168.91 0)
 			(hide yes)
@@ -11263,7 +11263,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "65a56146-a42b-4298-9e98-720ef4c5cf81")
+			(uuid "6e877a59-187d-4b8b-bc23-18c9c43ca705")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -11283,7 +11283,7 @@
 			)
 			(justify left)
 		)
-		(uuid "a5ae67d8-7c95-4d32-94ea-e0edb30be1fd")
+		(uuid "7286906a-a83f-444c-9eab-13f25801825c")
 	)
 	(wire
 		(pts
@@ -11293,7 +11293,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "201768a6-e0dc-4aa4-84e3-fa94e940a13f")
+		(uuid "3469f3a3-35d5-420f-9684-822a2bfbedbd")
 	)
 	(global_label "HPC12_N"
 		(shape input)
@@ -11305,7 +11305,7 @@
 			)
 			(justify right)
 		)
-		(uuid "564b1df7-fbf9-4857-942d-671921f71e0a")
+		(uuid "ba265173-dc63-4af9-aca4-819391e06258")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 233.34 171.45 0)
 			(hide yes)
@@ -11328,7 +11328,7 @@
 			)
 			(justify left)
 		)
-		(uuid "734a5165-132d-4d4c-9934-c606ecec92a2")
+		(uuid "c606703b-90cf-4c34-bb32-523bb4b2317e")
 	)
 	(wire
 		(pts
@@ -11338,7 +11338,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "096f7d2d-6b3c-4cf3-9154-cfa359ac96c2")
+		(uuid "2c6dfbd3-2bd4-44c4-8ff0-8a26be1ecc49")
 	)
 	(global_label "HPC12_P"
 		(shape input)
@@ -11350,7 +11350,7 @@
 			)
 			(justify right)
 		)
-		(uuid "2d0fbc6d-8b9c-4f2a-b80b-ae8c7a5c88a0")
+		(uuid "9b2bcee2-f5a4-43bf-9a59-0f917bfa9d72")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 233.34 173.99 0)
 			(hide yes)
@@ -11373,7 +11373,7 @@
 			)
 			(justify left)
 		)
-		(uuid "9aab48a0-fb45-4391-9959-8d4b8698a7d8")
+		(uuid "fd75d1f2-865b-4c6e-8a3f-514eafae07de")
 	)
 	(wire
 		(pts
@@ -11383,7 +11383,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a2778084-b6a5-492d-aa0d-0ab303eeb2c7")
+		(uuid "29fcfd28-8a14-4a9e-9f1e-4d6774f7a2aa")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -11396,7 +11396,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "07a70536-56ff-4977-aeb8-5af5773ca4fe")
+		(uuid "9c395ab7-9e01-4622-9b1f-7a05c1201068")
 		(property "Reference" "#PWR151"
 			(at 243.84 176.53 0)
 			(hide yes)
@@ -11457,7 +11457,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "8084f4a0-fc5b-4775-b8e4-b764a8f0af0e")
+			(uuid "abdd54f2-3b81-4e1e-8260-9355e68c12bd")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -11477,7 +11477,7 @@
 			)
 			(justify left)
 		)
-		(uuid "dff5e973-4816-46fa-98d2-c1872726b594")
+		(uuid "24b73e3c-c669-4735-9f6c-365257e4bfe8")
 	)
 	(wire
 		(pts
@@ -11487,7 +11487,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9d38fbc6-c142-4e5f-a5fd-2af996e47470")
+		(uuid "db64a5d9-1f9e-46c7-b759-639159cf6b06")
 	)
 	(global_label "HPC10_CC_N"
 		(shape input)
@@ -11499,7 +11499,7 @@
 			)
 			(justify right)
 		)
-		(uuid "dff204d6-7b02-44e6-9ea6-6d918b07d839")
+		(uuid "4b9b97d6-2f51-4e32-9307-45d7af259157")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 230.34 179.07 0)
 			(hide yes)
@@ -11522,7 +11522,7 @@
 			)
 			(justify left)
 		)
-		(uuid "3947cf33-aabb-4f5e-8a2a-b108c2386cdd")
+		(uuid "da4c26f4-97de-4c7c-a44c-7e93a31cfcfb")
 	)
 	(wire
 		(pts
@@ -11532,7 +11532,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c5b8c33f-0089-4278-a9af-e14cd970eb9e")
+		(uuid "04ed10cb-fee1-4265-a1cc-e81572ffb220")
 	)
 	(global_label "HPC10_CC_P"
 		(shape input)
@@ -11544,7 +11544,7 @@
 			)
 			(justify right)
 		)
-		(uuid "554026c6-06f3-4ec5-8375-3c92c154a2d6")
+		(uuid "b7a5dbbc-d447-4659-8273-837b53d40750")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 230.34 181.61 0)
 			(hide yes)
@@ -11567,7 +11567,7 @@
 			)
 			(justify left)
 		)
-		(uuid "3029b903-b75e-4dad-9f15-62621d63856d")
+		(uuid "eba12bfc-abea-4e06-b601-692f277c6a48")
 	)
 	(wire
 		(pts
@@ -11577,7 +11577,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "937a1a29-723d-4a53-ae17-97df25eea84a")
+		(uuid "07dda0da-cc8c-48a5-96e3-2e8ffc75d662")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -11590,7 +11590,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "b473981e-3f8f-4f2b-92fe-c306882d77ba")
+		(uuid "2840c726-4860-4a67-a954-e428f35e5c7e")
 		(property "Reference" "#PWR152"
 			(at 243.84 184.15 0)
 			(hide yes)
@@ -11651,7 +11651,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "8b5d73ff-6dbd-4eed-a75a-ea7bcb14f993")
+			(uuid "7dc01fc3-f219-4e51-b75f-276259b9e44d")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -11671,7 +11671,7 @@
 			)
 			(justify left)
 		)
-		(uuid "7c8a301f-5dc7-4e13-a355-04f67cd85807")
+		(uuid "e42d2e33-c097-4fe6-bfb0-aa81f2c6e721")
 	)
 	(wire
 		(pts
@@ -11681,7 +11681,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "1cd39b42-3784-4cf8-8bc1-5e03dd70b7c9")
+		(uuid "6fbbdab5-d633-4921-93ff-dbca6e5098d7")
 	)
 	(global_label "HPC13_N"
 		(shape input)
@@ -11693,7 +11693,7 @@
 			)
 			(justify right)
 		)
-		(uuid "5c9a0d89-c39b-48f8-b0b6-f3299ee2e673")
+		(uuid "df359baa-a953-4686-8d7c-e7fa90006b8b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 233.34 186.69 0)
 			(hide yes)
@@ -11716,7 +11716,7 @@
 			)
 			(justify left)
 		)
-		(uuid "8c7c5568-0f64-496a-bc49-d259ee6776f3")
+		(uuid "2dc679c2-3f3f-45ab-b713-23a51b7ffd35")
 	)
 	(wire
 		(pts
@@ -11726,7 +11726,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "cdca9428-ce9a-44ce-9757-8ed79e08230a")
+		(uuid "5a09aa10-4078-4efa-864e-3c5b3d4038ab")
 	)
 	(global_label "HPC13_P"
 		(shape input)
@@ -11738,7 +11738,7 @@
 			)
 			(justify right)
 		)
-		(uuid "4d1a2486-e3b9-4c3f-9a46-ca8cc303635b")
+		(uuid "ddc4d746-db7c-4089-abac-b6e457a184aa")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 233.34 189.23 0)
 			(hide yes)
@@ -11761,7 +11761,7 @@
 			)
 			(justify left)
 		)
-		(uuid "d19aacd2-0233-49cd-ace5-f326f48dcacf")
+		(uuid "01cfea09-8adb-45b1-95d0-0f25389354fe")
 	)
 	(wire
 		(pts
@@ -11771,7 +11771,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ddf2b412-2134-4dfe-81ca-15afdab4f7a3")
+		(uuid "1247c650-e28c-48bc-96eb-63b96fc6a527")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -11784,7 +11784,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "9653f93c-498a-4e22-a438-48a445ca21b1")
+		(uuid "75bc691c-7e17-4c02-a1de-89e174e4bb30")
 		(property "Reference" "#PWR153"
 			(at 243.84 191.77 0)
 			(hide yes)
@@ -11845,7 +11845,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "800843ef-8d8b-45b6-b488-77e2cb4cba37")
+			(uuid "5509455c-0793-4edd-bf8f-2488e72e2936")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -11865,7 +11865,7 @@
 			)
 			(justify left)
 		)
-		(uuid "344aff33-748b-41a2-96a2-1e87b1104811")
+		(uuid "c862fee8-e82a-4de0-8471-b1d7f9ff99ba")
 	)
 	(wire
 		(pts
@@ -11875,7 +11875,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ab3227af-9df1-4d8a-b6ea-297e1dd1b1de")
+		(uuid "96eb2f0d-34d4-456d-b5bc-b085f451c824")
 	)
 	(global_label "HPC14_N"
 		(shape input)
@@ -11887,7 +11887,7 @@
 			)
 			(justify right)
 		)
-		(uuid "5a73da64-be60-41de-8c18-2074751d41d5")
+		(uuid "b480c020-8f16-46de-8995-c94c538910ea")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 233.34 194.31 0)
 			(hide yes)
@@ -11910,7 +11910,7 @@
 			)
 			(justify left)
 		)
-		(uuid "a94b50a8-5c54-46c2-b58f-3c3dd142458c")
+		(uuid "8cdbdc0e-d525-4568-86c1-bf41827d0111")
 	)
 	(wire
 		(pts
@@ -11920,7 +11920,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "76d17408-8e0c-410f-a739-03d4f8f1bc6c")
+		(uuid "395e5e44-4f7c-4203-971c-2c02a2bd94b7")
 	)
 	(global_label "HPC14_P"
 		(shape input)
@@ -11932,7 +11932,7 @@
 			)
 			(justify right)
 		)
-		(uuid "9983af6e-05a4-4c75-a1e6-5dff444d53a4")
+		(uuid "98646f1b-6311-41b0-aa93-9d82af58dd0f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 233.34 196.85 0)
 			(hide yes)
@@ -11955,7 +11955,7 @@
 			)
 			(justify left)
 		)
-		(uuid "588bfdf5-6f3f-414c-a2f4-0735fda8b4a1")
+		(uuid "49c34368-44d9-4c52-97b0-44745b82fcf0")
 	)
 	(wire
 		(pts
@@ -11965,7 +11965,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f437defb-0a41-4088-986f-4b1c25234381")
+		(uuid "19e97b7a-109b-4272-b1c8-a2463592bba2")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -11978,7 +11978,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "6a399688-94ab-49ef-b5e5-060837d1f06d")
+		(uuid "8c747ac3-bbe5-4059-b0d1-c8c112313208")
 		(property "Reference" "#PWR154"
 			(at 243.84 199.39 0)
 			(hide yes)
@@ -12039,7 +12039,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "8bd37ce0-fbdc-4f62-b29a-475a2c79fbfa")
+			(uuid "45941c9b-a8a5-46f5-ada5-5adef3625cda")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -12059,7 +12059,7 @@
 			)
 			(justify left)
 		)
-		(uuid "20fb807e-5086-43b0-a462-53331de2cca5")
+		(uuid "3f11f626-b5af-4e4b-ada8-4f0886ee7371")
 	)
 	(wire
 		(pts
@@ -12069,9 +12069,9 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "3624a304-5b65-4f3f-8fdb-8b41b10316f0")
+		(uuid "553370da-aaae-4725-a1f2-983689fb60fa")
 	)
-	(global_label "CAM7_EN"
+	(global_label "HDC08_CC"
 		(shape input)
 		(at 243.84 201.93 180)
 		(fields_autoplaced yes)
@@ -12081,9 +12081,9 @@
 			)
 			(justify right)
 		)
-		(uuid "3ff75468-ecfe-418f-9605-4e54218c0e36")
+		(uuid "e060d475-1739-4577-931f-d6a4cdd71cb5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 233.34 201.93 0)
+			(at 232.34 201.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12104,7 +12104,7 @@
 			)
 			(justify left)
 		)
-		(uuid "c3ba28bf-aa13-41a7-9d76-f7345666709f")
+		(uuid "1230cd90-48b0-4778-9d69-c21d7ae141c6")
 	)
 	(wire
 		(pts
@@ -12114,9 +12114,9 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "8544ee39-cbb7-4909-a9fc-457239271cbe")
+		(uuid "073a4980-dfc0-49bc-9a70-0b5c4f6dc466")
 	)
-	(global_label "CAM7_GPIO"
+	(global_label "HDC09"
 		(shape input)
 		(at 243.84 204.47 180)
 		(fields_autoplaced yes)
@@ -12126,9 +12126,9 @@
 			)
 			(justify right)
 		)
-		(uuid "e8509464-2ed2-4064-9bbd-34241a7adb7c")
+		(uuid "c47394a6-8597-402c-ad97-71d39def3387")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 231.34 204.47 0)
+			(at 235.34 204.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12149,7 +12149,7 @@
 			)
 			(justify left)
 		)
-		(uuid "dfa8b342-35fb-433c-b79a-752b36dde759")
+		(uuid "b23225e9-7bcc-45cb-bea9-4ca5fe3f81a4")
 	)
 	(wire
 		(pts
@@ -12159,7 +12159,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "5d51c4c6-c2db-44bf-82ab-d7f6e2d01c9e")
+		(uuid "39ed331b-7bdb-485c-96d1-e9057cdc1af3")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -12172,7 +12172,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "e0eaea55-e793-480d-bc42-0d19a1fa4279")
+		(uuid "5d4b9a4a-1ce2-488d-b344-4b365baa4965")
 		(property "Reference" "#PWR155"
 			(at 243.84 207.01 0)
 			(hide yes)
@@ -12233,7 +12233,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "a6889d9f-bdda-466c-9ad1-a94db2d47f3b")
+			(uuid "b60c6ffb-36d1-45d4-8c2e-ffadf2b7358a")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -12253,7 +12253,7 @@
 			)
 			(justify left)
 		)
-		(uuid "3156b689-8f5b-415b-b365-6237286457c2")
+		(uuid "fd6bb3c7-708c-4e9d-b93f-51ae149a6370")
 	)
 	(wire
 		(pts
@@ -12263,9 +12263,9 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "bddf47e3-a574-4bae-b94b-d14b0b1e878c")
+		(uuid "91bd0278-f620-4642-b0f0-ad1ac2da5387")
 	)
-	(global_label "CAM7_SCL"
+	(global_label "HDC10"
 		(shape input)
 		(at 243.84 209.55 180)
 		(fields_autoplaced yes)
@@ -12275,9 +12275,9 @@
 			)
 			(justify right)
 		)
-		(uuid "86351f25-7ef4-4742-8c2d-60090cb10e25")
+		(uuid "11673789-aff4-409c-be7c-ad40f41a7163")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 232.34 209.55 0)
+			(at 235.34 209.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12298,7 +12298,7 @@
 			)
 			(justify left)
 		)
-		(uuid "3543cb83-301a-4143-8c9e-2b83919c5cdc")
+		(uuid "b6b2ddc5-e46e-46da-905b-988fb63a046d")
 	)
 	(wire
 		(pts
@@ -12308,9 +12308,9 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e10d3209-3b28-4778-88f0-479783020819")
+		(uuid "508a8196-0516-4f02-90c6-8bb48c2ae6bd")
 	)
-	(global_label "CAM7_SDA"
+	(global_label "HDC11"
 		(shape input)
 		(at 243.84 212.09 180)
 		(fields_autoplaced yes)
@@ -12320,9 +12320,9 @@
 			)
 			(justify right)
 		)
-		(uuid "8a3eb966-4ca2-435b-810b-cc078767afa2")
+		(uuid "e631b7ef-099a-4f8f-be02-bb1927ced6b5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 232.34 212.09 0)
+			(at 235.34 212.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12343,7 +12343,7 @@
 			)
 			(justify left)
 		)
-		(uuid "48c28dd1-c70b-4941-bae0-b07bac0de538")
+		(uuid "70e69750-bb13-4d19-a20a-9de3cac91d03")
 	)
 	(wire
 		(pts
@@ -12353,7 +12353,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "0f294815-1cce-4e12-938c-92bcc948d01a")
+		(uuid "4605bc63-3df9-4b8a-8cb7-9ea8851c32df")
 	)
 	(global_label "CAM_3V3"
 		(shape input)
@@ -12365,7 +12365,7 @@
 			)
 			(justify right)
 		)
-		(uuid "fbfef98e-4f1a-4eba-8f74-a60fa0e875b2")
+		(uuid "7c8f0615-f962-48c6-84b8-7643a000fd11")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 233.34 214.63 0)
 			(hide yes)
@@ -12388,7 +12388,7 @@
 			)
 			(justify left)
 		)
-		(uuid "d3a1f0ef-f001-47bf-bf94-496e66dd873e")
+		(uuid "c8c55b33-e8b4-42ce-91fd-8c218056ac31")
 	)
 	(wire
 		(pts
@@ -12398,7 +12398,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "fc8195d8-ff78-4e4a-bd40-1b59b28f69c4")
+		(uuid "3a003ed8-4d99-4958-bf88-9e66d8a91303")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -12411,7 +12411,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "b9dc493b-5c4e-4bc7-82cf-7628bafc9a22")
+		(uuid "944f7f4c-5a41-45eb-a488-68a9432ddb52")
 		(property "Reference" "#PWR156"
 			(at 254 228.6 0)
 			(hide yes)
@@ -12472,7 +12472,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "b20c2534-2916-4dc2-80a9-9d48e74d0d92")
+			(uuid "1ad8ebda-957c-4eb3-bf70-3dbb021f2a1b")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -12494,7 +12494,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "7178d08a-89cf-49bc-974e-d2afaff2d921")
+		(uuid "6816ac9c-6c47-4686-b38a-042aa5a0f993")
 		(property "Reference" "J_CAM8"
 			(at 355.6 157.48 0)
 			(show_name no)
@@ -12554,73 +12554,73 @@
 			)
 		)
 		(pin "1"
-			(uuid "dd5088e9-85c8-4dcb-8a85-6a0fe3c91c1e")
+			(uuid "c9813cd9-0b93-4107-bede-6ebb5b794f79")
 		)
 		(pin "2"
-			(uuid "3d30a7ab-cfb0-4b8f-bfcb-c3bb00285245")
+			(uuid "6f954674-410f-41ac-969e-8a7effc964f7")
 		)
 		(pin "3"
-			(uuid "32b3b7f6-11df-4e14-b122-3c64e5ff7d25")
+			(uuid "2c424062-556c-4ad9-a348-f37ea6ab2eac")
 		)
 		(pin "4"
-			(uuid "d43da5a9-b7c0-473d-9359-c94ec831aaeb")
+			(uuid "2876e14d-a0a0-4343-b895-857f04781f21")
 		)
 		(pin "5"
-			(uuid "aee8e8e4-c232-426a-9990-6e7cd4976932")
+			(uuid "19a3d256-d01e-4434-80c6-8f8eb168e356")
 		)
 		(pin "6"
-			(uuid "efcaf989-eeaf-4cb9-bbf5-4b53670ff13a")
+			(uuid "5f3027ee-c53f-4218-a8e3-cf0ec92d8773")
 		)
 		(pin "7"
-			(uuid "f84a673d-d8ac-4920-be11-a78c912f33be")
+			(uuid "62c265e7-2501-4d37-a495-8ba2cabd6ab0")
 		)
 		(pin "8"
-			(uuid "e6d75a75-ba4b-47a2-9845-5b545aa384a5")
+			(uuid "d8d082b1-eeae-4f38-b79a-f10edc670f5c")
 		)
 		(pin "9"
-			(uuid "f3991877-2715-47fe-b7c0-dd36c9ffcc33")
+			(uuid "71fb3496-0ad9-4f5d-bc0f-3e5b1d3f0164")
 		)
 		(pin "10"
-			(uuid "e7dc0d9b-1256-453a-967f-31f82cd10196")
+			(uuid "bc588179-b93c-429c-aa5c-9ac64600d0f7")
 		)
 		(pin "11"
-			(uuid "4ce76873-dbd0-408e-86c8-82ee16ebeb78")
+			(uuid "98782ee2-ad95-4610-8295-11ecdd5df2d4")
 		)
 		(pin "12"
-			(uuid "44ddae77-dc70-4a9b-abe4-bf6e8ecbf950")
+			(uuid "d9b97b81-f3c9-41c7-b7aa-4a3340519f30")
 		)
 		(pin "13"
-			(uuid "d37cd2ba-1849-401c-b698-8d0516bea041")
+			(uuid "3cde3f54-fac2-4859-9954-9c37b02c450b")
 		)
 		(pin "14"
-			(uuid "0914e134-af66-4cfd-b356-f10912ffa8b2")
+			(uuid "7bc1e202-77c8-4a5a-8ada-4ace47552c30")
 		)
 		(pin "15"
-			(uuid "9e9580f5-60f2-46be-9076-57a727a972f1")
+			(uuid "b570747b-0af4-4245-ab08-56f29cf3f8ad")
 		)
 		(pin "16"
-			(uuid "e44c95c4-8821-4164-b811-35a29706dd95")
+			(uuid "645966ac-23bc-4c8a-886e-d04801baa85e")
 		)
 		(pin "17"
-			(uuid "ca471856-c29d-4697-b03f-2adc227259af")
+			(uuid "7bd5b966-9174-4e8f-9b18-99f96eb5e01e")
 		)
 		(pin "18"
-			(uuid "30f65065-4a7d-4f82-888a-63062635f76c")
+			(uuid "aa2304f0-d732-4a8c-8ac5-be7b11b83c2b")
 		)
 		(pin "19"
-			(uuid "1c8db887-df4d-43ac-aa23-2d6cef0172b2")
+			(uuid "8baf5b49-39ce-492d-963b-a1c49dea9118")
 		)
 		(pin "20"
-			(uuid "59dc8f78-683e-4cf5-8881-fca3aedd79f2")
+			(uuid "f984d939-217e-4e40-b79a-f08ecaa3b70c")
 		)
 		(pin "21"
-			(uuid "857a2979-c652-4935-ac46-da63d8902302")
+			(uuid "2f30524f-f658-4972-a1b6-9d66fe063769")
 		)
 		(pin "22"
-			(uuid "88da405e-875e-4b7b-ab96-f53c73f7c036")
+			(uuid "07a8e155-feb8-49fa-9d02-6433c0529767")
 		)
 		(pin "MP"
-			(uuid "a3999ccc-4ed2-4870-b636-88bcee232bfe")
+			(uuid "135350a9-661a-4d4f-b677-095c784b5492")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -12631,7 +12631,7 @@
 			)
 		)
 	)
-	(text "CAM8: MIPI CSI-2 x4, bank 64\nCLK HPC15_CC, D0-D3 HPC16..HPC19"
+	(text "CAM8: MIPI CSI-2 x4, bank 64\nCLK HPC15_CC, D0-D3 HPC16..HPC19\nEN/GPIO/SCL/SDA HDC12..HDC15"
 		(exclude_from_sim no)
 		(at 322.58 153.67 0)
 		(effects
@@ -12640,7 +12640,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "df71de56-2d6f-42d3-a8c4-549d46c5ea5b")
+		(uuid "4acb6a05-76e3-4108-a57f-15d1ca7a2584")
 	)
 	(wire
 		(pts
@@ -12650,7 +12650,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f475458e-d67c-412e-9a39-9062aeb504e1")
+		(uuid "69240be1-8826-4caa-9bbb-34c0f847a32b")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -12663,7 +12663,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "6e26e7ee-ed59-4ff1-a8c1-a76753c8fc7a")
+		(uuid "13601b52-7f63-4982-bd85-bd360f995ef7")
 		(property "Reference" "#PWR157"
 			(at 345.44 161.29 0)
 			(hide yes)
@@ -12724,7 +12724,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "a51368f6-bbdd-4534-bbd2-75a396143e5a")
+			(uuid "8913b326-adc4-4d3a-941c-255cf1222c18")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -12744,7 +12744,7 @@
 			)
 			(justify left)
 		)
-		(uuid "9018fe82-4d93-4633-ad5e-428af53c71f7")
+		(uuid "768a9a69-9ce1-489a-af61-cc3d30af2c7d")
 	)
 	(wire
 		(pts
@@ -12754,7 +12754,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "859829a8-2fab-48ba-9473-636885632e3e")
+		(uuid "d9fefb54-3b99-48f0-9bf2-a2ec8666b650")
 	)
 	(global_label "HPC16_N"
 		(shape input)
@@ -12766,7 +12766,7 @@
 			)
 			(justify right)
 		)
-		(uuid "1eabf4b1-8d93-4934-b0cd-a8bf006363e8")
+		(uuid "bc53dc73-7479-4209-81d0-c78fba6fc0e3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 334.94 163.83 0)
 			(hide yes)
@@ -12789,7 +12789,7 @@
 			)
 			(justify left)
 		)
-		(uuid "c4cf3d45-a3d1-4084-8c5f-ed3421ff7a26")
+		(uuid "09e13bd0-bba0-4e0e-8c16-0729cbd1c276")
 	)
 	(wire
 		(pts
@@ -12799,7 +12799,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a38a9edb-b8d8-4f3e-8b27-ed4ce638d60b")
+		(uuid "eb1b6b3c-56db-4005-a0d4-2b5401f9e7d0")
 	)
 	(global_label "HPC16_P"
 		(shape input)
@@ -12811,7 +12811,7 @@
 			)
 			(justify right)
 		)
-		(uuid "c0a014a0-ee23-44a2-bbfa-f69b48f2d68c")
+		(uuid "d5dd6e7b-b012-471f-92ce-52382e4b8f7e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 334.94 166.37 0)
 			(hide yes)
@@ -12834,7 +12834,7 @@
 			)
 			(justify left)
 		)
-		(uuid "563a5a05-8e8a-43cf-b3b0-f67de1db8d6b")
+		(uuid "40900913-12d3-495c-bf72-c532dc0a36cf")
 	)
 	(wire
 		(pts
@@ -12844,7 +12844,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "216f12b4-08bb-4271-952e-25ea089f43d4")
+		(uuid "30feb02d-828b-4b3b-ac55-a76f8c31b889")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -12857,7 +12857,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "9bed60c5-c791-4ad4-95ed-473a6775978a")
+		(uuid "6f782544-6f0a-48d7-a7ce-240428f05a58")
 		(property "Reference" "#PWR158"
 			(at 345.44 168.91 0)
 			(hide yes)
@@ -12918,7 +12918,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "fc937e74-4176-4bbd-96b0-4e200be0f17b")
+			(uuid "69d8c9b4-7952-4be5-a0c3-6fe133a438e7")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -12938,7 +12938,7 @@
 			)
 			(justify left)
 		)
-		(uuid "3ac31eec-90b3-46de-9475-4500069e7e69")
+		(uuid "2020d9d8-bbad-49b5-9cec-344f489ea783")
 	)
 	(wire
 		(pts
@@ -12948,7 +12948,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "1ac65ee9-bee5-4050-be5c-a1dfbba35d07")
+		(uuid "8a8885d2-5e09-4d82-8151-4cc1874bb95e")
 	)
 	(global_label "HPC17_N"
 		(shape input)
@@ -12960,7 +12960,7 @@
 			)
 			(justify right)
 		)
-		(uuid "7f6cf3d3-eb0f-415f-89eb-ce999cc0a96d")
+		(uuid "b2a0099e-6569-40de-87d8-f57d495cfb54")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 334.94 171.45 0)
 			(hide yes)
@@ -12983,7 +12983,7 @@
 			)
 			(justify left)
 		)
-		(uuid "e82bc469-0446-4c6d-be05-e1423fa968f1")
+		(uuid "76ea2bfe-da7c-45c1-9d00-6667f6b9d1da")
 	)
 	(wire
 		(pts
@@ -12993,7 +12993,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d0f10801-01a9-4cd5-bbbd-51366a5079e1")
+		(uuid "9def1fa5-7363-4bdf-b2c0-55c85f3f42b2")
 	)
 	(global_label "HPC17_P"
 		(shape input)
@@ -13005,7 +13005,7 @@
 			)
 			(justify right)
 		)
-		(uuid "2d3f3ce9-7fc8-4e8a-91fa-14ba803b0370")
+		(uuid "f05a7174-2211-45f4-a4e0-612fd04c2622")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 334.94 173.99 0)
 			(hide yes)
@@ -13028,7 +13028,7 @@
 			)
 			(justify left)
 		)
-		(uuid "2bcce76a-283c-446a-a878-9433f60f671f")
+		(uuid "c8b2dca8-e667-4856-b89a-d49096aed299")
 	)
 	(wire
 		(pts
@@ -13038,7 +13038,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "25d019ac-3c96-40d4-8504-2511f95396d9")
+		(uuid "f7465393-ad95-4b37-993c-c0d4c897d0ad")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -13051,7 +13051,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "66fefb36-9aeb-4e9b-9e40-b8710d7acf72")
+		(uuid "7a3210cc-8900-4039-a70c-bc0e23327553")
 		(property "Reference" "#PWR159"
 			(at 345.44 176.53 0)
 			(hide yes)
@@ -13112,7 +13112,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "7e2429c4-322c-4b2a-a78b-3187141538f3")
+			(uuid "16566a49-bbd7-4394-af3e-274302dd4660")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -13132,7 +13132,7 @@
 			)
 			(justify left)
 		)
-		(uuid "c9533913-a667-48a0-9ef9-499fa38a15c5")
+		(uuid "282a55ef-72f4-4607-8ab6-3dc73d8cce83")
 	)
 	(wire
 		(pts
@@ -13142,7 +13142,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "1d215c22-fc69-4112-a956-24800349fc5d")
+		(uuid "a46c4b0c-cf35-4515-9d79-486898220eeb")
 	)
 	(global_label "HPC15_CC_N"
 		(shape input)
@@ -13154,7 +13154,7 @@
 			)
 			(justify right)
 		)
-		(uuid "338d8caf-ade2-4f5a-b020-68885d5f3165")
+		(uuid "6143fe3d-5065-4a95-b257-4b9ee1c8e11d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 331.94 179.07 0)
 			(hide yes)
@@ -13177,7 +13177,7 @@
 			)
 			(justify left)
 		)
-		(uuid "5ad27fa8-dfe6-473b-98c1-f57120487987")
+		(uuid "dfe0476d-9466-4eb9-b84b-a8399e0099bf")
 	)
 	(wire
 		(pts
@@ -13187,7 +13187,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9b6ce33d-0cbd-41b6-9867-a1997966a137")
+		(uuid "c600b8cd-95dd-4b25-ae46-2088c1b96a51")
 	)
 	(global_label "HPC15_CC_P"
 		(shape input)
@@ -13199,7 +13199,7 @@
 			)
 			(justify right)
 		)
-		(uuid "8b78c9d5-f3f2-452d-b7da-980460aa0e03")
+		(uuid "0502e451-de6b-46c4-b999-7b8aecc99865")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 331.94 181.61 0)
 			(hide yes)
@@ -13222,7 +13222,7 @@
 			)
 			(justify left)
 		)
-		(uuid "a3c069e0-7d62-4961-b2bb-4e488b5de5fd")
+		(uuid "19490c83-f405-4089-89d1-1146682317cb")
 	)
 	(wire
 		(pts
@@ -13232,7 +13232,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e00234e3-8ab0-47ac-b14a-e92c9ba06fba")
+		(uuid "35fc8de7-cd45-4672-9272-2378591b3efc")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -13245,7 +13245,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "10bcb94f-0b80-499b-b37a-12d5de207d6b")
+		(uuid "5399ef04-d8da-4130-a358-483c5a614b64")
 		(property "Reference" "#PWR160"
 			(at 345.44 184.15 0)
 			(hide yes)
@@ -13306,7 +13306,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "bdc06eae-f3dc-41e2-a8d9-f72b9996ef89")
+			(uuid "fc784088-77d2-4bdb-9844-ef8a0c287b9e")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -13326,7 +13326,7 @@
 			)
 			(justify left)
 		)
-		(uuid "43080554-d6b2-49b4-9ef3-3e1511adc5fd")
+		(uuid "d600e55a-fa12-419b-ad94-a98f43fb3c1e")
 	)
 	(wire
 		(pts
@@ -13336,7 +13336,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "bba3f7b0-9069-4a89-9ea0-32e84bf85c5a")
+		(uuid "f9d56d96-8d79-41b7-9122-ebea25e389d6")
 	)
 	(global_label "HPC18_N"
 		(shape input)
@@ -13348,7 +13348,7 @@
 			)
 			(justify right)
 		)
-		(uuid "d1e8aa9e-fcb6-458d-b0e6-9ef404d460b1")
+		(uuid "b766d50d-7a0d-4e11-8e45-e459c0cc3b61")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 334.94 186.69 0)
 			(hide yes)
@@ -13371,7 +13371,7 @@
 			)
 			(justify left)
 		)
-		(uuid "5cfad209-01e6-4e83-8df7-73ec008094b5")
+		(uuid "e90d097e-209d-4b21-824a-1bb14439e314")
 	)
 	(wire
 		(pts
@@ -13381,7 +13381,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d583c336-75bb-4aa1-8dff-8abdda12fa1b")
+		(uuid "00f27894-66b8-44a8-a6b0-6fb2e293447b")
 	)
 	(global_label "HPC18_P"
 		(shape input)
@@ -13393,7 +13393,7 @@
 			)
 			(justify right)
 		)
-		(uuid "cb9a87ee-bb4e-4715-8c3e-455298529f0d")
+		(uuid "fc5ca77d-1c65-45e9-b9b9-1bd75c6cbf8e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 334.94 189.23 0)
 			(hide yes)
@@ -13416,7 +13416,7 @@
 			)
 			(justify left)
 		)
-		(uuid "8a1c462e-ac2e-43ea-a526-e8fb445b6aa4")
+		(uuid "87facff2-e157-400c-8320-a6fa6896d0ba")
 	)
 	(wire
 		(pts
@@ -13426,7 +13426,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b8c461dc-40f8-4bfd-8def-a62528ba6fc0")
+		(uuid "5d67de53-c77f-4391-b11d-d1b1f02595ea")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -13439,7 +13439,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "2bda6b4a-6e08-4e8e-90ec-12e7c30ce6f1")
+		(uuid "9b1ee30b-6a0b-44fa-a483-28fa6f5a83d7")
 		(property "Reference" "#PWR161"
 			(at 345.44 191.77 0)
 			(hide yes)
@@ -13500,7 +13500,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "cd879ae5-ad29-44ec-96ed-e8f03ea96742")
+			(uuid "5211f62d-37df-4fe2-bb18-b6acd7b16c44")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -13520,7 +13520,7 @@
 			)
 			(justify left)
 		)
-		(uuid "6876a64f-6318-4003-941d-902ec679d5ae")
+		(uuid "e37b9033-0358-44b8-8ab5-2979f465da5a")
 	)
 	(wire
 		(pts
@@ -13530,7 +13530,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d315f1d0-77e9-437c-92dd-1544b76c53ce")
+		(uuid "b0c0f77b-b81f-47bf-b4ea-107f0e8eb89c")
 	)
 	(global_label "HPC19_N"
 		(shape input)
@@ -13542,7 +13542,7 @@
 			)
 			(justify right)
 		)
-		(uuid "4ed12fe1-a607-4ebd-8ec1-b7e1c668861d")
+		(uuid "f3468220-62dc-4419-82e5-4b54da85692e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 334.94 194.31 0)
 			(hide yes)
@@ -13565,7 +13565,7 @@
 			)
 			(justify left)
 		)
-		(uuid "3eeedfa1-faf1-4e0a-8a83-ac0405fd927f")
+		(uuid "50105530-6470-4749-a0e1-2f2d5b7578dc")
 	)
 	(wire
 		(pts
@@ -13575,7 +13575,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "0a172ecf-c767-4b42-9b75-6659f4119451")
+		(uuid "81bc648c-2a15-46bc-bdd5-b6ea7da04829")
 	)
 	(global_label "HPC19_P"
 		(shape input)
@@ -13587,7 +13587,7 @@
 			)
 			(justify right)
 		)
-		(uuid "6b05e285-4228-4304-b0f2-642e3d791dc0")
+		(uuid "b279f650-6741-47cb-99fd-fe9d9d99a9d3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 334.94 196.85 0)
 			(hide yes)
@@ -13610,7 +13610,7 @@
 			)
 			(justify left)
 		)
-		(uuid "632f39d8-6183-4e28-9d77-26a1f954acf3")
+		(uuid "e3f0e5a7-5bef-4780-9b6e-ae3ee3d744d3")
 	)
 	(wire
 		(pts
@@ -13620,7 +13620,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e489dd82-9556-4d84-a2e6-2c4a4055c8af")
+		(uuid "4f44f60e-1d26-4565-bcb8-a1d71552be33")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -13633,7 +13633,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "35ae82c4-78b0-476b-91e3-612ee3776626")
+		(uuid "313c55ff-a052-4c45-876b-a0283e453a35")
 		(property "Reference" "#PWR162"
 			(at 345.44 199.39 0)
 			(hide yes)
@@ -13694,7 +13694,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "22beee76-c7b9-46e0-8d31-8d08c17a9f39")
+			(uuid "1db4e09e-b442-4082-860b-2bf7c35fec61")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -13714,7 +13714,7 @@
 			)
 			(justify left)
 		)
-		(uuid "eac1dbea-de9d-4b87-8ca4-7a0d36752214")
+		(uuid "78c9b3c6-b768-44e3-960a-f500103a7659")
 	)
 	(wire
 		(pts
@@ -13724,9 +13724,9 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d84e3cdb-f92d-424c-b8c2-579f19f1e077")
+		(uuid "25c97da8-ff28-4a66-81c9-a78ab8dc7db0")
 	)
-	(global_label "CAM8_EN"
+	(global_label "HDC12"
 		(shape input)
 		(at 345.44 201.93 180)
 		(fields_autoplaced yes)
@@ -13736,9 +13736,9 @@
 			)
 			(justify right)
 		)
-		(uuid "968ef660-96ea-4c4f-b05b-0e19cfd95ed2")
+		(uuid "997cc890-c882-46f7-9082-2bc1acb067dc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 334.94 201.93 0)
+			(at 336.94 201.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13759,7 +13759,7 @@
 			)
 			(justify left)
 		)
-		(uuid "7408dba2-c091-484f-9159-62894b7ee1fd")
+		(uuid "3dfb2654-c9e4-48d9-accf-c95687f50903")
 	)
 	(wire
 		(pts
@@ -13769,9 +13769,9 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "153e5bc8-d0aa-4a9b-9d5c-c5d4e004dea4")
+		(uuid "3d704f3f-d850-4c42-b6b0-5e2bc09c8f3e")
 	)
-	(global_label "CAM8_GPIO"
+	(global_label "HDC13"
 		(shape input)
 		(at 345.44 204.47 180)
 		(fields_autoplaced yes)
@@ -13781,9 +13781,9 @@
 			)
 			(justify right)
 		)
-		(uuid "39e6bded-0dae-45fe-ad06-7542983a0c5d")
+		(uuid "ee3543b1-fe7b-4d57-9e1a-0c366f8cd471")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 332.94 204.47 0)
+			(at 336.94 204.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13804,7 +13804,7 @@
 			)
 			(justify left)
 		)
-		(uuid "b0a3ddc1-6da7-4246-9bc3-b1d47375ec14")
+		(uuid "0406b7a7-cd45-4b21-bb06-bbdf89b7f9e5")
 	)
 	(wire
 		(pts
@@ -13814,7 +13814,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "55506778-520c-4d92-84ab-a1cc6679415a")
+		(uuid "00d35988-ee2d-4a19-968b-c34db6c7821c")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -13827,7 +13827,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "e0a5ffd5-7bee-4132-b74b-e09409f699ad")
+		(uuid "004c8103-603f-457f-9c26-bcc05d706ec3")
 		(property "Reference" "#PWR163"
 			(at 345.44 207.01 0)
 			(hide yes)
@@ -13888,7 +13888,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "96e22b7b-08c1-4627-9f4d-1f8518d3c316")
+			(uuid "140309d1-5430-4c81-8f28-1659262536e8")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -13908,7 +13908,7 @@
 			)
 			(justify left)
 		)
-		(uuid "9ef2aac3-25e6-4b14-9647-856e5150c257")
+		(uuid "1123d634-4e6c-4773-9157-3aff370d9378")
 	)
 	(wire
 		(pts
@@ -13918,9 +13918,9 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "2350da7a-882e-4b9f-8fcd-28e5d1ff646a")
+		(uuid "57ac1c6d-2018-44d6-9279-de6745717209")
 	)
-	(global_label "CAM8_SCL"
+	(global_label "HDC14"
 		(shape input)
 		(at 345.44 209.55 180)
 		(fields_autoplaced yes)
@@ -13930,9 +13930,9 @@
 			)
 			(justify right)
 		)
-		(uuid "958dfc29-c4c2-4963-bb97-1096acc6e2d4")
+		(uuid "8364bf33-751b-40cc-b77b-133186d613f4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 333.94 209.55 0)
+			(at 336.94 209.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13953,7 +13953,7 @@
 			)
 			(justify left)
 		)
-		(uuid "96b79f1f-5a45-4b0b-a236-8903f1f7b621")
+		(uuid "3e4ca22b-b1a5-4d72-9083-4860bbac8f70")
 	)
 	(wire
 		(pts
@@ -13963,9 +13963,9 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "7d813be4-cffb-4440-9217-c67e42fa80fe")
+		(uuid "92f2f5a5-6fbc-4e29-8105-9c9ebcb34e3c")
 	)
-	(global_label "CAM8_SDA"
+	(global_label "HDC15"
 		(shape input)
 		(at 345.44 212.09 180)
 		(fields_autoplaced yes)
@@ -13975,9 +13975,9 @@
 			)
 			(justify right)
 		)
-		(uuid "20ad3604-068b-452a-8a94-bf1924b0e160")
+		(uuid "41fd9430-3b9a-4acc-8aad-9a9f8600928a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 333.94 212.09 0)
+			(at 336.94 212.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13998,7 +13998,7 @@
 			)
 			(justify left)
 		)
-		(uuid "23ff2db2-0142-4f1f-8585-4412b72ca71e")
+		(uuid "5279a3a9-bee3-4f93-9855-1c4d09ada5c1")
 	)
 	(wire
 		(pts
@@ -14008,7 +14008,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "412e0028-a94c-42fc-8c52-3eda349fbfe6")
+		(uuid "6f282ec3-9aa1-48b1-8469-d692797c4821")
 	)
 	(global_label "CAM_3V3"
 		(shape input)
@@ -14020,7 +14020,7 @@
 			)
 			(justify right)
 		)
-		(uuid "c63ef426-6daf-4ae2-be00-28218fbc5db2")
+		(uuid "e64af1f9-e495-446e-84d9-1d946d046987")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 334.94 214.63 0)
 			(hide yes)
@@ -14043,7 +14043,7 @@
 			)
 			(justify left)
 		)
-		(uuid "c596a9d5-aa15-431a-b296-1fef2816a8f8")
+		(uuid "1784092f-b3eb-408d-b8e8-baa4500d0f5a")
 	)
 	(wire
 		(pts
@@ -14053,7 +14053,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "64b23435-382e-47d5-8884-40ca7a57985e")
+		(uuid "ef639c33-b7f5-41ff-9082-9c54d439c9ad")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -14066,7 +14066,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "27694a19-eaf8-48be-a490-363d01c81292")
+		(uuid "e9f6ce42-2790-48de-a109-027b6d68c0a1")
 		(property "Reference" "#PWR164"
 			(at 355.6 228.6 0)
 			(hide yes)
@@ -14127,7 +14127,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "d8df443e-e569-4956-b44b-45e336cd81eb")
+			(uuid "8880985b-f650-4d8d-b3fd-8c19dd638bc0")
 		)
 		(instances
 			(project "kria-camera-carrier-pcb"
@@ -14195,7 +14195,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "b310e32c-916d-431d-8f84-822f01ad68e1")
+		(uuid "c546a073-37b6-40b7-af98-978a074a8ba6")
 	)
 	(text "MIPI lanes on HP banks 65 (HPB) and 64 (HPC). VCCO_HPB and VCCO_HPC must be 1.2 V. Verify pin byte-group placement in Vivado (CSI-2 RX Pin Assignment tab) before PCB routing."
 		(exclude_from_sim no)
@@ -14206,9 +14206,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "a68ea3c1-4386-4f33-9532-22c0efe3cf81")
+		(uuid "0ae2e9a7-8438-46d6-92ae-513808ed8130")
 	)
-	(text "Global labels on this sheet:\n  HPBnn_P / HPBnn_N, HPCnn_P / HPCnn_N : MIPI CSI-2 data lanes D0..D3, to SOM240_2 HP-bank pins (Mini Dev Board Connectors sheet)\n  HPBnn_CC_P / _N, HPCnn_CC_P / _N : MIPI CSI-2 clock lane, on clock-capable (CC) pairs. Never move a clock off its _CC pair.\n  CAM_3V3 : 3.3 V camera supply, shared by all 8 cameras (source not yet on schematic)\n  CAMn_EN : camera n enable / power-down, to HDIO later\n  CAMn_GPIO : camera n general-purpose I/O, to HDIO later\n  CAMn_SCL / CAMn_SDA : camera n I2C (CCI), to I2C mux later\n  GND : ground (pins 1,4,7,10,13,16,19 and mounting pin MP)\n  HPB_CLK0_P/N and HPC_CLK0_P/N intentionally unused."
+	(text "Global labels on this sheet:\n  HPBnn_P / HPBnn_N, HPCnn_P / HPCnn_N : MIPI CSI-2 data lanes D0..D3, to SOM240_2 HP-bank pins (Mini Dev Board Connectors sheet)\n  HPBnn_CC_P / _N, HPCnn_CC_P / _N : MIPI CSI-2 clock lane, on clock-capable (CC) pairs. Never move a clock off its _CC pair.\n  CAM_3V3 : 3.3 V camera supply, shared by all 8 cameras (source not yet on schematic)\n  HDBnn / HDCnn : camera sideband on SOM240_2 HDIO pins, 4 consecutive pins per camera in the order EN, GPIO, SCL, SDA\n      CAM1 HDB00-03, CAM2 HDB04-07, CAM3 HDB08-11, CAM4 HDB12-15, CAM5 HDC00-03, CAM6 HDC04-07, CAM7 HDC08-11, CAM8 HDC12-15\n      EN = camera enable / power-down, GPIO = camera GPIO, SCL/SDA = camera I2C (CCI), one I2C bus per camera\n      Spare: HDB16-23, HDC16-23\n  GND : ground (pins 1,4,7,10,13,16,19 and mounting pin MP)\n  HPB_CLK0_P/N and HPC_CLK0_P/N intentionally unused."
 		(exclude_from_sim no)
 		(at 30.48 246.38 0)
 		(effects
@@ -14217,7 +14217,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "0be5051e-bf96-4eda-8a33-c054f2d18f2c")
+		(uuid "df3f0603-fe7b-450c-854a-1d9f8a00c240")
 	)
 	(embedded_fonts no)
 )
