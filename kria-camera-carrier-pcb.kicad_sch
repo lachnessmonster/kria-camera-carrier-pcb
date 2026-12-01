@@ -5,6 +5,16 @@
 	(uuid "db0da678-b249-490c-a2c4-3610700ad57e")
 	(paper "A4")
 	(lib_symbols)
+	(text "pins still available\n\nHDA00-01, HDA03-10, HDA19-20\nHDB16-23\nHDC16-23\nHPA00-14, HPA06_CLK0\nHPB_CLK0, HPC_CLK0\nGTH_DP0-3, GTH_REFCLK0-1\nMIO24-25 (I2C)\nSYSTEM_RESET, MEZZ_RST_N"
+		(exclude_from_sim no)
+		(at 38.862 36.576 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "23a4d6c8-698c-46d9-b83d-85769e6f4bb7")
+	)
 	(sheet
 		(at 72.39 107.95)
 		(size 43.18 35.56)
